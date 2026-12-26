@@ -2,7 +2,7 @@ name: Shorts uret
 
 on:
   schedule:
-    # Yayin saatleri 09:17, 13:17, 17:17, 21:17 (Turkiye). GitHub saat atlayabildigi icin yarim saatte bir
+    # Yayin saatleri 09:17, 13:17, 17:17, 20:17 (Turkiye). GitHub saat atlayabildigi icin yarim saatte bir
     # bakilir; sirasi gelen video yoksa hicbir sey uretilmez.
     - cron: "18,48 6-20 * * *"
   workflow_dispatch:

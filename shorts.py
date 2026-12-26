@@ -587,11 +587,14 @@ def yayin_engeli(d, z):
 
 
 TR = dt.timezone(dt.timedelta(hours=3))
-SAATLER = [(9, 17), (13, 17), (17, 17), (21, 17)]
+SAATLER = [(9, 17), (13, 17), (17, 17), (20, 17)]
+SON_BASLAMA = (21, 30)  # bundan sonra uretim baslamaz; gece yayin yapilmaz
 
 
 def sira_geldi(gecmis, simdi):
     """Bugun gecen yayin saatleri kadar video cikmadiysa True. GitHub'in atladigi saatler boylece telafi edilir."""
+    if not SAATLER[0] <= (simdi.hour, simdi.minute) <= SON_BASLAMA:
+        return False
     bugun = [g for g in gecmis if g.get("otomatik") and g.get("tarih") == simdi.date().isoformat()]
     gecen = sum((simdi.hour, simdi.minute) >= x for x in SAATLER)
     yayinlanan = sum(1 for g in bugun if not g.get("engel"))
