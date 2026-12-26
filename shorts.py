@@ -159,7 +159,8 @@ def yapay_zeka(istem, ayar, zorunlu=("sahneler", "baslik"), yazar=False):
 SEMA = """Yalnizca su JSON'u dondur:
 {"olaylar": ["..."], "neden_bu_konu": "...", "konu": "...", "baslik": "...", "aciklama": "...", "etiketler": ["..."], "sabit_yorum": "...",
  "kontrol_edilecek_iddialar": ["..."], "okunuslar": {"yabanci kelime": "Turkce okunusu, tek kelime"},
- "sahneler": [{"metin": "seslendirilecek 1-2 kisa cumle", "gorsel": "1-3 kelimelik INGILIZCE arama"}]}"""
+ "sahneler": [{"metin": "seslendirilecek 1-2 kisa cumle", "gorsel": ["INGILIZCE arama", "daha genel arama", "en genel tek kelime"]}],
+ "ana_gorsel": "hikayenin kahramanini gosteren tek INGILIZCE kelime (ornek: pigeon, football, computer)"}"""
 
 KURALLAR = """Izleyici: 13-25 yas, telefonda kaydirarak izleyen Turk gencleri.
 Metin:
@@ -168,14 +169,16 @@ Metin:
 - 1. cumle kanca: olayin en garip parcasini hemen soyle. Isim, tarih, tanim ile baslama.
 - Sonra: kim ve nerede, isler nasil sarpa sardi, en az bir "ama" donusu, en sonda en buyuk surpriz.
 - Her cumle bir oncekine baglansin; ilk kez duyan biri hicbir yerde kopmasin. Hikayeyi yarim birakma.
+- Cumleleri "ustelik", "derken", "meger", "ama" gibi baglaclarla akit. Ozneyi belirsiz birakma. Yazim kusursuz olsun.
+- Butun Turkce harfleri (ç, ğ, ı, İ, ö, ş, ü) dogru kullan; bu talimattaki harfsiz yazimi taklit etme.
 - Yasak: "betimledi", "sonuc olarak", "dolayisiyla", "bu durum", "onemli bir", "gunumuzde", tanim cumleleri, ders verme, klise.
 - Kisaltma, emoji, parantez kullanma. Zor yabanci isimleri mumkunse kullanma; kullanirsan okunuslar alanina yaz.
 - YALNIZCA KAYNAK metnindeki olgulari kullan. Kaynakta olmayan sayi, isim, iddia ekleme.
-Ornek tarz (icerigi kullanma): "Bir kasabayi on bes yil boyunca bir kedi yonetti. Saka degil, resmen baskandi. Her sey secimde kimsenin aday olmamasiyla basladi. Birileri dalga gecmek icin kedinin adini yazdi. Ama kedi kazandi."
+Ornek tarz (icerigi kullanma): "Bir kasabayı on beş yıl boyunca bir kedi yönetti. Şaka değil, resmen başkandı. Her şey, seçimde kimsenin aday olmamasıyla başladı. Birileri dalga geçmek için kedinin adını yazdı. Ama kedi kazandı." Bu kaliplari aynen tekrarlama.
 Baslik: en fazla 55 karakter, gunluk Turkce, merak uyandiran ama yalan soylemeyen tek cumle.
 Aciklama: 1-2 samimi cumle ve sonunda 3 hashtag. 8-12 etiket. sabit_yorum: tartisma baslatan kisa soru.
-gorsel: stok video sitesinde GERCEKTEN bulunabilecek, o cumlede gecen somut nesne, hayvan, yer veya eylem
-(ornek: "cat street", "man running", "old ship"). Soyut kavram, ozel isim, "illustration" yazma. Her sahne farkli olsun."""
+gorsel: her sahne icin stok sitede KESIN bulunacak 3 arama; en fazla 2 kelime, somut ve gorulebilir nesne, hayvan, yer.
+Cift anlamli kelime yazma ("shell" yerine "explosion", "mouse" yerine "computer mouse"). Ozel isim, soyut kavram yok."""
 
 
 def kelime_say(s):
@@ -257,7 +260,7 @@ Sonra yalnizca bu olaylardan bir hikaye kur.
     for tur in range(3):
         log(f"Taslak {tur + 1}:", son["baslik"], "|", duz_metin(son))
         d = guvenli("dogruluk denetimi", yapay_zeka, f"""Dogruluk denetcisisin. Baslik ve metindeki her cumleyi KAYNAK ile karsilastir.
-Yalnizca GERCEK hatalari bildir: kaynakla celisen veya kaynakta hic olmayan bilgi, ya da anlasilmaz Turkce.
+Yalnizca GERCEK hatalari bildir: kaynakla celisen veya kaynakta hic olmayan bilgi, anlasilmaz Turkce, yazim hatasi (ornek: "uçamaya") veya bozuk cumle.
 Uslup, abarti ve sadelestirme hata degildir. Hata yoksa bos liste dondur.
 BASLIK: {son['baslik']}
 METIN: {duz_metin(son)}
@@ -294,9 +297,14 @@ SENARYO: {json.dumps(son, ensure_ascii=False)}
     return son
 
 
+def gorsel_listesi(g, ana):
+    g = g if isinstance(g, list) else [g]
+    return [str(x).lower().strip() for x in [*g, ana] if x and str(x).strip()] or ["city"]
+
+
 def seo_duzelt(s):
     """YouTube sinirlarini modelin insafina birakmadan uygular."""
-    s["sahneler"] = [{"metin": x["metin"].strip(), "gorsel": (x.get("gorsel") or "nature").strip()}
+    s["sahneler"] = [{"metin": x["metin"].strip(), "gorsel": gorsel_listesi(x.get("gorsel"), s.get("ana_gorsel"))}
                      for x in s["sahneler"] if x.get("metin", "").strip()]
     s["konu"] = s.get("konu") or s["baslik"]
     s["aciklama"] = s.get("aciklama") or s["baslik"]
@@ -344,34 +352,48 @@ def pexels(arama, kullanilan):
 PIXABAY_ARAMA = {}  # ayni arama icin ikinci kez istek atilmaz
 
 
-def pixabay(arama, kullanilan):
+def pixabay(arama, kullanilan, siki=True):
+    """Etiketleri aramadaki butun kelimeleri iceren klipler; konu etiketin basindaysa one gecer."""
     if arama not in PIXABAY_ARAMA:
         PIXABAY_ARAMA[arama] = istek("GET", "https://pixabay.com/api/videos/", deneme=2, params={
             "key": os.environ["PIXABAY_API_KEY"], "q": arama[:100], "video_type": "film",
-            "safesearch": "true", "per_page": 30}).json().get("hits", [])
+            "safesearch": "true", "per_page": 50}).json().get("hits", [])
     adaylar = []
     for sira, v in enumerate(PIXABAY_ARAMA[arama]):
-        if v["id"] in kullanilan or v["duration"] < 4:
+        if v["id"] in kullanilan or v["duration"] < 3:
             continue
         # Dikeye kirpilacagi icin yukseklik onemli; 80 MB ustu dosyalar alinmaz.
         d = [f for f in v["videos"].values() if f.get("url") and f.get("height", 0) >= 1080
              and f.get("size", 0) < 80_000_000]
-        if d:
-            f = min(d, key=lambda f: abs(f["height"] - BOY))
-            etiketler = set(re.findall(r"[a-z]+", str(v.get("tags", "")).lower()))
-            uyum = sum(any(e.startswith(k[:5]) for e in etiketler) for k in arama.lower().split())
-            adaylar.append((-uyum, f["height"] <= f["width"], sira, v, f["url"]))
+        if not d:
+            continue
+        etiketler = [e.strip() for e in str(v.get("tags", "")).lower().split(",")]
+        yerler = []
+        for k in arama.split():
+            kok = k.rstrip("s")
+            yerler.append(next((i for i, e in enumerate(etiketler)
+                                if any(w.rstrip("s") == kok for w in e.split())), 99))
+        if siki and max(yerler) > 5:  # konu ilk alti etikette yoksa klip muhtemelen baska bir sey
+            continue
+        f = min(d, key=lambda f: abs(f["height"] - BOY))
+        adaylar.append((max(yerler), f["height"] <= f["width"], sira, v, f["url"]))
     if not adaylar:
         return None
-    v, url = min(adaylar, key=lambda a: a[:3])[3:]  # once konuya uyan, sonra dikey
+    v, url = min(adaylar, key=lambda a: a[:3])[3:]
     kullanilan.add(v["id"])
     return url, v["user"], "Pixabay"
 
 
-def stok_video(arama, kullanilan):
-    """Ozel arama sonuc vermezse aramayi son kelimeye indirger."""
-    ara = pixabay if os.environ.get("PIXABAY_API_KEY") else pexels
-    return ara(arama, kullanilan) or (ara(arama.split()[-1], kullanilan) if " " in arama else None)
+def stok_video(aramalar, kullanilan):
+    """Ozelden genele butun aramalari dener; hicbiri tam uymazsa son aramanin ilk sonucuna razi olur."""
+    if not os.environ.get("PIXABAY_API_KEY"):
+        return next((k for k in (pexels(a, kullanilan) for a in aramalar) if k), None)
+    for a in aramalar:
+        k = pixabay(a, kullanilan)
+        if k:
+            log(f"    {a}")
+            return k
+    return pixabay(aramalar[-1], kullanilan, siki=False)
 
 
 RENKLER = [("0x1b1464", "0x6a0572"), ("0x0b3d3a", "0x1f7a5c"), ("0x3d0c11", "0xb5451b"), ("0x0a1f44", "0x2a6fdb")]
@@ -587,7 +609,7 @@ def senaryo_asamasi():
     s = senaryo_yaz(ayar, veri, gecmis, os.environ.get("KONU", "").strip())
     log("Baslik:", s["baslik"])
     for x in s["sahneler"]:
-        log("  -", x["metin"], f"[{x['gorsel']}]")
+        log("  -", x["metin"], x["gorsel"])
     (CIKTI / "senaryo.json").write_text(json.dumps({"s": s, "veri": veri}, ensure_ascii=False), encoding="utf-8")
 
 
