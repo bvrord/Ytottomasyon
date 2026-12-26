@@ -49,5 +49,14 @@
   "havuz": null,
   "otomatik": true,
   "engel": ""
+ },
+ {
+  "tarih": "2026-12-26",
+  "otomatik": false,
+  "engel": "",
+  "konu": "1 Milyon Kişi Tek Bir Karakteri Yönetmeye Çalıştı",
+  "baslik": "1 Milyon Kişi Tek Bir Karakteri Yönetmeye Çalıştı",
+  "madde": "Twitch Plays Pokémon",
+  "havuz": null
  }
 ]
