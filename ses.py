@@ -22,7 +22,10 @@ def cumlelere_bol(sahneler):
     """Sahne metnini cumlelere boler; kelime sirasi video asamasindakiyle ayni kalir."""
     cumleler = []
     for x in sahneler:
-        cumleler += [c for c in re.split(r"(?<=[.?!…])\s+", " ".join(x["metin"].split())) if c]
+        for c in re.split(r"(?<=[.?!…])\s+", " ".join(x["metin"].split())):
+            # Uzun cumlede ses modeli kelime tekrarliyor; virgulden bolunur.
+            p = re.split(r"(?<=,)\s+", c)
+            cumleler += p if len(c.split()) > 9 and min(len(y.split()) for y in p) >= 3 else [c] if c else []
     return cumleler
 
 
