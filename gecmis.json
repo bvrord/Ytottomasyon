@@ -63,29 +63,5 @@
   "madde": "Twitch Plays Pokémon",
   "havuz": null,
   "tur": "oyun"
- },
- {
-  "tarih": "2026-12-26",
-  "otomatik": false,
-  "engel": "",
-  "klipler": [
-   1366,
-   6580,
-   29322,
-   30864,
-   40372,
-   46349,
-   74232,
-   111281,
-   146602,
-   212642,
-   238827,
-   272756
-  ],
-  "konu": "Toprağa Dev Gömdü, Bütün Ülkeyi Kandırdı",
-  "baslik": "Toprağa Dev Gömdü, Bütün Ülkeyi Kandırdı",
-  "madde": "Cardiff Giant",
-  "tur": "hile",
-  "havuz": null
  }
 ]
