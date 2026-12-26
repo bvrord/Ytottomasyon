@@ -525,6 +525,26 @@ def yayin_engeli(d, z):
     return ""
 
 
+TR = dt.timezone(dt.timedelta(hours=3))
+SAATLER = [(9, 17), (13, 17), (17, 17), (21, 17)]
+
+
+def sira_geldi(gecmis, simdi):
+    """Bugun gecen yayin saatleri kadar video cikmadiysa True. GitHub'in atladigi saatler boylece telafi edilir."""
+    bugun = [g for g in gecmis if g.get("otomatik") and g.get("tarih") == simdi.date().isoformat()]
+    gecen = sum((simdi.hour, simdi.minute) >= x for x in SAATLER)
+    yayinlanan = sum(1 for g in bugun if not g.get("engel"))
+    return yayinlanan < gecen and len(bugun) < len(SAATLER) + 2
+
+
+def kontrol_asamasi():
+    _, gecmis = oku()
+    gerek = os.environ.get("OLAY") != "schedule" or sira_geldi(gecmis, dt.datetime.now(TR))
+    log("Video uretilecek" if gerek else "Sirasi gelen video yok")
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write(f"gerek={'evet' if gerek else 'hayir'}\n")
+
+
 def yukle_asamasi():
     ayar, _ = oku()
     if not ayar["otomatik_yukle"] or not os.environ.get("ZERNIO_API_KEY"):
@@ -658,10 +678,11 @@ def video_asamasi():
     (CIKTI / "rapor.md").write_text(metin, encoding="utf-8")
     (CIKTI / "yayin.json").write_text(json.dumps({"s": s, "engel": engel}, ensure_ascii=False), encoding="utf-8")
     (CIKTI / "baslik.txt").write_text(s["baslik"], encoding="utf-8")
-    gecmis.append({"tarih": dt.date.today().isoformat(), "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "havuz": s.get("havuz")})
+    gecmis.append({"tarih": dt.datetime.now(TR).date().isoformat(), "otomatik": os.environ.get("OLAY") == "schedule",
+                   "engel": engel, "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "havuz": s.get("havuz")})
     GECMIS.write_text(json.dumps(gecmis, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Hazir: {toplam:.1f} saniye, stok bulunamayan plan: {yedek}")
 
 
 if __name__ == "__main__":
-    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi}[sys.argv[1]]()
+    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi, "kontrol": kontrol_asamasi}[sys.argv[1]]()

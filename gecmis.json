@@ -19,27 +19,35 @@
   "konu": "İki Takım da Kendi Kalesine Gol Atmaya Çalıştı",
   "baslik": "İki Takım da Kendi Kalesine Gol Atmaya Çalıştı",
   "madde": "Barbados 4–2 Grenada",
-  "havuz": null
+  "havuz": null,
+  "otomatik": true,
+  "engel": ""
  },
  {
   "tarih": "2026-12-26",
   "konu": "Bir Ataşı Takas Ede Ede Ev Sahibi Oldu",
   "baslik": "Bir Ataşı Takas Ede Ede Ev Sahibi Oldu",
   "madde": "One red paperclip",
-  "havuz": null
+  "havuz": null,
+  "otomatik": true,
+  "engel": ""
  },
  {
   "tarih": "2026-12-26",
   "konu": "Bir Oyun Hatası Milyonların Dünyasında Salgın Başlattı",
   "baslik": "Bir Oyun Hatası Milyonların Dünyasında Salgın Başlattı",
   "madde": "Corrupted Blood incident",
-  "havuz": null
+  "havuz": null,
+  "otomatik": true,
+  "engel": ""
  },
  {
   "tarih": "2026-12-26",
   "konu": "61 Yaşındaki Çiftçi Uyumadan 875 Kilometre Koştu",
   "baslik": "61 Yaşındaki Çiftçi Uyumadan 875 Kilometre Koştu",
   "madde": "Cliff Young (athlete)",
-  "havuz": null
+  "havuz": null,
+  "otomatik": true,
+  "engel": ""
  }
 ]
