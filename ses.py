@@ -63,8 +63,8 @@ def duz(metin):
 
 
 def duyulan_metin(model, wav16):
-    bolumler, _ = model.transcribe(wav16, language="tr", condition_on_previous_text=False)
-    return " ".join(b.text for b in bolumler)
+    r = model.transcribe(wav16, language="tr", condition_on_previous_text=False)
+    return " ".join(b.text for b in r[0]) if isinstance(r, tuple) else r.text
 
 
 def oku_cumle(tts, model, cumle, tohum, hiz):
