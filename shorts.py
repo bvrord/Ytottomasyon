@@ -139,7 +139,7 @@ def yapay_zeka(istem, ayar, zorunlu=("sahneler", "baslik"), yazar=False):
         try:
             govde = {"model": m, "messages": [{"role": "user", "content": istem}],
                      "response_format": {"type": "json_object"},
-                     "temperature": 0.7, "max_completion_tokens": 3500}
+                     "temperature": 0.7, "max_completion_tokens": 3000}
             if "gpt-oss" in m:  # uzun dusunme payi yaniti yarida kesiyor
                 govde["reasoning_effort"] = "medium" if "Milyonlarca izlenen" in istem else "low"
             r = istek("POST", GROQ, json=govde,
@@ -253,32 +253,35 @@ Sonra yalnizca bu olaylardan bir hikaye kur.
 {kurallar}
 {kaynak}
 {SEMA}"""
-    taslaklar = []
-    for yazar in (True, False):  # iki farkli model yazar, denetci iyisini secer
-        t = guvenli("taslak", yapay_zeka, yaz, ayar, ("sahneler", "baslik"), yazar)
-        if t:
-            taslaklar.append(t)
-            log("Taslak:", t["baslik"], "|", duz_metin(t))
-    if not taslaklar:
-        raise RuntimeError("Taslak yazilamadi")
-    son = yapay_zeka(f"""Asagidaki taslaklardan gencleri en cok sonuna kadar izletecek olani sec.
-Sectigin taslagin samimi dilini KORU, kitabi hale getirme. Yalnizca sunlari duzelt:
-kaynakla celisen veya kaynakta olmayan bilgi, bozuk Turkce, anlasilmayan veya kopuk cumle, zayif ilk cumle.
-Sonuc {en_az}-{en_cok} kelime olsun.
-{kurallar}
-TASLAKLAR: {json.dumps([{k: t.get(k) for k in ('konu', 'baslik', 'aciklama', 'etiketler', 'sabit_yorum', 'okunuslar', 'sahneler')} for t in taslaklar], ensure_ascii=False)}
+    son = yapay_zeka(yaz, ayar, yazar=True)
+    for tur in range(3):
+        log(f"Taslak {tur + 1}:", son["baslik"], "|", duz_metin(son))
+        d = guvenli("dogruluk denetimi", yapay_zeka, f"""Dogruluk denetcisisin. Baslik ve metindeki her cumleyi KAYNAK ile karsilastir.
+Yalnizca GERCEK hatalari bildir: kaynakla celisen veya kaynakta hic olmayan bilgi, ya da anlasilmaz Turkce.
+Uslup, abarti ve sadelestirme hata degildir. Hata yoksa bos liste dondur.
+BASLIK: {son['baslik']}
+METIN: {duz_metin(son)}
 {kaynak}
-{SEMA}""", ayar)
-    yanlis = kaynaksiz_sayilar(son, metin)
-    if yanlis or not en_az * 0.85 <= kelime_say(son) <= en_cok * 1.2:
-        log(f"Duzeltme turu: {kelime_say(son)} kelime, kaynakta olmayan sayilar: {yanlis}")
-        son = yapay_zeka(f"""Bu Shorts senaryosunu ayni samimi dille duzelt.
-Kaynakta gecmeyen sayilar (kaynaktakiyle degistir veya cikar): {yanlis or 'yok'}
-Su an {kelime_say(son)} kelime; {en_az}-{en_cok} kelime olmali.
+JSON: {{"tamam": "evet", "hatalar": [{{"cumle": "hatali cumle", "dogrusu": "kaynaga gore dogru bilgi"}}]}}""", ayar, ("tamam",))
+        hatalar = (d or {}).get("hatalar") or []
+        yanlis, n = kaynaksiz_sayilar(son, metin), kelime_say(son)
+        log(f"Denetim: {n} kelime, kaynaksiz sayi {yanlis}, hatalar {json.dumps(hatalar, ensure_ascii=False)}")
+        if tur == 2 or not (hatalar or yanlis or not en_az * 0.85 <= n <= en_cok * 1.2):
+            break
+        yeni = guvenli("duzeltme", yapay_zeka, f"""Bu Shorts senaryosunu duzelt. Hatasiz cumleleri ve samimi dili AYNEN koru.
+Hatalar: {json.dumps(hatalar, ensure_ascii=False)}
+Kaynakta gecmeyen sayilar (cikar veya duzelt): {yanlis or 'yok'}
+Uzunluk su an {n} kelime; {en_az}-{en_cok} kelime olmali.
 {kurallar}
 SENARYO: {json.dumps(son, ensure_ascii=False)}
 {kaynak}
-{SEMA}""", ayar)
+{SEMA}""", ayar, ("sahneler", "baslik"), True)
+        if not yeni:
+            break
+        son = yeni
+    if hatalar:
+        son["kontrol_edilecek_iddialar"] = [f"Denetçi uyarısı: {h.get('cumle')} → {h.get('dogrusu')}"
+                                            for h in hatalar if isinstance(h, dict)]
     yanlis = kaynaksiz_sayilar(son, metin)
     if yanlis:
         son["kontrol_edilecek_iddialar"] = [f"Kaynakta bulunamayan sayı: {y}" for y in yanlis] + list(

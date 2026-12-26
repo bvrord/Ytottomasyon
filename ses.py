@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 
 import numpy as np
 
@@ -71,17 +72,21 @@ def oku_cumle(tts, model, cumle, tohum, hiz):
     """Ayni cumleyi farkli ayarlarla okur, yaziya cevrilince asil metne en cok benzeyeni tutar."""
     from freyatts.pipeline import expand_digits
     en_iyi = None
-    for parca, adim in ((11, 32), (15, 48), (7, 32), (11, 24), (15, 64)):
+    t0 = time.time()
+    for parca, adim in ((11, 32), (15, 40), (7, 32)):
         tts.max_words = parca
         wav = kirp(tts.synthesize(cumle, steps=adim, **({"seed": tohum} if tohum else {})))
         if hiz != 1:
             wav = ffmpeg_ses(wav, f"atempo={hiz}", HZ)
         wav16 = ffmpeg_ses(wav, "anull", 16000)
+        t1 = time.time()
         d = duyulan_metin(model, wav16)
+        print(f"  okuma {t1 - t0:.0f} sn, dinleme {time.time() - t1:.0f} sn", flush=True)
+        t0 = time.time()
         puan = difflib.SequenceMatcher(None, duz(cumle), duz(expand_digits(d)), autojunk=False).ratio()
         if en_iyi is None or puan > en_iyi[0]:
             en_iyi = (puan, wav, wav16, d)
-        if puan >= 0.97:
+        if puan >= 0.94:
             break
     return en_iyi
 
