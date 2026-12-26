@@ -29,7 +29,7 @@ Anahtarları asla dosyalara veya sohbete yazma; yalnızca Secrets bölümüne ek
 
 - `nis`, `arama_kelimeleri`: kanalın konusu
 - `kanal_id`: UC ile başlayan kanal kimliğin. Eklersen kendi videolarının sonuçları yeni senaryolara yansır.
-- `ses_tohumu`: `null` varsayılan ses, `7` ve `21` diğer sesler
+- `hiz`: okuma hızı, 1.0 normal
 - Fon müziği istersen kullanım hakkı sende olan bir dosyayı `muzik.mp3` adıyla ana klasöre koy.
 
 ## Otomatik yükleme
