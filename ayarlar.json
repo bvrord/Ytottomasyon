@@ -1,0 +1,42 @@
+{
+  "nis": "Karışık konulu, viral odaklı kanal. Sabit konu yok: verilerde en hızlı yükselen ve geniş kitlenin merak edeceği konuyu seç. Art arda aynı alandan konu seçme. Sağlık, finans ve hukuk tavsiyesi, siyaset, trajedi ve gerçek kişiler hakkında dedikodu yok.",
+  "arama_kelimeleri": [
+    "ilginç bilgiler",
+    "şaşırtıcı gerçekler",
+    "gizemli olaylar",
+    "teknoloji",
+    "hayvanlar",
+    "uzay",
+    "tarih",
+    "psikoloji",
+    "futbol hikayeleri",
+    "dünya rekoru",
+    "yemek",
+    "icatlar"
+  ],
+  "kanal_id": "",
+  "ulke": "TR",
+  "dil": "tr",
+  "kelime_araligi": "80-105",
+  "ses": "Charon",
+  "ses_tarzi": "Sıcak, merak uyandıran bir belgesel anlatıcısı. Doğal İstanbul Türkçesi, canlı ve biraz hızlı tempo, önemli kelimelerde vurgu.",
+  "vurgu_rengi": "&H00E5FF&",
+  "bicimler": [
+    "tek bir kişinin başından geçen gerçek bir olay",
+    "yaygın bir yanlış inanışı düzeltme",
+    "adım adım çözülen bir gizem",
+    "günlük bir nesnenin beklenmedik kökeni",
+    "iki şeyin şaşırtıcı karşılaştırması"
+  ],
+  "metin_modelleri": [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite"
+  ],
+  "ses_modelleri": [
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts"
+  ],
+  "kategori_id": "24",
+  "otomatik_yukle": false,
+  "yukleme_gizliligi": "private"
+}
