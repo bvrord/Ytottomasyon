@@ -9,40 +9,99 @@ on:
         description: "Konu (bos birakirsan trendlerden kendisi secer)"
         required: false
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: shorts
 
 jobs:
-  uret:
+  senaryo:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 15
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - run: pip install -q requests
+      - run: python shorts.py senaryo
+        env:
+          KONU: ${{ inputs.konu }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      - uses: actions/upload-artifact@v5
+        with:
+          name: senaryo
+          path: cikti/senaryo.json
+          retention-days: 3
+
+  # Ucuncu taraf ses modeli burada calisir: anahtar ve yazma izni yok.
+  ses:
+    needs: senaryo
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v5
+        with:
+          name: senaryo
+          path: cikti
+      - name: Ses modelini kur
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
+          git clone -q https://github.com/freyavoiceai/FreyaTTS freya
+          git -C freya checkout -q 146d36c1cb6660646be57d31339db4eed9315de3
+          pip install -q -r freya/requirements.txt voxcpm==2.0.3 faster-whisper==1.2.1 requests
+      - run: python ses.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: ses
+          path: |
+            cikti/ses.wav
+            cikti/zaman.json
+          retention-days: 3
+
+  video:
+    needs: ses
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v5
+        with:
+          path: cikti
+          merge-multiple: true
       - name: Araclari kur
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fontconfig
-          pip install -q requests faster-whisper
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
+          pip install -q requests
           mkdir -p ~/.fonts
           curl -fsSL -o ~/.fonts/Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
           fc-cache -f
-      - name: Videoyu uret
+      - run: python shorts.py video
         env:
-          KONU: ${{ inputs.konu }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python shorts.py
       - name: Telefona indirilebilir yayin olustur
         env:
           GH_TOKEN: ${{ github.token }}

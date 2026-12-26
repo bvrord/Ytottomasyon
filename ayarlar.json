@@ -18,8 +18,6 @@
   "ulke": "TR",
   "dil": "tr",
   "kelime_araligi": "80-105",
-  "ses": "Charon",
-  "ses_tarzi": "Sıcak, merak uyandıran bir belgesel anlatıcısı. Doğal İstanbul Türkçesi, canlı ve biraz hızlı tempo, önemli kelimelerde vurgu.",
   "vurgu_rengi": "&H00E5FF&",
   "bicimler": [
     "tek bir kişinin başından geçen gerçek bir olay",
@@ -29,14 +27,11 @@
     "iki şeyin şaşırtıcı karşılaştırması"
   ],
   "metin_modelleri": [
-    "gemini-3.8-flash",
-    "gemini-3.5-flash-lite"
-  ],
-  "ses_modelleri": [
-    "gemini-3.8-flash-tts",
-    "gemini-3.8-flash-lite-tts"
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
   ],
   "kategori_id": "24",
   "otomatik_yukle": false,
-  "yukleme_gizliligi": "private"
+  "yukleme_gizliligi": "private",
+  "ses_tohumu": null
 }
