@@ -578,7 +578,7 @@ def rapor(s, veri, yedek, engel):
     if yedek:
         m.append(f"Not: {yedek} planda stok video bulunamadı, renkli arka plan kullanıldı.")
     eksik = [k for k in ("nis_trendleri", "google_trendleri") if veri[k] is None]
-    if eksik:
+    if eksik and s.get("neden_bu_konu") != "Elle yazılmış senaryo":
         m.append("Not: alınamayan veri: " + ", ".join(eksik))
     if engel:
         m.insert(0, f"⛔ **Otomatik yayınlanmadı:** {engel}. İzle, uygunsa kendin yükle.")
@@ -601,12 +601,24 @@ def oku():
 def senaryo_asamasi():
     anahtar_kontrol(["GROQ_API_KEY"], ["PIXABAY_API_KEY", "PEXELS_API_KEY"])
     ayar, gecmis = oku()
+    konu = os.environ.get("KONU", "").strip()
+    islenen = {g.get("madde") for g in gecmis}
+    yol = KOK / "hazir.json"
+    hazir = [x for x in json.loads(yol.read_text(encoding="utf-8")) if x["madde"] not in islenen] if yol.exists() else []
+    if hazir and not konu:  # once elle yazilmis senaryolar kullanilir
+        log(f"Hazir senaryo kullaniliyor, kalan: {len(hazir) - 1}")
+        kaydet(seo_duzelt(hazir[0]), {"nis_trendleri": None, "google_trendleri": None, "kendi_kanalim": None})
+        return
     log("Trend ve kanal analizi")
     veri = {"nis_trendleri": guvenli("nis trendleri", nis_trendleri, ayar),
             "google_trendleri": guvenli("Google Trends", google_trendleri, ayar),
             "kendi_kanalim": guvenli("kanal analizi", kanal_analizi, ayar)}
     log("Senaryo ve SEO")
-    s = senaryo_yaz(ayar, veri, gecmis, os.environ.get("KONU", "").strip())
+    s = senaryo_yaz(ayar, veri, gecmis, konu)
+    kaydet(s, veri)
+
+
+def kaydet(s, veri):
     log("Baslik:", s["baslik"])
     for x in s["sahneler"]:
         log("  -", x["metin"], x["gorsel"])
