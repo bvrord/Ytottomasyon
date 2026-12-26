@@ -11,6 +11,7 @@ Otomatik yukleme icin ayrica: ZERNIO_API_KEY
 """
 import datetime as dt
 import json
+import math
 import os
 import random
 import re
@@ -28,6 +29,7 @@ GECMIS = KOK / "gecmis.json"
 GROQ = "https://api.groq.com/openai/v1/chat/completions"
 YT = "https://www.googleapis.com/youtube/v3/"
 EN, BOY, FPS = 1080, 1920, 30
+KANCA_SN = 2.6
 
 
 def log(*a):
@@ -104,21 +106,56 @@ def google_trendleri(ayar):
 
 
 # ------------------------------------------------------- 2. KENDI KANALIN
-def kanal_analizi(ayar):
-    kid = ayar.get("kanal_id", "")
-    if not kid.startswith("UC"):
+def kanal_analizi(ayar, gecmis):
+    """Kanaldaki son 100 videoyu okur; hangi turun daha cok izlendigini gunluk izlenmeyle olcer."""
+    ad = ayar.get("kanal", "").strip()
+    if not ad:
         return None
-    d = yt("playlistItems", part="contentDetails", playlistId="UU" + kid[2:], maxResults=50)
-    ids = [x["contentDetails"]["videoId"] for x in d.get("items", [])]
-    if not ids:
-        return None
-    v = [{"baslik": x["snippet"]["title"], "izlenme": int(x["statistics"].get("viewCount", 0)),
-          "begeni": int(x["statistics"].get("likeCount", 0))}
-         for x in yt("videos", part="snippet,statistics", id=",".join(ids)).get("items", [])]
+    d = yt("channels", part="contentDetails,statistics", **({"id": ad} if ad.startswith("UC") else {"forHandle": ad}))
+    if not d.get("items"):
+        raise RuntimeError(f"kanal bulunamadi: {ad}")
+    k, ids, sayfa = d["items"][0], [], None
+    for _ in range(2):
+        p = yt("playlistItems", part="contentDetails", maxResults=50,
+               playlistId=k["contentDetails"]["relatedPlaylists"]["uploads"], **({"pageToken": sayfa} if sayfa else {}))
+        ids += [x["contentDetails"]["videoId"] for x in p.get("items", [])]
+        sayfa = p.get("nextPageToken")
+        if not sayfa:
+            break
+    tur = {g["baslik"]: g.get("tur") for g in gecmis}
+    simdi, v = dt.datetime.now(dt.timezone.utc), []
+    for i in range(0, len(ids), 50):
+        for x in yt("videos", part="snippet,statistics", id=",".join(ids[i:i + 50])).get("items", []):
+            t = dt.datetime.fromisoformat(x["snippet"]["publishedAt"].replace("Z", "+00:00"))
+            gun = (simdi - t).total_seconds() / 86400
+            z = x["statistics"]
+            v.append({"baslik": x["snippet"]["title"], "izlenme": int(z.get("viewCount", 0)),
+                      "begeni": int(z.get("likeCount", 0)), "yorum": int(z.get("commentCount", 0)),
+                      "gun": round(gun, 1), "gunluk": round(int(z.get("viewCount", 0)) / max(gun, 1), 1),
+                      "tur": tur.get(x["snippet"]["title"])})
     v.sort(key=lambda x: -x["izlenme"])
-    if len(v) < 6:
-        return {"tum_videolar": v}
-    return {"en_iyi": v[:5], "en_zayif": v[-5:]}
+    return {"abone": int(k["statistics"].get("subscriberCount", 0)), "videolar": v, "turler": tur_puanlari(v)}
+
+
+def tur_puanlari(videolar):
+    """Tur basina ortalama basari. Yeni (1 gunden genc) video sayilmaz; az videolu turler ortalamaya cekilir."""
+    olgun = [x for x in videolar if x["gun"] >= 1 and x.get("tur")]
+    if len(olgun) < 6:  # bu kadar az veriyle karar vermek yaniltir
+        return {}
+    puan = lambda x: math.log1p(x["gunluk"])
+    genel = sum(map(puan, olgun)) / len(olgun)
+    turler = {}
+    for x in olgun:
+        turler.setdefault(x["tur"], []).append(puan(x))
+    return {t: round((sum(p) + 3 * genel) / (len(p) + 3) - genel, 3) for t, p in turler.items()}
+
+
+def hazir_sec(hazir, gecmis, turler):
+    """Tutan turlere agirlik verir, ayni turu art arda koymaz, digerlerine de sans tanir."""
+    son = [g.get("tur") for g in gecmis[-2:]]
+    aday = [x for x in hazir if x.get("tur") not in son] or [x for x in hazir if x.get("tur") != (son or [None])[-1]] or hazir
+    agirlik = [math.exp(1.5 * turler.get(x.get("tur"), 0)) for x in aday]
+    return random.choices(aday, agirlik)[0]
 
 
 def guvenli(ad, f, *a):
@@ -157,7 +194,9 @@ def yapay_zeka(istem, ayar, zorunlu=("sahneler", "baslik"), yazar=False):
 
 
 SEMA = """Yalnizca su JSON'u dondur:
-{"olaylar": ["..."], "neden_bu_konu": "...", "konu": "...", "baslik": "...", "aciklama": "...", "etiketler": ["..."], "sabit_yorum": "...",
+{"olaylar": ["..."], "neden_bu_konu": "...", "konu": "...", "baslik": "...",
+ "kanca": "videonun ilk saniyesinde ekranda duracak 2-5 kelime, en fazla 30 karakter",
+ "tur": "oyun|spor|hayvan|internet|teknoloji|hile|tarih|icat|gizem|bilim", "aciklama": "...", "etiketler": ["..."], "sabit_yorum": "...",
  "kontrol_edilecek_iddialar": ["..."], "okunuslar": {"yabanci kelime": "Turkce okunusu, tek kelime"},
  "sahneler": [{"metin": "seslendirilecek 1-2 kisa cumle", "gorsel": ["INGILIZCE arama", "daha genel arama", "en genel tek kelime"]}],
  "ana_gorsel": "hikayenin kahramanini gosteren tek INGILIZCE kelime (ornek: pigeon, football, computer)"}"""
@@ -450,7 +489,27 @@ def ass_zaman(t):
     return f"{c // 360000}:{c // 6000 % 60:02d}:{c // 100 % 60:02d}.{c % 100:02d}"
 
 
-def altyazi(kelimeler, bas, sahne_baslari, yol, renk):
+def kanca_satirlari(kanca):
+    """Ilk saniyelerde ustte duran buyuk sari kutulu yazi; en fazla 3 satir."""
+    kelimeler = re.sub(r"[{}\\\n]", " ", kanca or "").split()
+    if not kelimeler:
+        return []
+    satirlar = [""]
+    for k in map(buyut, kelimeler):
+        if satirlar[-1] and len(satirlar[-1]) + 1 + len(k) > 12:
+            satirlar.append(k)
+        else:
+            satirlar[-1] = (satirlar[-1] + " " + k).strip()
+    satirlar = satirlar[:4]
+    boy = min(132, int(940 / (0.68 * max(map(len, satirlar)))))
+    ara = boy + 62
+    ust = 560 - ara * (len(satirlar) - 1) / 2
+    return [f"Dialogue: 5,{ass_zaman(0)},{ass_zaman(KANCA_SN)},K,,0,0,0,,"
+            f"{{\\pos({EN // 2},{ust + i * ara:.0f})\\fs{boy}\\fscx70\\fscy70\\t(0,140,\\fscx104\\fscy104)"
+            f"\\t(140,220,\\fscx100\\fscy100)\\fad(0,160)}}{x}" for i, x in enumerate(satirlar)]
+
+
+def altyazi(kelimeler, bas, sahne_baslari, yol, renk, kanca=""):
     """En fazla 3 kelimelik gruplar; o an okunan kelime renkli."""
     gruplar, g = [], []
     for i, k in enumerate(kelimeler):
@@ -472,10 +531,12 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Poppins,132,&H00101010,&H00101010,&H0000E5FF,&H0000E5FF,-1,0,0,0,100,100,0,0,3,22,0,5,0,0,0,1
 Style: A,Poppins,122,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,110,150,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"""]
+    sat += kanca_satirlari(kanca)
     for g in gruplar:
         for sira, i in enumerate(g):
             if bas[i + 1] - bas[i] < 0.01:
@@ -594,9 +655,13 @@ def rapor(s, veri, yedek, engel):
         m.append("## Nişte hızlı yükselenler\n| Video | İzlenme/saat | Etkileşim |\n|---|---|---|\n" + "\n".join(
             f"| {v['baslik'].replace('|', '/')} | {v['saatlik']} | %{v['etkilesim']} |"
             for v in veri["nis_trendleri"][:8]))
-    if veri["kendi_kanalim"]:
-        en = veri["kendi_kanalim"].get("en_iyi") or veri["kendi_kanalim"]["tum_videolar"]
-        m.append("## Kanalında en iyiler\n" + "\n".join(f"- {v['baslik']}: {v['izlenme']} izlenme" for v in en[:5]))
+    k = veri["kendi_kanalim"]
+    if k:
+        en = k.get("videolar") or k.get("tutan_videolar") or []
+        m.append("## Kanal karnesi\n| Video | İzlenme | Beğeni | Tür |\n|---|---|---|---|\n" + "\n".join(
+            f"| {v['baslik'].replace('|', '/')} | {v['izlenme']} | {v['begeni']} | {v.get('tur') or '-'} |" for v in en[:10]))
+        if k.get("turler"):
+            m.append("Tür başarısı: " + ", ".join(f"{t} {p:+.2f}" for t, p in sorted(k["turler"].items(), key=lambda x: -x[1])))
     if yedek:
         m.append(f"Not: {yedek} planda stok video bulunamadı, renkli arka plan kullanıldı.")
     eksik = [k for k in ("nis_trendleri", "google_trendleri") if veri[k] is None]
@@ -624,17 +689,21 @@ def senaryo_asamasi():
     anahtar_kontrol(["GROQ_API_KEY"], ["PIXABAY_API_KEY", "PEXELS_API_KEY"])
     ayar, gecmis = oku()
     konu = os.environ.get("KONU", "").strip()
+    kanal = guvenli("kanal analizi", kanal_analizi, ayar, gecmis)
+    if kanal:
+        log(f"Kanal: {kanal['abone']} abone, {len(kanal['videolar'])} video, tur puanlari {kanal['turler'] or '(veri az, esit)'}")
     islenen = {g.get("madde") for g in gecmis}
     yol = KOK / "hazir.json"
     hazir = [x for x in json.loads(yol.read_text(encoding="utf-8")) if x["madde"] not in islenen] if yol.exists() else []
     if hazir and not konu:  # once elle yazilmis senaryolar kullanilir
         log(f"Hazir senaryo kullaniliyor, kalan: {len(hazir) - 1}")
-        kaydet(seo_duzelt(hazir[0]), {"nis_trendleri": None, "google_trendleri": None, "kendi_kanalim": None})
+        secilen = hazir_sec(hazir, gecmis, (kanal or {}).get("turler", {}))
+        kaydet(seo_duzelt(secilen), {"nis_trendleri": None, "google_trendleri": None, "kendi_kanalim": kanal})
         return
     log("Trend ve kanal analizi")
     veri = {"nis_trendleri": guvenli("nis trendleri", nis_trendleri, ayar),
             "google_trendleri": guvenli("Google Trends", google_trendleri, ayar),
-            "kendi_kanalim": guvenli("kanal analizi", kanal_analizi, ayar)}
+            "kendi_kanalim": kanal and {"tutan_videolar": kanal["videolar"][:5], "turler": kanal["turler"]}}
     log("Senaryo ve SEO")
     s = senaryo_yaz(ayar, veri, gecmis, konu)
     kaydet(s, veri)
@@ -660,7 +729,8 @@ def video_asamasi():
         kelimeler += x["metin"].split()
     if len(bas) != len(kelimeler) + 1:
         raise RuntimeError("Ses zamanlari senaryoyla uyusmuyor")
-    altyazi(kelimeler, bas, set(sahne_baslari), CIKTI / "altyazi.ass", ayar["vurgu_rengi"])
+    altyazi(kelimeler, bas, set(sahne_baslari), CIKTI / "altyazi.ass", ayar["vurgu_rengi"],
+            s.get("kanca", ""))
 
     log("Goruntu ve kurgu")
     sinirlar = [0.0] + [bas[i] for i in sahne_baslari[1:]] + [toplam]
@@ -682,7 +752,7 @@ def video_asamasi():
     (CIKTI / "yayin.json").write_text(json.dumps({"s": s, "engel": engel}, ensure_ascii=False), encoding="utf-8")
     (CIKTI / "baslik.txt").write_text(s["baslik"], encoding="utf-8")
     gecmis.append({"tarih": dt.datetime.now(TR).date().isoformat(), "otomatik": os.environ.get("OLAY") == "schedule",
-                   "engel": engel, "klipler": sorted(kullanilan - eski), "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "havuz": s.get("havuz")})
+                   "engel": engel, "klipler": sorted(kullanilan - eski), "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "tur": s.get("tur"), "havuz": s.get("havuz")})
     GECMIS.write_text(json.dumps(gecmis, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Hazir: {toplam:.1f} saniye, stok bulunamayan plan: {yedek}")
 

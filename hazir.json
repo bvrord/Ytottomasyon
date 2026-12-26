@@ -84,7 +84,9 @@
      "confetti"
     ]
    }
-  ]
+  ],
+  "tur": "spor",
+  "kanca": "KENDİ KALESİNE KOŞTULAR"
  },
  {
   "madde": "One red paperclip",
@@ -163,7 +165,9 @@
      "home"
     ]
    }
-  ]
+  ],
+  "tur": "internet",
+  "kanca": "ATAŞLA EV ALDI"
  },
  {
   "madde": "Corrupted Blood incident",
@@ -246,7 +250,9 @@
      "scientist"
     ]
    }
-  ]
+  ],
+  "tur": "oyun",
+  "kanca": "OYUNDA SALGIN"
  },
  {
   "madde": "Cliff Young (athlete)",
@@ -325,7 +331,9 @@
      "finish line"
     ]
    }
-  ]
+  ],
+  "tur": "spor",
+  "kanca": "UYUMADAN 875 KM"
  },
  {
   "madde": "Twitch Plays Pokémon",
@@ -407,7 +415,9 @@
      "trophy"
     ]
    }
-  ]
+  ],
+  "tur": "oyun",
+  "kanca": "1 MİLYON OYUNCU 1 KARAKTER"
  },
  {
   "madde": "Pickles (dog)",
@@ -488,7 +498,9 @@
      "dog"
     ]
    }
-  ]
+  ],
+  "tur": "spor",
+  "kanca": "KUPAYI KÖPEK BULDU"
  },
  {
   "madde": "The Million Dollar Homepage",
@@ -567,7 +579,9 @@
      "student"
     ]
    }
-  ]
+  ],
+  "tur": "internet",
+  "kanca": "TEK SAYFAYLA 1 MİLYON DOLAR"
  },
  {
   "madde": "Atari video game burial",
@@ -648,7 +662,9 @@
      "excavator"
     ]
    }
-  ]
+  ],
+  "tur": "oyun",
+  "kanca": "OYUNLARI ÇÖLE GÖMDÜLER"
  },
  {
   "madde": "Jack (baboon)",
@@ -727,7 +743,9 @@
      "train"
     ]
    }
-  ]
+  ],
+  "tur": "hayvan",
+  "kanca": "MAAŞLI MAYMUN"
  },
  {
   "madde": "Boaty McBoatface",
@@ -809,7 +827,9 @@
      "submarine"
     ]
    }
-  ]
+  ],
+  "tur": "internet",
+  "kanca": "İNTERNETE SORMAYACAKTIN"
  },
  {
   "madde": "Paul the Octopus",
@@ -888,7 +908,9 @@
      "spain"
     ]
    }
-  ]
+  ],
+  "tur": "spor",
+  "kanca": "8 MAÇTA 8 DOĞRU"
  },
  {
   "madde": "Trojan Room coffee pot",
@@ -967,7 +989,9 @@
      "coffee machine"
     ]
    }
-  ]
+  ],
+  "tur": "teknoloji",
+  "kanca": "İLK WEB KAMERASI"
  },
  {
   "madde": "Spaghetti-tree hoax",
@@ -1048,7 +1072,9 @@
      "people laughing"
     ]
    }
-  ]
+  ],
+  "tur": "hile",
+  "kanca": "MAKARNA AĞAÇTA YETİŞİR Mİ?"
  },
  {
   "madde": "Cher Ami",
@@ -1130,7 +1156,9 @@
      "sun"
     ]
    }
-  ]
+  ],
+  "tur": "hayvan",
+  "kanca": "SON UMUT BİR KUŞTU"
  },
  {
   "madde": "Wojtek",
@@ -1211,7 +1239,9 @@
      "bear"
     ]
    }
-  ]
+  ],
+  "tur": "hayvan",
+  "kanca": "ORDUYA KATILAN AYI"
  },
  {
   "madde": "Great Canadian Maple Syrup Heist",
@@ -1290,7 +1320,9 @@
      "syrup"
     ]
    }
-  ]
+  ],
+  "tur": "hile",
+  "kanca": "3 BİN TON ŞURUP ÇALDILAR"
  },
  {
   "madde": "Penn & Teller's Smoke and Mirrors",
@@ -1369,7 +1401,9 @@
      "heart hands"
     ]
    }
-  ]
+  ],
+  "tur": "oyun",
+  "kanca": "DÜNYANIN EN SIKICI OYUNU"
  },
  {
   "madde": "Steven Bradbury",
@@ -1449,6 +1483,2491 @@
      "gold medal",
      "medal",
      "trophy"
+    ]
+   }
+  ],
+  "tur": "spor",
+  "kanca": "SONUNCUYDU, ŞAMPİYON OLDU"
+ },
+ {
+  "tur": "spor",
+  "kanca": "54 YIL SÜREN MARATON",
+  "madde": "Shizo Kanakuri",
+  "konu": "Maratonu 54 Yılda Bitirdi, Rekor Kırdı",
+  "baslik": "Maratonu 54 Yılda Bitirdi, Rekor Kırdı",
+  "aciklama": "Yarıştan kayboldu, yarım asır sonra geri döndü. #maraton #olimpiyat #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Shizo_Kanakuri",
+  "etiketler": [
+   "shizo kanakuri",
+   "maraton",
+   "olimpiyat",
+   "japonya",
+   "rekor",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Yarım bıraktığın neyi bitirmek isterdin?",
+  "ana_gorsel": "running",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu adam bir maratonu tam elli dört yılda bitirdi.",
+    "gorsel": [
+     "marathon",
+     "runners",
+     "running"
+    ]
+   },
+   {
+    "metin": "Yıl 1912. Japon koşucu, Stockholm Olimpiyatları'na on sekiz günlük yolculukla geldi. Bitkindi.",
+    "gorsel": [
+     "train window",
+     "old train",
+     "train"
+    ]
+   },
+   {
+    "metin": "Yarış günü hava yanıyordu. Yolun ortasında dayanamadı ve bir bahçe partisine daldı.",
+    "gorsel": [
+     "garden party",
+     "garden",
+     "sun"
+    ]
+   },
+   {
+    "metin": "Orada bir saat boyunca portakal suyu içti. Sonra utancından kimseye haber vermeden ülkesine döndü.",
+    "gorsel": [
+     "orange juice",
+     "oranges",
+     "juice"
+    ]
+   },
+   {
+    "metin": "Yetkililer onu kayıp sandı. Oysa Japonya'da öğretmenlik yapıyordu.",
+    "gorsel": [
+     "classroom",
+     "school",
+     "teacher"
+    ]
+   },
+   {
+    "metin": "1967'de İsveç televizyonu onu buldu ve yarışı bitirmeye çağırdı.",
+    "gorsel": [
+     "old television",
+     "stockholm",
+     "sweden"
+    ]
+   },
+   {
+    "metin": "Çizgiyi geçince şöyle dedi. Uzun bir yolculuktu, arada evlendim, altı çocuğum ve on torunum oldu.",
+    "gorsel": [
+     "finish line",
+     "grandfather",
+     "sunset"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "gizem",
+  "kanca": "İNTERNETİN EN ZOR BULMACASI",
+  "madde": "Cicada 3301",
+  "konu": "İnternetin En Gizemli Bulmacasını Kim Yaptı?",
+  "baslik": "İnternetin En Gizemli Bulmacasını Kim Yaptı?",
+  "aciklama": "2012'de ortaya çıktı, sahibi hâlâ bilinmiyor. #gizem #internet #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Cicada_3301",
+  "etiketler": [
+   "cicada 3301",
+   "gizem",
+   "internet",
+   "şifre",
+   "bulmaca",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen çözmeyi dener miydin?",
+  "ana_gorsel": "hacker",
+  "okunuslar": {
+   "Cicada": "sikada"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "İnternetin en zor bulmacasını kimin yaptığını hâlâ kimse bilmiyor.",
+    "gorsel": [
+     "hacker",
+     "code",
+     "computer"
+    ]
+   },
+   {
+    "metin": "Yıl 2012. Bir forumda esrarengiz bir mesaj belirdi. Zeki insanlar arıyoruz diyordu.",
+    "gorsel": [
+     "typing dark",
+     "keyboard",
+     "laptop"
+    ]
+   },
+   {
+    "metin": "Çözmek için şifre kırmak, resimlerin içine gizlenmiş mesajları bulmak gerekiyordu.",
+    "gorsel": [
+     "binary code",
+     "matrix",
+     "code"
+    ]
+   },
+   {
+    "metin": "Bir ay sonra bulmaca bitti. Ama ertesi yıl, aynı gün yenisi geldi.",
+    "gorsel": [
+     "calendar",
+     "clock",
+     "time"
+    ]
+   },
+   {
+    "metin": "Çözenlerden bazıları gizli bir foruma alındıklarını anlattı.",
+    "gorsel": [
+     "server room",
+     "dark room",
+     "computer"
+    ]
+   },
+   {
+    "metin": "Kimisi bunun bir istihbarat örgütü olduğunu düşündü, kimisi gizli bir topluluk dedi.",
+    "gorsel": [
+     "spy",
+     "shadow man",
+     "silhouette"
+    ]
+   },
+   {
+    "metin": "Üçüncü bulmaca 2014'te yayınlandı. Ve bugün hâlâ çözülemedi.",
+    "gorsel": [
+     "lock",
+     "question mark",
+     "dark"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "KOLAYLA SAVAŞ UÇAĞI",
+  "madde": "Leonard v. Pepsico, Inc.",
+  "konu": "Kola Puanıyla Savaş Uçağı Almaya Kalktı",
+  "baslik": "Kola Puanıyla Savaş Uçağı Almaya Kalktı",
+  "aciklama": "Reklamdaki şakayı ciddiye aldı, iş mahkemeye taşındı. #reklam #mahkeme #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+  "etiketler": [
+   "pepsi jet",
+   "reklam",
+   "dava",
+   "savaş uçağı",
+   "doksanlar",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence uçağı vermeleri gerekir miydi?",
+  "ana_gorsel": "fighter jet",
+  "okunuslar": {
+   "Pepsi": "pepsi"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir öğrenci, kola puanlarıyla savaş uçağı almaya kalktı.",
+    "gorsel": [
+     "fighter jet",
+     "jet plane",
+     "airplane"
+    ]
+   },
+   {
+    "metin": "Yıl 1996. Pepsi, puan toplayana hediye dağıtıyordu. Tişört, ceket falan.",
+    "gorsel": [
+     "soda can",
+     "cola",
+     "drink"
+    ]
+   },
+   {
+    "metin": "Reklamın sonunda ise bir savaş uçağı vardı. Karşılığı yedi milyon puandı.",
+    "gorsel": [
+     "jet plane",
+     "fighter jet",
+     "sky"
+    ]
+   },
+   {
+    "metin": "Herkes güldü geçti. Ama bir öğrenci, puanların parayla da satıldığını fark etti.",
+    "gorsel": [
+     "student laptop",
+     "student",
+     "calculator"
+    ]
+   },
+   {
+    "metin": "Hesapladı. Yedi yüz bin dolara, otuz yedi milyon dolarlık uçak alınabiliyordu.",
+    "gorsel": [
+     "calculator",
+     "money counting",
+     "dollars"
+    ]
+   },
+   {
+    "metin": "Yatırımcı buldu ve çeki şirkete gönderdi. Şirket, o şakaydı dedi.",
+    "gorsel": [
+     "signing check",
+     "writing",
+     "envelope"
+    ]
+   },
+   {
+    "metin": "İş mahkemeye gitti ve hakim şirketi haklı buldu. Reklam sonra değişti. Uçak artık yedi yüz milyon puandı.",
+    "gorsel": [
+     "judge",
+     "courthouse",
+     "gavel"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hayvan",
+  "kanca": "AKVARYUMDAN KAÇTI",
+  "madde": "Inky (octopus)",
+  "konu": "Akvaryumdan Tek Başına Kaçan Ahtapot",
+  "baslik": "Akvaryumdan Tek Başına Kaçan Ahtapot",
+  "aciklama": "Planı kusursuzdu, bir daha da görülmedi. #ahtapot #hayvanlar #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Inky_(octopus)",
+  "etiketler": [
+   "inky",
+   "ahtapot",
+   "kaçış",
+   "yeni zelanda",
+   "hayvanlar",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence planı önceden mi yaptı?",
+  "ana_gorsel": "octopus",
+  "okunuslar": {
+   "Inky": "inki"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir ahtapot, gece yarısı akvaryumdan firar etti. Ve bir daha bulunamadı.",
+    "gorsel": [
+     "octopus",
+     "aquarium",
+     "underwater"
+    ]
+   },
+   {
+    "metin": "Adı Inky'ydi. Yeni Zelanda'da bir akvaryumda yaşıyordu.",
+    "gorsel": [
+     "aquarium",
+     "fish tank",
+     "new zealand"
+    ]
+   },
+   {
+    "metin": "2016'da bir gün, bakımdan sonra tankın kapağı hafif aralık kaldı.",
+    "gorsel": [
+     "aquarium",
+     "glass",
+     "water"
+    ]
+   },
+   {
+    "metin": "Inky fırsatı kaçırmadı. Gece tanktan çıktı ve yerde sürünerek ilerledi.",
+    "gorsel": [
+     "octopus",
+     "tentacles",
+     "dark floor"
+    ]
+   },
+   {
+    "metin": "Sabah gelenler yerde ahtapot izleri gördü. İzler bir su borusuna gidiyordu.",
+    "gorsel": [
+     "wet floor",
+     "water pipe",
+     "pipes"
+    ]
+   },
+   {
+    "metin": "Boru elli metre uzunluğundaydı ve doğruca denize açılıyordu.",
+    "gorsel": [
+     "tunnel",
+     "drain",
+     "ocean waves"
+    ]
+   },
+   {
+    "metin": "Aynı tankta bir ahtapot daha vardı. Ama o, kaçmak yerine kalmayı seçti.",
+    "gorsel": [
+     "octopus",
+     "coral reef",
+     "ocean"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "oyun",
+  "kanca": "UNUTULAN GİZLİ HİLE",
+  "madde": "Konami Code",
+  "konu": "Oyunda Unutulan Hile Nasıl Efsane Oldu?",
+  "baslik": "Oyunda Unutulan Hile Nasıl Efsane Oldu?",
+  "aciklama": "Yukarı yukarı aşağı aşağı... Devamını biliyor musun? #oyun #hile #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Konami_Code",
+  "etiketler": [
+   "konami kodu",
+   "hile",
+   "retro oyun",
+   "oyun tarihi",
+   "contra",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Devamını ezbere biliyor musun?",
+  "ana_gorsel": "gaming",
+  "okunuslar": {
+   "Konami": "konami",
+   "Contra": "kontra",
+   "NES": "nes"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Oyun tarihinin en ünlü hilesi, aslında silinmesi unutulan bir koddu.",
+    "gorsel": [
+     "joystick",
+     "retro game",
+     "gaming"
+    ]
+   },
+   {
+    "metin": "Yıl 1986. Bir yapımcı, oyununu test ederken bir türlü bitiremiyordu. Çünkü oyun aşırı zordu.",
+    "gorsel": [
+     "programmer",
+     "arcade",
+     "gaming"
+    ]
+   },
+   {
+    "metin": "Kendisi için gizli bir kod yazdı. Yukarı yukarı, aşağı aşağı, sol sağ, sol sağ.",
+    "gorsel": [
+     "controller hands",
+     "gamepad",
+     "gaming"
+    ]
+   },
+   {
+    "metin": "Kodu girince bütün güçler anında geliyordu.",
+    "gorsel": [
+     "neon light",
+     "arcade",
+     "light"
+    ]
+   },
+   {
+    "metin": "Çıkıştan önce silecekti ama unuttu. Fark ettiklerinde ise dokunmaya korktular. Oyun bozulabilirdi.",
+    "gorsel": [
+     "code screen",
+     "programmer",
+     "computer"
+    ]
+   },
+   {
+    "metin": "Sonra Contra adlı oyunda aynı kod otuz can verdi. Kulaktan kulağa yayıldı.",
+    "gorsel": [
+     "kids gaming",
+     "friends gaming",
+     "gaming"
+    ]
+   },
+   {
+    "metin": "Bugün hâlâ pek çok oyunda ve internet sitesinde gizli gizli çalışıyor.",
+    "gorsel": [
+     "keyboard",
+     "gaming keyboard",
+     "computer"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "bilim",
+  "kanca": "BİRİM HATASI MARSA MAL OLDU",
+  "madde": "Mars Climate Orbiter",
+  "konu": "NASA Birimleri Karıştırdı, Uydu Yok Oldu",
+  "baslik": "NASA Birimleri Karıştırdı, Uydu Yok Oldu",
+  "aciklama": "Fizik hocanın neden birim yaz dediğinin kanıtı. #uzay #nasa #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+  "etiketler": [
+   "nasa",
+   "mars",
+   "uydu",
+   "birim hatası",
+   "uzay",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sınavda birim yazmayı unuttuğun oldu mu?",
+  "ana_gorsel": "mars",
+  "okunuslar": {
+   "NASA": "nasa"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Uzay aracı Mars'a ulaştı ve yok oldu. Sebebi, bir birim hatasıydı.",
+    "gorsel": [
+     "mars planet",
+     "planet",
+     "space"
+    ]
+   },
+   {
+    "metin": "Yıl 1998. NASA, Mars'ın havasını incelemek için bir uydu gönderdi.",
+    "gorsel": [
+     "rocket launch",
+     "rocket",
+     "space"
+    ]
+   },
+   {
+    "metin": "Araç dokuz ay yol gitti. Yüz milyonlarca kilometre sorunsuz geçti.",
+    "gorsel": [
+     "stars",
+     "galaxy",
+     "space"
+    ]
+   },
+   {
+    "metin": "Sıra Mars'ın yörüngesine girmeye geldi. Ekrandaki sinyal birden kesildi.",
+    "gorsel": [
+     "control room",
+     "satellite",
+     "radar"
+    ]
+   },
+   {
+    "metin": "Araştırınca gerçek ortaya çıktı. Bir ekip metrik sistemle, öbürü Amerikan birimleriyle hesap yapmıştı.",
+    "gorsel": [
+     "ruler",
+     "calculator",
+     "math"
+    ]
+   },
+   {
+    "metin": "Kimse aradaki farkı görmedi. Araç gezegene fazla yaklaştı ve parçalandı.",
+    "gorsel": [
+     "meteor",
+     "fire",
+     "explosion"
+    ]
+   },
+   {
+    "metin": "Yani hocan birimi yaz derken haklıydı.",
+    "gorsel": [
+     "blackboard",
+     "teacher",
+     "classroom"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "EYFEL KULESİ SATILIK",
+  "madde": "Victor Lustig",
+  "konu": "Eyfel Kulesi'ni Satan Adam",
+  "baslik": "Eyfel Kulesi'ni Satan Adam",
+  "aciklama": "Tarihin en cesur dolandırıcısı, bunu iki kez denedi. #dolandırıcı #paris #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Victor_Lustig",
+  "etiketler": [
+   "victor lustig",
+   "eyfel kulesi",
+   "dolandırıcı",
+   "paris",
+   "tarih",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sana ne satsalar inanırdın?",
+  "ana_gorsel": "eiffel tower",
+  "okunuslar": {
+   "Lustig": "lustig"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir dolandırıcı, Eyfel Kulesi'ni hurda diye sattı.",
+    "gorsel": [
+     "eiffel tower",
+     "paris",
+     "tower"
+    ]
+   },
+   {
+    "metin": "Yirmili yıllarda Paris'te kulenin bakımı çok pahalıya geliyordu. Gazeteler bunu yazıyordu.",
+    "gorsel": [
+     "newspaper",
+     "paris street",
+     "paris"
+    ]
+   },
+   {
+    "metin": "Victor Lustig bu haberi okudu ve kendini devlet görevlisi gibi tanıttı.",
+    "gorsel": [
+     "man suit",
+     "suit",
+     "businessman"
+    ]
+   },
+   {
+    "metin": "Hurdacıları lüks bir otele çağırdı. Kule sökülecek ama bu bir sır dedi.",
+    "gorsel": [
+     "luxury hotel",
+     "hotel lobby",
+     "hotel"
+    ]
+   },
+   {
+    "metin": "Hurdacılardan biri inandı ve parayı ödedi. Lustig parayı alıp ortadan kayboldu.",
+    "gorsel": [
+     "suitcase money",
+     "money",
+     "train station"
+    ]
+   },
+   {
+    "metin": "Adam o kadar utandı ki polise gidemedi.",
+    "gorsel": [
+     "sad man",
+     "rain window",
+     "man thinking"
+    ]
+   },
+   {
+    "metin": "Bunu fark eden Lustig Paris'e geri döndü. Ve aynı kuleyi bir kez daha satmaya kalktı.",
+    "gorsel": [
+     "eiffel tower",
+     "paris night",
+     "paris"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hayvan",
+  "kanca": "KEDİ İSTASYON ŞEFİ",
+  "madde": "Tama (cat)",
+  "konu": "Bir Kedi Batan Tren Hattını Kurtardı",
+  "baslik": "Bir Kedi Batan Tren Hattını Kurtardı",
+  "aciklama": "Maaşı mama, şapkası özel dikim. #kedi #japonya #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Tama_(cat)",
+  "etiketler": [
+   "tama",
+   "kedi",
+   "japonya",
+   "istasyon şefi",
+   "tren",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Kedin hangi işi yapardı?",
+  "ana_gorsel": "cat",
+  "okunuslar": {
+   "Tama": "tama"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu kedi, kapanmak üzere olan bir tren hattını kurtardı.",
+    "gorsel": [
+     "calico cat",
+     "cat",
+     "kitten"
+    ]
+   },
+   {
+    "metin": "Japonya'daki küçük istasyonda para bitmişti. Bütün görevliler işten çıkarılmıştı.",
+    "gorsel": [
+     "japan train",
+     "train station",
+     "train"
+    ]
+   },
+   {
+    "metin": "İstasyonun yanında Tama adında bir kedi yaşıyordu.",
+    "gorsel": [
+     "street cat",
+     "cat",
+     "cats"
+    ]
+   },
+   {
+    "metin": "2007'de şirket çılgın bir karar aldı ve kediyi istasyon şefi yaptı.",
+    "gorsel": [
+     "cat portrait",
+     "cat",
+     "cat eyes"
+    ]
+   },
+   {
+    "metin": "Ona özel minik bir şapka diktirdiler. Maaşı da bir yıllık kedi mamasıydı.",
+    "gorsel": [
+     "cat food",
+     "cat eating",
+     "cat"
+    ]
+   },
+   {
+    "metin": "Tek görevi yolcuları karşılamaktı. İnsanlar sırf onu görmek için trene binmeye başladı.",
+    "gorsel": [
+     "japan train",
+     "people station",
+     "train"
+    ]
+   },
+   {
+    "metin": "Tama bölgeye bir milyar yenden fazla kazandırdı. Bugün o istasyonda hâlâ bir kedi görev yapıyor.",
+    "gorsel": [
+     "japan",
+     "cat sleeping",
+     "cat"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "gizem",
+  "kanca": "YAYINI KİM KESTİ?",
+  "madde": "Max Headroom signal hijackings",
+  "konu": "Maskeli Biri Televizyon Yayınını Ele Geçirdi",
+  "baslik": "Maskeli Biri Televizyon Yayınını Ele Geçirdi",
+  "aciklama": "1987'den beri bulunamadı. #gizem #televizyon #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+  "etiketler": [
+   "yayın korsanı",
+   "max headroom",
+   "gizem",
+   "televizyon",
+   "chicago",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence kimdi?",
+  "ana_gorsel": "television",
+  "okunuslar": {
+   "Chicago": "şikago",
+   "Doctor": "doktor",
+   "Who": "hu"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Maskeli biri canlı yayını ele geçirdi. Kim olduğu hâlâ bilinmiyor.",
+    "gorsel": [
+     "tv static",
+     "old television",
+     "television"
+    ]
+   },
+   {
+    "metin": "Yıl 1987. Chicago'da akşam haberleri yayındaydı ve sıra spora gelmişti.",
+    "gorsel": [
+     "chicago",
+     "news studio",
+     "city night"
+    ]
+   },
+   {
+    "metin": "Ekran birden karardı. Karşılarında maskeli, sallanan bir adam vardı.",
+    "gorsel": [
+     "tv noise",
+     "mask",
+     "television"
+    ]
+   },
+   {
+    "metin": "Ses yoktu, sadece bir uğultu duyuluyordu. Teknisyenler yayını zar zor geri aldı.",
+    "gorsel": [
+     "control room",
+     "cables",
+     "antenna"
+    ]
+   },
+   {
+    "metin": "Herkes bitti sandı. Ama iki saat sonra aynı adam başka bir kanalda belirdi.",
+    "gorsel": [
+     "old tv",
+     "television",
+     "living room"
+    ]
+   },
+   {
+    "metin": "Bu kez sesi de vardı. Bir buçuk dakika saçma sapan konuştu ve kayboldu.",
+    "gorsel": [
+     "microphone",
+     "tv static",
+     "screen"
+    ]
+   },
+   {
+    "metin": "Yetkililer peşine düştü ama onu hiç bulamadı.",
+    "gorsel": [
+     "detective",
+     "flashlight",
+     "night city"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "BATIRAN KAMPANYA",
+  "madde": "Hoover free flights promotion",
+  "konu": "Süpürge Alana Amerika Bileti Verdiler, Battılar",
+  "baslik": "Süpürge Alana Amerika Bileti Verdiler, Battılar",
+  "aciklama": "Tarihin en kötü kampanyası. #kampanya #pazarlama #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+  "etiketler": [
+   "hoover",
+   "kampanya",
+   "pazarlama hatası",
+   "uçak bileti",
+   "ingiltere",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen olsan kaç süpürge alırdın?",
+  "ana_gorsel": "airplane",
+  "okunuslar": {
+   "Hoover": "huvır"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir şirket süpürge alana Amerika bileti verdi. Ve bu kampanya onu bitirdi.",
+    "gorsel": [
+     "vacuum cleaner",
+     "airplane",
+     "plane"
+    ]
+   },
+   {
+    "metin": "Yıl 1992. Hoover'ın İngiltere'deki depoları satılmayan süpürgelerle doluydu.",
+    "gorsel": [
+     "warehouse",
+     "boxes",
+     "shelves"
+    ]
+   },
+   {
+    "metin": "Akıllarına bir fikir geldi. Yüz sterlinlik alışverişe iki kişilik uçak bileti.",
+    "gorsel": [
+     "shopping",
+     "sale",
+     "store"
+    ]
+   },
+   {
+    "metin": "Biletler altı yüz sterlin ediyordu. Yani süpürge bedavadan ucuzdu.",
+    "gorsel": [
+     "airplane ticket",
+     "passport",
+     "airport"
+    ]
+   },
+   {
+    "metin": "Çoğu insan formlarla uğraşmaz diye düşündüler. Ama herkes uğraştı.",
+    "gorsel": [
+     "filling form",
+     "writing",
+     "paperwork"
+    ]
+   },
+   {
+    "metin": "Talep patlayınca şirket sözünden döndü. Müşteriler mahkemeye koştu.",
+    "gorsel": [
+     "people queue",
+     "crowd",
+     "protest"
+    ]
+   },
+   {
+    "metin": "Zarar o kadar büyüktü ki şirketin Avrupa kolu sonunda rakibine satıldı.",
+    "gorsel": [
+     "closed shop",
+     "empty office",
+     "office"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "teknoloji",
+  "kanca": "700 DOLARLIK MEYVE SUYU MAKİNESİ",
+  "madde": "Juicero",
+  "konu": "700 Dolarlık Makineyi Elle Yendiler",
+  "baslik": "700 Dolarlık Makineyi Elle Yendiler",
+  "aciklama": "120 milyon dolar yatırım, bir çift el. #teknoloji #girişim #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Juicero",
+  "etiketler": [
+   "juicero",
+   "teknoloji fiyaskosu",
+   "girişim",
+   "silikon vadisi",
+   "meyve suyu",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Aldığın en gereksiz şey neydi?",
+  "ana_gorsel": "juice",
+  "okunuslar": {
+   "Juicero": "cusero"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu meyve suyu makinesi yedi yüz dolardı. Ama aslında ona hiç gerek yoktu.",
+    "gorsel": [
+     "juice",
+     "juicer",
+     "orange juice"
+    ]
+   },
+   {
+    "metin": "Adı Juicero'ydu. İnternete bağlanıyor, özel paketleri sıkıp bardağa dolduruyordu.",
+    "gorsel": [
+     "smart kitchen",
+     "kitchen",
+     "smartphone"
+    ]
+   },
+   {
+    "metin": "Yatırımcılar bayıldı. Şirkete tam yüz yirmi milyon dolar verdiler.",
+    "gorsel": [
+     "business meeting",
+     "handshake",
+     "money"
+    ]
+   },
+   {
+    "metin": "Sonra gazeteciler basit bir şey denedi. Paketi makineye koymadılar, elleriyle sıktılar.",
+    "gorsel": [
+     "hands",
+     "squeezing lemon",
+     "hand"
+    ]
+   },
+   {
+    "metin": "Sonuç aynıydı. Aynı meyve suyu, neredeyse aynı miktarda.",
+    "gorsel": [
+     "glass juice",
+     "orange juice",
+     "juice"
+    ]
+   },
+   {
+    "metin": "Videoyu gören herkes dalga geçti. Şirket isteyene parasını geri verdi.",
+    "gorsel": [
+     "people laughing",
+     "phone laughing",
+     "smartphone"
+    ]
+   },
+   {
+    "metin": "Birkaç ay sonra da tamamen kapandı.",
+    "gorsel": [
+     "closed sign",
+     "empty office",
+     "closed shop"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "tarih",
+  "kanca": "ORDU KUŞLARA YENİLDİ",
+  "madde": "Emu War",
+  "konu": "Avustralya Ordusu Kuşlara Karşı Kaybetti",
+  "baslik": "Avustralya Ordusu Kuşlara Karşı Kaybetti",
+  "aciklama": "Evet, adı gerçekten Emu Savaşı. #tarih #avustralya #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Emu_War",
+  "etiketler": [
+   "emu savaşı",
+   "avustralya",
+   "ordu",
+   "kuşlar",
+   "tarih",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence kuşların komutanı kimdi?",
+  "ana_gorsel": "emu",
+  "okunuslar": {
+   "Emu": "emu"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Avustralya ordusu kuşlarla savaştı. Ve kaybetti.",
+    "gorsel": [
+     "emu",
+     "ostrich",
+     "australia"
+    ]
+   },
+   {
+    "metin": "Yıl 1932. Yirmi bin dev emu, çiftçilerin tarlalarına daldı.",
+    "gorsel": [
+     "wheat field",
+     "emu",
+     "farm"
+    ]
+   },
+   {
+    "metin": "Buğdayı yiyor, çitleri yıkıyorlardı. Çiftçiler çareyi orduyu çağırmakta buldu.",
+    "gorsel": [
+     "fence field",
+     "wheat",
+     "farmer"
+    ]
+   },
+   {
+    "metin": "Askerler makineli tüfekler ve on bin mermiyle geldi. Kolay iş sanıyorlardı.",
+    "gorsel": [
+     "soldiers",
+     "army",
+     "military"
+    ]
+   },
+   {
+    "metin": "Ama emular küçük gruplara ayrılıp kaçtı. Saatlerce koştular, bir türlü yakalanmadılar.",
+    "gorsel": [
+     "ostrich running",
+     "emu",
+     "birds running"
+    ]
+   },
+   {
+    "metin": "Komutan sonunda pes etti. Kuşları tanka benzetti.",
+    "gorsel": [
+     "tank",
+     "desert dust",
+     "dust"
+    ]
+   },
+   {
+    "metin": "Ordu geri çekildi, gazeteler dalga geçti. Emular ise tarlada kaldı.",
+    "gorsel": [
+     "emu",
+     "australia",
+     "field sunset"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "120 YILDIR YANAN AMPUL",
+  "madde": "Centennial Light",
+  "konu": "1901'den Beri Yanan Ampul",
+  "baslik": "1901'den Beri Yanan Ampul",
+  "aciklama": "Evdeki ampul neden bir yılda patlıyor o zaman? #teknoloji #ampul #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Centennial_Light",
+  "etiketler": [
+   "yüzyıllık ampul",
+   "ampul",
+   "itfaiye",
+   "rekor",
+   "teknoloji",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Evindeki en eski eşya ne?",
+  "ana_gorsel": "light bulb",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu ampul yüz yirmi yıldan uzun süredir yanıyor.",
+    "gorsel": [
+     "light bulb",
+     "bulb",
+     "lamp"
+    ]
+   },
+   {
+    "metin": "İlk kez 1901'de, Kaliforniya'da bir itfaiye istasyonunda yakıldı.",
+    "gorsel": [
+     "fire station",
+     "fire truck",
+     "firefighter"
+    ]
+   },
+   {
+    "metin": "O günden beri dünya savaşları oldu, insan aya gitti. Ampul ise yanmaya devam etti.",
+    "gorsel": [
+     "moon",
+     "time lapse",
+     "stars"
+    ]
+   },
+   {
+    "metin": "Bu sürede sadece birkaç kez, kısa süreliğine söndü.",
+    "gorsel": [
+     "light switch",
+     "dark room",
+     "bulb"
+    ]
+   },
+   {
+    "metin": "Uzmanlara göre sırrı sağlam yapılması ve neredeyse hiç kapatılmaması.",
+    "gorsel": [
+     "glass blowing",
+     "light bulb",
+     "filament"
+    ]
+   },
+   {
+    "metin": "Artık eskisi kadar parlak değil. Işığı bir gece lambası kadar.",
+    "gorsel": [
+     "night light",
+     "lamp",
+     "candle"
+    ]
+   },
+   {
+    "metin": "Ama rekorlar kitabında. Senin ampulün ise geçen yıl patladı.",
+    "gorsel": [
+     "broken bulb",
+     "light bulb",
+     "lamp"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "KENDİ BULMACASINI ÇÖZEMEDİ",
+  "madde": "Rubik's Cube",
+  "konu": "Rubik Küpü'nü İcat Eden de Çözemedi",
+  "baslik": "Rubik Küpü'nü İcat Eden de Çözemedi",
+  "aciklama": "Kendi yaptığı küple bir ay uğraştı. #rubikküpü #icat #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+  "etiketler": [
+   "rubik küpü",
+   "icatlar",
+   "bulmaca",
+   "macaristan",
+   "oyuncak",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen kaç dakikada çözüyorsun?",
+  "ana_gorsel": "rubik cube",
+  "okunuslar": {
+   "Rubik": "rubik"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Rubik Küpü'nü icat eden adam, kendi küpünü çözemedi.",
+    "gorsel": [
+     "rubik cube",
+     "cube",
+     "puzzle"
+    ]
+   },
+   {
+    "metin": "Yıl 1974. Macar bir mimarlık hocası, parçaları dönen ama dağılmayan bir küp yaptı.",
+    "gorsel": [
+     "architect",
+     "wood workshop",
+     "drawing"
+    ]
+   },
+   {
+    "metin": "Bunun bir bulmaca olduğunu bilmiyordu bile. Küpü karıştırana kadar.",
+    "gorsel": [
+     "rubik cube",
+     "hands cube",
+     "puzzle"
+    ]
+   },
+   {
+    "metin": "Düzeltmek istedi ama olmadı. Çevirdikçe daha da karıştı.",
+    "gorsel": [
+     "colorful",
+     "rubik cube",
+     "colors"
+    ]
+   },
+   {
+    "metin": "Deneye yanıla çözmesi tam bir ayını aldı.",
+    "gorsel": [
+     "calendar",
+     "clock",
+     "night desk"
+    ]
+   },
+   {
+    "metin": "Sonra küp bütün dünyaya yayıldı. Yaklaşık beş yüz milyon tane satıldı.",
+    "gorsel": [
+     "toy store",
+     "toys",
+     "crowd"
+    ]
+   },
+   {
+    "metin": "Bugün gençler onu saniyeler içinde çözüyor. Mucidi ise bir ay uğraşmıştı.",
+    "gorsel": [
+     "rubik cube",
+     "stopwatch",
+     "puzzle"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "tarih",
+  "kanca": "GÖL BİR DELİKTEN AKTI",
+  "madde": "Lake Peigneur",
+  "konu": "Yanlış Yeri Deldiler, Koca Göl Yok Oldu",
+  "baslik": "Yanlış Yeri Deldiler, Koca Göl Yok Oldu",
+  "aciklama": "Bir sondaj hatası, dev bir girdap. #doğa #inanılmaz #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Lake_Peigneur",
+  "etiketler": [
+   "peigneur gölü",
+   "girdap",
+   "sondaj",
+   "felaket",
+   "louisiana",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Orada olsan ne yapardın?",
+  "ana_gorsel": "lake",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir sondaj hatası koca bir gölü yerin dibine akıttı.",
+    "gorsel": [
+     "lake",
+     "water vortex",
+     "whirlpool"
+    ]
+   },
+   {
+    "metin": "Yıl 1980. Amerika'da bir ekip, sığ bir gölde petrol arıyordu.",
+    "gorsel": [
+     "oil rig",
+     "drilling",
+     "lake"
+    ]
+   },
+   {
+    "metin": "Bilmedikleri bir şey vardı. Gölün altında dev bir tuz madeni uzanıyordu.",
+    "gorsel": [
+     "salt mine",
+     "cave",
+     "mine"
+    ]
+   },
+   {
+    "metin": "Matkap madenin tavanını deldi. Göl, banyo küveti gibi boşalmaya başladı.",
+    "gorsel": [
+     "whirlpool",
+     "water drain",
+     "vortex"
+    ]
+   },
+   {
+    "metin": "Oluşan girdap sondaj kulesini, on bir mavnayı ve ağaçları yuttu.",
+    "gorsel": [
+     "whirlpool",
+     "storm water",
+     "flood"
+    ]
+   },
+   {
+    "metin": "Madende elli beş kişi vardı. Hepsi zamanında kaçmayı başardı.",
+    "gorsel": [
+     "miners",
+     "tunnel light",
+     "tunnel"
+    ]
+   },
+   {
+    "metin": "Sonra deniz geri aktı ve birkaç günlüğüne elli metrelik bir şelale oluştu. Batan mavnaların dokuzu da su yüzüne fırladı.",
+    "gorsel": [
+     "waterfall",
+     "big waterfall",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "TUTMAYAN YAPIŞTIRICI",
+  "madde": "Post-it note",
+  "konu": "Başarısız Yapıştırıcıdan Çıkan Dev İcat",
+  "baslik": "Başarısız Yapıştırıcıdan Çıkan Dev İcat",
+  "aciklama": "İşe yaramayan şey nasıl herkesin masasına girdi? #icat #ilginç #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Post-it_note",
+  "etiketler": [
+   "post-it",
+   "yapışkan not",
+   "icat",
+   "tesadüf",
+   "yapıştırıcı",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Senin en işe yarayan hatan ne?",
+  "ana_gorsel": "sticky notes",
+  "okunuslar": {
+   "Post-it": "postit"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir bilim insanı dünyanın en güçlü yapıştırıcısını yapmak istedi. Tam tersi oldu.",
+    "gorsel": [
+     "glue",
+     "laboratory",
+     "scientist"
+    ]
+   },
+   {
+    "metin": "Yıl 1968. Çıkan şey zar zor tutuyordu. Üstelik çekince hemen ayrılıyordu.",
+    "gorsel": [
+     "sticky notes",
+     "paper",
+     "laboratory"
+    ]
+   },
+   {
+    "metin": "Beş yıl boyunca herkese anlattı. Ama kimse bununla ne yapacağını bilemedi.",
+    "gorsel": [
+     "boring meeting",
+     "office",
+     "presentation"
+    ]
+   },
+   {
+    "metin": "Sonra bir iş arkadaşının derdi oldu. Kitabının arasındaki ayraçlar sürekli düşüyordu.",
+    "gorsel": [
+     "book pages",
+     "bookmark",
+     "book"
+    ]
+   },
+   {
+    "metin": "O zayıf yapıştırıcı aklına geldi. Kağıda sürdü ve ayraç yerinde kaldı.",
+    "gorsel": [
+     "writing note",
+     "sticky notes",
+     "paper"
+    ]
+   },
+   {
+    "metin": "Yapışkan notlar böyle doğdu. Sarı renk bile tesadüftü.",
+    "gorsel": [
+     "yellow paper",
+     "sticky notes",
+     "yellow"
+    ]
+   },
+   {
+    "metin": "Çünkü yan laboratuvarda sadece sarı kağıt vardı.",
+    "gorsel": [
+     "laboratory",
+     "sticky notes",
+     "office desk"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "CEBİNDEKİ ÇİKOLATA ERİDİ",
+  "madde": "Percy Spencer",
+  "konu": "Mikrodalga Fırın Eriyen Çikolatayla Bulundu",
+  "baslik": "Mikrodalga Fırın Eriyen Çikolatayla Bulundu",
+  "aciklama": "Cebindeki atıştırmalık eridi, mutfak değişti. #icat #bilim #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Percy_Spencer",
+  "etiketler": [
+   "mikrodalga",
+   "percy spencer",
+   "icatlar",
+   "tesadüf",
+   "bilim",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Mikrodalgada en son ne patlattın?",
+  "ana_gorsel": "microwave",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Mikrodalga fırın, cebinde çikolatası eriyen bir adam sayesinde bulundu.",
+    "gorsel": [
+     "chocolate",
+     "melted chocolate",
+     "microwave"
+    ]
+   },
+   {
+    "metin": "Adam ilkokulu bile bitirememişti. Ama radarlar konusunda dünyanın en iyilerinden biriydi.",
+    "gorsel": [
+     "radar",
+     "antenna",
+     "engineer"
+    ]
+   },
+   {
+    "metin": "Bir gün çalışan bir radarın önünde durdu. Cebindeki çikolatanın eridiğini fark etti.",
+    "gorsel": [
+     "radar",
+     "chocolate",
+     "laboratory"
+    ]
+   },
+   {
+    "metin": "Bunu daha önce görenler de olmuştu. Ama nedenini merak eden ilk kişi oydu.",
+    "gorsel": [
+     "man thinking",
+     "scientist",
+     "experiment"
+    ]
+   },
+   {
+    "metin": "Hemen mısır taneleri getirdi ve cihaza tuttu. Mısırlar patladı.",
+    "gorsel": [
+     "popcorn",
+     "corn",
+     "movie popcorn"
+    ]
+   },
+   {
+    "metin": "Sonra bir yumurta denedi. O da bir iş arkadaşının suratına patladı.",
+    "gorsel": [
+     "egg",
+     "broken egg",
+     "eggs"
+    ]
+   },
+   {
+    "metin": "Bugün mutfağındaki o kutu, işte bu denemelerden çıktı.",
+    "gorsel": [
+     "microwave",
+     "kitchen",
+     "cooking"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "ROBOTUN İÇİNDEN İNSAN ÇIKTI",
+  "madde": "Mechanical Turk",
+  "konu": "Napolyon'u Yenen Robotun İçinden İnsan Çıktı",
+  "baslik": "Napolyon'u Yenen Robotun İçinden İnsan Çıktı",
+  "aciklama": "84 yıl boyunca herkesi kandırdı. #satranç #robot #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "etiketler": [
+   "mekanik türk",
+   "satranç",
+   "robot",
+   "napolyon",
+   "tarih",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen anlar mıydın?",
+  "ana_gorsel": "chess",
+  "okunuslar": {
+   "Napolyon": "napolyon"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Satranç oynayan bir robot Napolyon'u yendi. Ama sırrı içindeydi.",
+    "gorsel": [
+     "chess",
+     "chess board",
+     "robot"
+    ]
+   },
+   {
+    "metin": "Yıl 1770. Viyana sarayına Osmanlı kıyafetli bir makine getirildi.",
+    "gorsel": [
+     "palace",
+     "vienna",
+     "castle"
+    ]
+   },
+   {
+    "metin": "Kolunu oynatıyor, taşları kendi kendine sürüyordu. Kapağını açtıklarında içinde dişliler görünüyordu.",
+    "gorsel": [
+     "gears",
+     "clockwork",
+     "chess"
+    ]
+   },
+   {
+    "metin": "Herkes hayran kaldı. Napolyon'u da, Benjamin Franklin'i de yendi.",
+    "gorsel": [
+     "chess pieces",
+     "king chess",
+     "chess"
+    ]
+   },
+   {
+    "metin": "Seksen dört yıl boyunca bütün dünyayı gezdi.",
+    "gorsel": [
+     "old map",
+     "horse carriage",
+     "travel"
+    ]
+   },
+   {
+    "metin": "Oysa kutunun içinde gerçek bir insan saklanıyordu. Mum ışığında oturup kolları gizlice oynatıyordu.",
+    "gorsel": [
+     "candle",
+     "candle dark",
+     "hands dark"
+    ]
+   },
+   {
+    "metin": "Yani ilk satranç robotu, aslında sıkışmış bir satranç ustasıydı.",
+    "gorsel": [
+     "chess",
+     "checkmate",
+     "chess player"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hayvan",
+  "kanca": "GENERAL PENGUEN",
+  "madde": "Nils Olav",
+  "konu": "Bu Penguen Norveç Ordusunda General",
+  "baslik": "Bu Penguen Norveç Ordusunda General",
+  "aciklama": "Maaşı yok ama selamı var. #penguen #norveç #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Nils_Olav",
+  "etiketler": [
+   "nils olav",
+   "penguen",
+   "norveç",
+   "general",
+   "iskoçya",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Hangi hayvan general olmalı?",
+  "ana_gorsel": "penguin",
+  "okunuslar": {
+   "Nils": "nils",
+   "Olav": "olav",
+   "Edinburgh": "edinbıra"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu penguen, Norveç ordusunda general.",
+    "gorsel": [
+     "penguin",
+     "king penguin",
+     "penguins"
+    ]
+   },
+   {
+    "metin": "Üstelik Norveç'te değil, İskoçya'daki Edinburgh Hayvanat Bahçesi'nde yaşıyor.",
+    "gorsel": [
+     "edinburgh",
+     "scotland",
+     "penguin"
+    ]
+   },
+   {
+    "metin": "Her şey 1972'de başladı. Norveçli askerler gösteri için gelmişti ve bir pengueni evlat edindiler.",
+    "gorsel": [
+     "marching soldiers",
+     "soldiers",
+     "parade"
+    ]
+   },
+   {
+    "metin": "Adını Nils Olav koydular ve ona küçük bir rütbe verdiler.",
+    "gorsel": [
+     "penguin walking",
+     "king penguin",
+     "penguin"
+    ]
+   },
+   {
+    "metin": "Askerler her geldiğinde onu terfi ettirdi. Çavuş oldu, albay oldu, sonra şövalye ilan edildi.",
+    "gorsel": [
+     "medal",
+     "sword",
+     "military"
+    ]
+   },
+   {
+    "metin": "Törende yüz otuz asker onun önünde sıraya dizildi.",
+    "gorsel": [
+     "soldiers",
+     "guard",
+     "parade"
+    ]
+   },
+   {
+    "metin": "Bugün bu görevi üçüncü Nils Olav sürdürüyor. Ve 2023'ten beri tümgeneral.",
+    "gorsel": [
+     "penguin",
+     "penguins",
+     "king penguin"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "spor",
+  "kanca": "PEYNİR PEŞİNDE YUVARLANDILAR",
+  "madde": "Cooper's Hill Cheese-Rolling and Wake",
+  "konu": "Peynirin Peşinden Dik Tepeden Atlayan İnsanlar",
+  "baslik": "Peynirin Peşinden Dik Tepeden Atlayan İnsanlar",
+  "aciklama": "Dünyanın en acı veren yarışı. #spor #ingiltere #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake",
+  "etiketler": [
+   "peynir yuvarlama",
+   "tuhaf yarışlar",
+   "ingiltere",
+   "spor",
+   "gelenek",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen katılır mıydın?",
+  "ana_gorsel": "cheese",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu insanlar bir tekerlek peynir için kendilerini tepeden atıyor.",
+    "gorsel": [
+     "cheese",
+     "cheese wheel",
+     "green hill"
+    ]
+   },
+   {
+    "metin": "İngiltere'de her yıl yapılan bu yarışın kuralı çok basit.",
+    "gorsel": [
+     "english countryside",
+     "green hill",
+     "england"
+    ]
+   },
+   {
+    "metin": "Dik bir tepeden peynir yuvarlanıyor. Herkes de peşinden koşuyor.",
+    "gorsel": [
+     "green hill",
+     "rolling",
+     "running hill"
+    ]
+   },
+   {
+    "metin": "Ama tepe o kadar dik ki koşmak neredeyse imkansız. Çoğu takla ata ata iniyor.",
+    "gorsel": [
+     "falling man",
+     "tumbling",
+     "grass hill"
+    ]
+   },
+   {
+    "metin": "Peynir bir saniye önden gidiyor. Neredeyse kimse onu yakalayamıyor.",
+    "gorsel": [
+     "speed",
+     "motion blur",
+     "grass"
+    ]
+   },
+   {
+    "metin": "O yüzden aşağıya ilk ulaşan kazanıyor. Ödülü de tabii ki o peynir.",
+    "gorsel": [
+     "cheese",
+     "winner",
+     "celebration"
+    ]
+   },
+   {
+    "metin": "Bu gelenek en az 1836'dan beri sürüyor. Japonya'dan, Avustralya'dan bile gelip katılanlar var.",
+    "gorsel": [
+     "crowd cheering",
+     "audience",
+     "flags"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "bilim",
+  "kanca": "DÜNYANIN EN DERİN DELİĞİ",
+  "madde": "Kola Superdeep Borehole",
+  "konu": "Dünyanın En Derin Deliği Neden Yarım Kaldı?",
+  "baslik": "Dünyanın En Derin Deliği Neden Yarım Kaldı?",
+  "aciklama": "12 kilometre indiler, sonra durmak zorunda kaldılar. #bilim #dünya #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "etiketler": [
+   "kola kuyusu",
+   "en derin delik",
+   "sovyetler",
+   "jeoloji",
+   "bilim",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence aşağıda ne var?",
+  "ana_gorsel": "drilling",
+  "okunuslar": {
+   "Kola": "kola"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Dünyanın en derin deliği, bir yemek tabağı kadar dar.",
+    "gorsel": [
+     "drilling",
+     "hole",
+     "metal"
+    ]
+   },
+   {
+    "metin": "Yıl 1970. Sovyet bilim insanları yerkabuğunu delmeye karar verdi.",
+    "gorsel": [
+     "drilling rig",
+     "snow landscape",
+     "industry"
+    ]
+   },
+   {
+    "metin": "Yıllarca durmadan kazdılar. Everest'in yüksekliğini bile geçtiler.",
+    "gorsel": [
+     "mountain peak",
+     "mountain",
+     "snow mountain"
+    ]
+   },
+   {
+    "metin": "1989'da on iki kilometreden fazla derine indiler.",
+    "gorsel": [
+     "deep",
+     "tunnel",
+     "cave"
+    ]
+   },
+   {
+    "metin": "Hedef on beş kilometreydi. Ama aşağısı bekledikleri gibi değildi.",
+    "gorsel": [
+     "lava",
+     "rock",
+     "geology"
+    ]
+   },
+   {
+    "metin": "Sıcaklık yüz seksen dereceye ulaştı. Böyle bir sıcakta kazmak imkansız hale geldi.",
+    "gorsel": [
+     "lava",
+     "fire",
+     "heat"
+    ]
+   },
+   {
+    "metin": "Proje durdu. Deliğin ağzını bugün paslı bir metal kapak kapatıyor.",
+    "gorsel": [
+     "rusty metal",
+     "rust",
+     "abandoned factory"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "teknoloji",
+  "kanca": "1000 DOLARLIK BOŞ UYGULAMA",
+  "madde": "I Am Rich",
+  "konu": "1000 Dolarlık Uygulama Hiçbir Şey Yapmıyordu",
+  "baslik": "1000 Dolarlık Uygulama Hiçbir Şey Yapmıyordu",
+  "aciklama": "Yine de 8 kişi satın aldı. #uygulama #iphone #shorts\n\nKaynak: https://en.wikipedia.org/wiki/I_Am_Rich",
+  "etiketler": [
+   "i am rich",
+   "iphone",
+   "uygulama",
+   "pahalı",
+   "teknoloji",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Kim alır bunu, etiketle!",
+  "ana_gorsel": "smartphone",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu uygulama bin dolardı. Ve kelimenin tam anlamıyla hiçbir şey yapmıyordu.",
+    "gorsel": [
+     "smartphone",
+     "phone hand",
+     "phone"
+    ]
+   },
+   {
+    "metin": "Yıl 2008. Telefonlarda uygulama mağazası daha yeni açılmıştı.",
+    "gorsel": [
+     "smartphone",
+     "typing phone",
+     "phone"
+    ]
+   },
+   {
+    "metin": "Bir yazılımcı, insanların bir doları geçen uygulamalardan şikayet ettiğini gördü.",
+    "gorsel": [
+     "programmer",
+     "laptop typing",
+     "computer"
+    ]
+   },
+   {
+    "metin": "Şaka olsun diye Ben Zenginim adında bir uygulama yaptı.",
+    "gorsel": [
+     "gold",
+     "luxury",
+     "diamond"
+    ]
+   },
+   {
+    "metin": "Açınca ekranda sadece parlayan kırmızı bir taş görünüyordu. Hepsi bu.",
+    "gorsel": [
+     "red gem",
+     "ruby",
+     "diamond"
+    ]
+   },
+   {
+    "metin": "Fiyatını izin verilen en yüksek tutara koydu. Sekiz kişi gerçekten satın aldı.",
+    "gorsel": [
+     "credit card",
+     "money",
+     "shopping online"
+    ]
+   },
+   {
+    "metin": "İçlerinden biri, yanlışlıkla bastım dedi. Uygulama da bir gün dolmadan mağazadan kaldırıldı.",
+    "gorsel": [
+     "shocked man",
+     "phone",
+     "surprised"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "MONA LİSA'YI ÇALAN ADAM",
+  "madde": "Vincenzo Peruggia",
+  "konu": "Mona Lisa'yı Müzenin Eski Çalışanı Çaldı",
+  "baslik": "Mona Lisa'yı Müzenin Eski Çalışanı Çaldı",
+  "aciklama": "İnsanlar boş duvarı görmek için sıraya girdi. #monalisa #soygun #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "etiketler": [
+   "mona lisa",
+   "louvre",
+   "soygun",
+   "paris",
+   "sanat",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Çalsan nereye saklardın?",
+  "ana_gorsel": "museum",
+  "okunuslar": {
+   "Louvre": "luvr",
+   "Picasso": "pikasso"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Mona Lisa'yı çalan adam, müzenin eski çalışanıydı.",
+    "gorsel": [
+     "museum",
+     "art gallery",
+     "gallery"
+    ]
+   },
+   {
+    "metin": "Yıl 1911. Müze o gün kapalıydı. Adam beyaz iş önlüğüyle içeri girdi.",
+    "gorsel": [
+     "empty museum",
+     "museum",
+     "corridor"
+    ]
+   },
+   {
+    "metin": "Tabloyu duvardan indirdi, çerçevesini söktü ve kapıdan çıktı.",
+    "gorsel": [
+     "picture frame",
+     "frame",
+     "door"
+    ]
+   },
+   {
+    "metin": "Çıkarken kilitli kapıyı bile bir tesisatçı açtı. Onu çalışan sanmıştı.",
+    "gorsel": [
+     "door lock",
+     "keys",
+     "old door"
+    ]
+   },
+   {
+    "metin": "Hırsızlık ancak ertesi gün fark edildi. Polis Picasso'yu bile sorguya çekti.",
+    "gorsel": [
+     "police",
+     "detective",
+     "paris old"
+    ]
+   },
+   {
+    "metin": "İnsanlar bu kez boş duvarı görmek için müzeye akın etti.",
+    "gorsel": [
+     "people queue",
+     "crowd museum",
+     "crowd"
+    ]
+   },
+   {
+    "metin": "Tablo ise iki yıl boyunca adamın evindeki sandıkta durdu. Satmaya kalkınca yakalandı.",
+    "gorsel": [
+     "old trunk",
+     "suitcase",
+     "wooden box"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "tarih",
+  "kanca": "SAVAŞ ÇIKARAN DOMUZ",
+  "madde": "Pig War (1859)",
+  "konu": "Bir Domuz Yüzünden Savaşın Eşiğine Geldiler",
+  "baslik": "Bir Domuz Yüzünden Savaşın Eşiğine Geldiler",
+  "aciklama": "Tek kurban domuzdu. #tarih #savaş #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Pig_War_(1859)",
+  "etiketler": [
+   "domuz savaşı",
+   "tarih",
+   "ingiltere",
+   "amerika",
+   "ilginç savaşlar",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "En saçma sebepten kiminle kavga ettin?",
+  "ana_gorsel": "pig",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Amerika ile İngiltere bir domuz yüzünden savaşın eşiğine geldi.",
+    "gorsel": [
+     "pig",
+     "piglet",
+     "farm"
+    ]
+   },
+   {
+    "metin": "Yıl 1859. İki ülke de küçük bir adanın kendisine ait olduğunu söylüyordu.",
+    "gorsel": [
+     "island",
+     "small island",
+     "sea"
+    ]
+   },
+   {
+    "metin": "Adada bir Amerikalı çiftçi, bahçesinde patates yiyen bir domuz buldu ve onu vurdu.",
+    "gorsel": [
+     "potatoes",
+     "farm field",
+     "pig"
+    ]
+   },
+   {
+    "metin": "Domuz İngiliz komşusunundu. Çiftçi on dolar teklif etti, komşusu yüz dolar istedi.",
+    "gorsel": [
+     "coins",
+     "money",
+     "neighbors"
+    ]
+   },
+   {
+    "metin": "Anlaşamadılar ve iş büyüdü. Amerika asker gönderdi, İngiltere savaş gemilerini.",
+    "gorsel": [
+     "old ship",
+     "warship",
+     "ship"
+    ]
+   },
+   {
+    "metin": "İki ordu karşı karşıya geldi ama kimse ilk kurşunu sıkmadı.",
+    "gorsel": [
+     "cannon",
+     "old cannon",
+     "soldiers"
+    ]
+   },
+   {
+    "metin": "Sonuçta tek bir insan bile ölmedi. Savaşın tek kaybı o domuzdu.",
+    "gorsel": [
+     "pig",
+     "sunset island",
+     "farm"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "11 YAŞINDA İCAT ETTİ",
+  "madde": "Popsicle (brand)",
+  "konu": "Çubuklu Buzu 11 Yaşında Bir Çocuk Buldu",
+  "baslik": "Çubuklu Buzu 11 Yaşında Bir Çocuk Buldu",
+  "aciklama": "İçeceğini dışarıda unuttu, tarihe geçti. #icat #dondurma #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Popsicle_(brand)",
+  "etiketler": [
+   "çubuklu dondurma",
+   "icat",
+   "çocuk mucit",
+   "buz",
+   "tesadüf",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "En sevdiğin dondurma hangisi?",
+  "ana_gorsel": "ice cream",
+  "okunuslar": {},
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Çubuklu buzu on bir yaşında bir çocuk icat etti. Hem de unutkanlıktan.",
+    "gorsel": [
+     "popsicle",
+     "ice cream",
+     "ice"
+    ]
+   },
+   {
+    "metin": "Yıl 1905. Küçük Frank, toz içeceği suyla karıştırıyordu.",
+    "gorsel": [
+     "powder drink",
+     "glass water",
+     "lemonade"
+    ]
+   },
+   {
+    "metin": "Bardağı çubuğuyla birlikte dışarıda unuttu. O gece hava dondu.",
+    "gorsel": [
+     "frost",
+     "frozen window",
+     "winter night"
+    ]
+   },
+   {
+    "metin": "Sabah baktığında içecek çubuğa yapışıp donmuştu. Aklına o fikir geldi.",
+    "gorsel": [
+     "ice",
+     "popsicle",
+     "frozen"
+    ]
+   },
+   {
+    "metin": "Yıllar sonra bunu bir baloda insanlara dağıttı ve herkes bayıldı.",
+    "gorsel": [
+     "party",
+     "people party",
+     "celebration"
+    ]
+   },
+   {
+    "metin": "Patentini aldı ve satmaya başladı. İsmini bile çocukları koydu.",
+    "gorsel": [
+     "ice cream shop",
+     "children ice cream",
+     "ice cream"
+    ]
+   },
+   {
+    "metin": "Ama parasız kalınca haklarını sattı. Yıllar sonra, bir daha eskisi gibi olamadım dedi.",
+    "gorsel": [
+     "empty wallet",
+     "old man",
+     "sunset"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "gizem",
+  "kanca": "HARİTADAKİ SAHTE KASABA",
+  "madde": "Agloe, New York",
+  "konu": "Haritaya Uydurma Kasaba Koydular, Gerçek Oldu",
+  "baslik": "Haritaya Uydurma Kasaba Koydular, Gerçek Oldu",
+  "aciklama": "Kopyacıları yakalamak için kurulan tuzak. #harita #gizem #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Agloe,_New_York",
+  "etiketler": [
+   "agloe",
+   "harita",
+   "sahte kasaba",
+   "kağıttan kentler",
+   "tuzak",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Haritaya ne adlı bir yer eklerdin?",
+  "ana_gorsel": "map",
+  "okunuslar": {
+   "Agloe": "eglo"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Haritacılar olmayan bir kasaba uydurdu. Sonra o kasaba gerçek oldu.",
+    "gorsel": [
+     "old map",
+     "map",
+     "compass"
+    ]
+   },
+   {
+    "metin": "Yirmili yıllarda harita çizmek zor işti. Rakipler de emek vermeden kopyalıyordu.",
+    "gorsel": [
+     "drawing map",
+     "map",
+     "desk"
+    ]
+   },
+   {
+    "metin": "İki haritacı bir tuzak kurdu. Boş bir yol kavşağına Agloe diye bir yer yazdılar.",
+    "gorsel": [
+     "country road",
+     "crossroads",
+     "road"
+    ]
+   },
+   {
+    "metin": "Başka bir haritada bu isim çıkarsa kopya ortaya çıkacaktı.",
+    "gorsel": [
+     "magnifying glass",
+     "map",
+     "detective"
+    ]
+   },
+   {
+    "metin": "Birkaç yıl sonra gerçekten çıktı. Hemen hesap sormaya gittiler.",
+    "gorsel": [
+     "office meeting",
+     "map",
+     "business"
+    ]
+   },
+   {
+    "metin": "Ama rakip şirketin cevabı hazırdı. Orada gerçekten Agloe diye bir işletme var.",
+    "gorsel": [
+     "wooden cabin",
+     "cabin",
+     "lodge"
+    ]
+   },
+   {
+    "metin": "Çünkü birileri orada aynı isimle bir balıkçı evi açmıştı. Uydurma kasaba böylece gerçek oldu.",
+    "gorsel": [
+     "forest cabin",
+     "cabin",
+     "forest road"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "gizem",
+  "kanca": "UZAYDAN GELEN 72 SANİYE",
+  "madde": "Wow! signal",
+  "konu": "Uzaydan 72 Saniyelik Gizemli Sinyal Geldi",
+  "baslik": "Uzaydan 72 Saniyelik Gizemli Sinyal Geldi",
+  "aciklama": "Bir daha hiç duyulmadı. #uzay #gizem #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Wow!_signal",
+  "etiketler": [
+   "wow sinyali",
+   "uzaylılar",
+   "uzay",
+   "gizem",
+   "teleskop",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sence kimden geldi?",
+  "ana_gorsel": "space",
+  "okunuslar": {
+   "Wow": "vav"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Uzaydan yetmiş iki saniyelik bir sinyal geldi. Nereden geldiğini hâlâ bilmiyoruz.",
+    "gorsel": [
+     "radio telescope",
+     "telescope",
+     "space"
+    ]
+   },
+   {
+    "metin": "Yıl 1977. Amerika'da dev bir teleskop, uzaylılardan ses var mı diye gökyüzünü dinliyordu.",
+    "gorsel": [
+     "satellite dish",
+     "antenna",
+     "night sky"
+    ]
+   },
+   {
+    "metin": "Bir gönüllü kağıtlardaki sayılara bakarken donup kaldı.",
+    "gorsel": [
+     "printed paper",
+     "data",
+     "numbers"
+    ]
+   },
+   {
+    "metin": "Sinyal normalden çok daha güçlüydü. Hemen kırmızı kalemle etrafını çizdi.",
+    "gorsel": [
+     "red pen",
+     "writing",
+     "pen"
+    ]
+   },
+   {
+    "metin": "Yanına da tek kelime yazdı. Vay canına anlamına gelen Wow.",
+    "gorsel": [
+     "writing",
+     "paper",
+     "pen"
+    ]
+   },
+   {
+    "metin": "Teleskoplar aynı yere tekrar tekrar baktı. Ama sinyal bir daha hiç gelmedi.",
+    "gorsel": [
+     "milky way",
+     "stars",
+     "galaxy"
+    ]
+   },
+   {
+    "metin": "Belki doğal bir olaydı, belki de değildi. Aradan neredeyse elli yıl geçti ve cevap hâlâ yok.",
+    "gorsel": [
+     "galaxy",
+     "stars",
+     "space"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "icat",
+  "kanca": "SU TABANCASINI NASA MÜHENDİSİ YAPTI",
+  "madde": "Super Soaker",
+  "konu": "Efsane Su Tabancasını NASA Mühendisi Yaptı",
+  "baslik": "Efsane Su Tabancasını NASA Mühendisi Yaptı",
+  "aciklama": "Banyoda deney yaparken buldu. #icat #nasa #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Super_Soaker",
+  "etiketler": [
+   "su tabancası",
+   "super soaker",
+   "nasa",
+   "mucit",
+   "oyuncak",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Çocukken en sevdiğin oyuncak neydi?",
+  "ana_gorsel": "water",
+  "okunuslar": {
+   "NASA": "nasa",
+   "Lonnie": "loni",
+   "Johnson": "consın"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Dünyanın en ünlü su tabancasını, bir NASA mühendisi banyosunda buldu.",
+    "gorsel": [
+     "water splash",
+     "bathroom",
+     "water"
+    ]
+   },
+   {
+    "metin": "Yıl 1985. Lonnie Johnson evde yeni bir soğutma sistemi üzerinde deney yapıyordu.",
+    "gorsel": [
+     "engineer",
+     "workshop",
+     "laboratory"
+    ]
+   },
+   {
+    "metin": "Deney sırasında banyoda çok güçlü bir su jeti fışkırdı.",
+    "gorsel": [
+     "water jet",
+     "water splash",
+     "faucet"
+    ]
+   },
+   {
+    "metin": "Başkası olsa kızardı. Onun ise aklına bir oyuncak geldi.",
+    "gorsel": [
+     "man laughing",
+     "water",
+     "idea"
+    ]
+   },
+   {
+    "metin": "İlk modeli borularla ve boş bir gazoz şişesiyle yaptı.",
+    "gorsel": [
+     "plastic bottle",
+     "pipes",
+     "workshop"
+    ]
+   },
+   {
+    "metin": "Oyuncak firmalarına yıllarca derdini anlattı. Sonunda biri kabul etti.",
+    "gorsel": [
+     "handshake",
+     "business meeting",
+     "toys"
+    ]
+   },
+   {
+    "metin": "Tabanca bir milyar dolardan fazla satış yaptı. Hepsi bir banyo deneyinden çıktı.",
+    "gorsel": [
+     "children water",
+     "summer kids",
+     "pool"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "hile",
+  "kanca": "ÜÇ METRELİK SAHTE DEV",
+  "madde": "Cardiff Giant",
+  "konu": "Toprağa Dev Gömdü, Bütün Ülkeyi Kandırdı",
+  "baslik": "Toprağa Dev Gömdü, Bütün Ülkeyi Kandırdı",
+  "aciklama": "Tartışmayı kaybetti, intikamı böyle aldı. #tarih #şaka #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Cardiff_Giant",
+  "etiketler": [
+   "cardiff devi",
+   "sahtekarlık",
+   "tarih",
+   "dev",
+   "amerika",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Bugün olsa inanır mıydın?",
+  "ana_gorsel": "statue",
+  "okunuslar": {
+   "Barnum": "barnım"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bir adam tartışmayı kaybetti. İntikam için toprağa üç metrelik bir dev gömdü.",
+    "gorsel": [
+     "statue",
+     "stone statue",
+     "digging"
+    ]
+   },
+   {
+    "metin": "Konu, eskiden devlerin yaşayıp yaşamadığıydı. Karşısındakiler buna gerçekten inanıyordu.",
+    "gorsel": [
+     "people arguing",
+     "old books",
+     "book"
+    ]
+   },
+   {
+    "metin": "Adam gizlice taştan bir dev yaptırdı. Üstüne asit döküp eski gösterdi.",
+    "gorsel": [
+     "sculptor",
+     "stone carving",
+     "statue"
+    ]
+   },
+   {
+    "metin": "Sonra akrabasının çiftliğine gömdü ve bir yıl bekledi.",
+    "gorsel": [
+     "farm field",
+     "shovel",
+     "digging"
+    ]
+   },
+   {
+    "metin": "1869'da kuyu kazan işçiler devi buldu. Herkes çıldırdı ve bilet kuyruğu oluştu.",
+    "gorsel": [
+     "shovel digging",
+     "crowd",
+     "people queue"
+    ]
+   },
+   {
+    "metin": "Ünlü gösterici Barnum devi satın almak istedi. Vermeyince kendine kopyasını yaptırdı.",
+    "gorsel": [
+     "circus",
+     "circus tent",
+     "theater"
+    ]
+   },
+   {
+    "metin": "Üstelik sahtenin sahtesini gösterip asıl olan benimki dedi.",
+    "gorsel": [
+     "people laughing",
+     "audience",
+     "curtain"
+    ]
+   }
+  ]
+ },
+ {
+  "tur": "tarih",
+  "kanca": "TEK BİNADA YAŞAYAN ŞEHİR",
+  "madde": "Whittier, Alaska",
+  "konu": "Bütün Şehir Tek Bir Binada Yaşıyor",
+  "baslik": "Bütün Şehir Tek Bir Binada Yaşıyor",
+  "aciklama": "Okul yolun, komşun, her şey aynı çatının altında. #alaska #şehir #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Whittier,_Alaska",
+  "etiketler": [
+   "whittier",
+   "alaska",
+   "tek bina",
+   "ilginç şehirler",
+   "kar",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Orada bir yıl yaşayabilir miydin?",
+  "ana_gorsel": "snow",
+  "okunuslar": {
+   "Whittier": "vitiyır"
+  },
+  "neden_bu_konu": "Elle yazılmış senaryo",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Alaska'da neredeyse bütün şehir aynı binada yaşıyor.",
+    "gorsel": [
+     "apartment building",
+     "alaska",
+     "building"
+    ]
+   },
+   {
+    "metin": "Adı Whittier. Nüfusu üç yüz kişiden az.",
+    "gorsel": [
+     "alaska",
+     "snow mountain",
+     "small town"
+    ]
+   },
+   {
+    "metin": "On dört katlı bu bina, eskiden askerler ve aileleri için yapılmıştı.",
+    "gorsel": [
+     "tall building",
+     "soldiers",
+     "building"
+    ]
+   },
+   {
+    "metin": "Ordu gidince geriye kalanlar buraya yerleşti.",
+    "gorsel": [
+     "snow road",
+     "empty street",
+     "snow"
+    ]
+   },
+   {
+    "metin": "Çocuklar okula dışarı çıkmadan gidiyor. Çünkü binanın altından okula tünel var.",
+    "gorsel": [
+     "tunnel",
+     "school corridor",
+     "school"
+    ]
+   },
+   {
+    "metin": "Buna ihtiyaçları da var. Çünkü buraya yılda beş metre yağış düşüyor.",
+    "gorsel": [
+     "heavy rain",
+     "rain",
+     "storm"
+    ]
+   },
+   {
+    "metin": "Yani komşunla kavga edersen işin zor. Bütün şehir zaten aynı koridorda.",
+    "gorsel": [
+     "corridor",
+     "hallway",
+     "elevator"
     ]
    }
   ]

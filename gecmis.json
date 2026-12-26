@@ -21,7 +21,8 @@
   "madde": "Barbados 4–2 Grenada",
   "havuz": null,
   "otomatik": true,
-  "engel": ""
+  "engel": "",
+  "tur": "spor"
  },
  {
   "tarih": "2026-12-26",
@@ -30,7 +31,8 @@
   "madde": "One red paperclip",
   "havuz": null,
   "otomatik": true,
-  "engel": ""
+  "engel": "",
+  "tur": "internet"
  },
  {
   "tarih": "2026-12-26",
@@ -39,7 +41,8 @@
   "madde": "Corrupted Blood incident",
   "havuz": null,
   "otomatik": true,
-  "engel": ""
+  "engel": "",
+  "tur": "oyun"
  },
  {
   "tarih": "2026-12-26",
@@ -48,7 +51,8 @@
   "madde": "Cliff Young (athlete)",
   "havuz": null,
   "otomatik": true,
-  "engel": ""
+  "engel": "",
+  "tur": "spor"
  },
  {
   "tarih": "2026-12-26",
@@ -57,6 +61,7 @@
   "konu": "1 Milyon Kişi Tek Bir Karakteri Yönetmeye Çalıştı",
   "baslik": "1 Milyon Kişi Tek Bir Karakteri Yönetmeye Çalıştı",
   "madde": "Twitch Plays Pokémon",
-  "havuz": null
+  "havuz": null,
+  "tur": "oyun"
  }
 ]

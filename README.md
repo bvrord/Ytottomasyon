@@ -28,7 +28,7 @@ Anahtarları asla dosyalara veya sohbete yazma; yalnızca Secrets bölümüne ek
 ## Ayarlar (`ayarlar.json`)
 
 - `nis`, `arama_kelimeleri`: kanalın konusu
-- `kanal_id`: UC ile başlayan kanal kimliğin. Eklersen kendi videolarının sonuçları yeni senaryolara yansır.
+- `kanal`: kanalın @adı. Tutan türlere daha çok yer verilir.
 - `hiz`: okuma hızı, 1.0 normal
 - Fon müziği istersen kullanım hakkı sende olan bir dosyayı `muzik.mp3` adıyla ana klasöre koy.
 

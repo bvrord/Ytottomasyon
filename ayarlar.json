@@ -14,7 +14,6 @@
     "roblox",
     "icatlar"
   ],
-  "kanal_id": "",
   "ulke": "TR",
   "dil": "tr",
   "kelime_araligi": "60-80",
@@ -26,5 +25,6 @@
   "kategori_id": "24",
   "otomatik_yukle": true,
   "yukleme_gizliligi": "public",
-  "hiz": 1.05
+  "hiz": 1.05,
+  "kanal": "@perde60d"
 }
