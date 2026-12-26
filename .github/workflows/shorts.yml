@@ -2,7 +2,7 @@ name: Shorts uret
 
 on:
   schedule:
-    - cron: "17 9 * * *" # her gun 12:17 (Turkiye)
+    - cron: "17 6,10,14,18 * * *" # her gun 09:17, 13:17, 17:17, 21:17 (Turkiye)
   workflow_dispatch:
     inputs:
       konu:
@@ -99,9 +99,6 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       - name: Telefona indirilebilir yayin olustur
         env:
           GH_TOKEN: ${{ github.token }}
@@ -116,3 +113,9 @@ jobs:
           git commit -m "Gecmis guncellendi"
           git pull --rebase
           git push
+      - name: YouTube'da yayinla
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          YAYIN_ANAHTARI: short-${{ github.run_id }}
+          VIDEO_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/short-${{ github.run_number }}-${{ github.run_attempt }}/short.mp4
+        run: python shorts.py yukle

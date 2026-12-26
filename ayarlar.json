@@ -31,7 +31,7 @@
     "qwen/qwen3.8-27b"
   ],
   "kategori_id": "24",
-  "otomatik_yukle": false,
-  "yukleme_gizliligi": "private",
+  "otomatik_yukle": true,
+  "yukleme_gizliligi": "public",
   "ses_tohumu": null
 }

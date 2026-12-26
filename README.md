@@ -1,6 +1,6 @@
 # YouTube Shorts otomasyonu
 
-Her gün 12:17'de (Türkiye) bir Short üretir. Bilgisayar gerekmez, her şey GitHub Actions'ta çalışır.
+Her gün 09:17, 13:17, 17:17 ve 21:17'de (Türkiye) bir Short üretir. Bilgisayar gerekmez, her şey GitHub Actions'ta çalışır.
 
 Trend analizi → senaryo + SEO → Türkçe ses → stok görüntü + altyazı → hazır video
 
@@ -32,9 +32,9 @@ Anahtarları asla dosyalara veya sohbete yazma; yalnızca Secrets bölümüne ek
 - `ses_tohumu`: `null` varsayılan ses, `7` ve `21` diğer sesler
 - Fon müziği istersen kullanım hakkı sende olan bir dosyayı `muzik.mp3` adıyla ana klasöre koy.
 
-## Otomatik yükleme (varsayılan: kapalı)
+## Otomatik yükleme
 
-Kod hazır, fakat YouTube, denetimden geçmemiş API projelerinin yüklediği videoları gizliye kilitler.
-Bu yüzden önce YouTube API uyumluluk denetimine başvurup onay almak gerekir. Onay garanti değildir.
-Onaydan sonra `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` secret'larını ekle,
-`otomatik_yukle` değerini `true`, `yukleme_gizliligi` değerini `public` yap.
+Videolar zernio.com üzerinden YouTube'da herkese açık yayınlanır. Kanalını Zernio'ya bağla ve
+`ZERNIO_API_KEY` secret'ını ekle. Anahtar yoksa video yalnızca Releases sayfasına düşer.
+Kaynakta bulunmayan sayı içeren veya sesi bozuk okunan videolar otomatik yayınlanmaz.
+Durdurmak için `ayarlar.json` içinde `otomatik_yukle` değerini `false` yap.

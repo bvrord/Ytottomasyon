@@ -14,6 +14,7 @@ import shorts
 
 HZ = 48000
 ESIK = 0.85
+BOZUK = 0.7  # altindaki cumle varsa video otomatik yayinlanmaz
 
 
 def cumlelere_bol(sahneler):
@@ -55,19 +56,21 @@ def oku_cumle(tts, model, cumle, tohum):
 
 
 def seslendir(cumleler, tts, model, tohum):
-    parcalar, bas, supheli, t = [], [], [], 0.0
+    parcalar, bas, supheli, bozuk, t = [], [], [], [], 0.0
     for i, c in enumerate(cumleler):
         puan, wav, duyulan = oku_cumle(tts, model, c, tohum)
         print(f"{puan:.2f} {c}", flush=True)
         if puan < ESIK:
             supheli.append(c)
+        if puan < BOZUK:
+            bozuk.append(c)
         sure = len(wav) / HZ
         bas += [t + x for x in shorts.hizala(c.split(), duyulan, sure)[:-1]]
         ara = 0.35 if i == len(cumleler) - 1 else 0.18
         parcalar += [wav.astype(np.float32), np.zeros(int(ara * HZ), np.float32)]
         t += (len(wav) + int(ara * HZ)) / HZ
     bas[0] = 0.0
-    return np.concatenate(parcalar), bas + [t], supheli
+    return np.concatenate(parcalar), bas + [t], supheli, bozuk
 
 
 def main():
@@ -78,9 +81,9 @@ def main():
     s = json.loads((shorts.CIKTI / "senaryo.json").read_text(encoding="utf-8"))["s"]
     tts = FreyaTTS.from_pretrained("freyavoice/freya-tts", device="cpu")
     model = WhisperModel("medium", device="cpu", compute_type="int8")
-    wav, bas, supheli = seslendir(cumlelere_bol(s["sahneler"]), tts, model, ayar.get("ses_tohumu"))
+    wav, bas, supheli, bozuk = seslendir(cumlelere_bol(s["sahneler"]), tts, model, ayar.get("ses_tohumu"))
     tts.save_wav(wav, str(shorts.CIKTI / "ses.wav"))
-    (shorts.CIKTI / "zaman.json").write_text(json.dumps({"bas": bas, "supheli": supheli}, ensure_ascii=False),
+    (shorts.CIKTI / "zaman.json").write_text(json.dumps({"bas": bas, "supheli": supheli, "bozuk": bozuk}, ensure_ascii=False),
                                              encoding="utf-8")
     print(f"Ses: {bas[-1]:.1f} saniye, supheli cumle: {len(supheli)}")
 
