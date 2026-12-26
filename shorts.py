@@ -518,6 +518,8 @@ def yayin_engeli(d, z):
     iddialar = d["s"].get("kontrol_edilecek_iddialar") or []
     if any(str(x).startswith("Kaynakta bulunamayan sayı") for x in iddialar):
         return "metinde kaynakta bulunmayan sayı var"
+    if any(str(x).startswith("Denetçi uyarısı") for x in iddialar):
+        return "yapay zekâ metninde kaynakla uyuşmayan bilgi olabilir"
     if z.get("bozuk"):
         return "bazı cümleler bozuk okunmuş olabilir"
     return ""
