@@ -8,6 +8,10 @@ on:
       konu:
         description: "Konu (bos birakirsan trendlerden kendisi secer)"
         required: false
+      yayinla:
+        description: "YouTube'da yayinla"
+        type: boolean
+        default: true
 
 permissions: {}
 
@@ -63,7 +67,7 @@ jobs:
           pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
           git clone -q https://github.com/freyavoiceai/FreyaTTS freya
           git -C freya checkout -q 146d36c1cb6660646be57d31339db4eed9315de3
-          pip install -q -r freya/requirements.txt voxcpm==2.0.3 faster-whisper==1.2.1 requests
+          pip install -q -r freya/requirements.txt voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts requests
       - run: python ses.py
       - uses: actions/upload-artifact@v5
         with:
@@ -114,6 +118,7 @@ jobs:
           git pull --rebase
           git push
       - name: YouTube'da yayinla
+        if: ${{ github.event_name == 'schedule' || inputs.yayinla }}
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           YAYIN_ANAHTARI: short-${{ github.run_id }}

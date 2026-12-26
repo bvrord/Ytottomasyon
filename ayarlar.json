@@ -1,31 +1,24 @@
 {
-  "nis": "Karışık konulu, viral odaklı kanal. Sabit konu yok: verilerde en hızlı yükselen ve geniş kitlenin merak edeceği konuyu seç. Art arda aynı alandan konu seçme. Sağlık, finans ve hukuk tavsiyesi, siyaset, trajedi ve gerçek kişiler hakkında dedikodu yok.",
+  "nis": "13-25 yaş gençlere yönelik, karışık konulu eğlenceli kanal: inanılmaz ama gerçek hikâyeler. Sağlık, finans, hukuk tavsiyesi, siyaset, trajedi ve yaşayan kişiler hakkında dedikodu yok.",
   "arama_kelimeleri": [
-    "ilginç bilgiler",
     "şaşırtıcı gerçekler",
-    "gizemli olaylar",
+    "oyun",
+    "minecraft",
+    "futbol",
     "teknoloji",
-    "hayvanlar",
-    "uzay",
-    "tarih",
-    "psikoloji",
-    "futbol hikayeleri",
+    "komik hayvanlar",
+    "deney",
     "dünya rekoru",
-    "yemek",
+    "internet efsaneleri",
+    "gizemli olaylar",
+    "roblox",
     "icatlar"
   ],
   "kanal_id": "",
   "ulke": "TR",
   "dil": "tr",
-  "kelime_araligi": "80-105",
+  "kelime_araligi": "60-80",
   "vurgu_rengi": "&H00E5FF&",
-  "bicimler": [
-    "tek bir kişinin başından geçen gerçek bir olay",
-    "yaygın bir yanlış inanışı düzeltme",
-    "adım adım çözülen bir gizem",
-    "günlük bir nesnenin beklenmedik kökeni",
-    "iki şeyin şaşırtıcı karşılaştırması"
-  ],
   "metin_modelleri": [
     "openai/gpt-oss-120b",
     "qwen/qwen3.8-27b"
@@ -33,5 +26,6 @@
   "kategori_id": "24",
   "otomatik_yukle": true,
   "yukleme_gizliligi": "public",
-  "ses_tohumu": null
+  "ses_tohumu": null,
+  "hiz": 1.12
 }
