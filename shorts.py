@@ -399,9 +399,9 @@ def stok_video(aramalar, kullanilan):
 RENKLER = [("0x1b1464", "0x6a0572"), ("0x0b3d3a", "0x1f7a5c"), ("0x3d0c11", "0xb5451b"), ("0x0a1f44", "0x2a6fdb")]
 
 
-def goruntu_uret(sahneler, sinirlar, klasor):
+def goruntu_uret(sahneler, sinirlar, klasor, kullanilan):
     """Her sahneyi en fazla ~3,5 saniyelik plana boler; kareler toplam sureden sapmaz."""
-    parcalar, kaynaklar, kullanilan, yedek = [], [], set(), 0
+    parcalar, kaynaklar, yedek = [], [], 0
     kare = 0
     for si, s in enumerate(sahneler):
         b, e = sinirlar[si], sinirlar[si + 1]
@@ -664,7 +664,10 @@ def video_asamasi():
 
     log("Goruntu ve kurgu")
     sinirlar = [0.0] + [bas[i] for i in sahne_baslari[1:]] + [toplam]
-    kaynaklar, yedek = goruntu_uret(s["sahneler"], sinirlar, CIKTI)
+    # Son videolarda kullanilan klipler tekrar secilmez.
+    eski = {k for g in gecmis[-40:] for k in g.get("klipler", [])}
+    kullanilan = set(eski)
+    kaynaklar, yedek = goruntu_uret(s["sahneler"], sinirlar, CIKTI, kullanilan)
     if kaynaklar:
         s["aciklama"] += f"\n\nGörüntüler: {kaynaklar[0][1]} / " + ", ".join(dict.fromkeys(k[0] for k in kaynaklar))
         s["aciklama"] = re.sub(r"[<>]", "", s["aciklama"])
@@ -679,7 +682,7 @@ def video_asamasi():
     (CIKTI / "yayin.json").write_text(json.dumps({"s": s, "engel": engel}, ensure_ascii=False), encoding="utf-8")
     (CIKTI / "baslik.txt").write_text(s["baslik"], encoding="utf-8")
     gecmis.append({"tarih": dt.datetime.now(TR).date().isoformat(), "otomatik": os.environ.get("OLAY") == "schedule",
-                   "engel": engel, "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "havuz": s.get("havuz")})
+                   "engel": engel, "klipler": sorted(kullanilan - eski), "konu": s["konu"], "baslik": s["baslik"], "madde": s.get("madde"), "havuz": s.get("havuz")})
     GECMIS.write_text(json.dumps(gecmis, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Hazir: {toplam:.1f} saniye, stok bulunamayan plan: {yedek}")
 
