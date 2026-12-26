@@ -69,7 +69,7 @@ jobs:
   ses:
     needs: senaryo
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 110
     permissions:
       contents: read
     steps:

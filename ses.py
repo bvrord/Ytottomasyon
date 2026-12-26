@@ -169,6 +169,7 @@ def seslendir(cumleler, tts, model, hiz=1.0, okunuslar=None):
     parcalar, bas, supheli, bozuk, t = [], [], [], [], 0.0
     okunuslar = {shorts.sade(k): v for k, v in (okunuslar or {}).items()
                  if isinstance(v, str) and v.strip() and " " not in k.strip()}
+    basladi = time.time()
     for i, c in enumerate(cumleler):
         soylenen = [soylenis(k, okunuslar) for k in c.split()]
         metin, en_iyi = " ".join(soylenen), None
@@ -181,6 +182,8 @@ def seslendir(cumleler, tts, model, hiz=1.0, okunuslar=None):
                 print(f"  ses farkli cikti ({s.perde:.0f} Hz), tekrar okunuyor", flush=True)
             if en_iyi is None or (ayni, puan) > (en_iyi[3], en_iyi[0]):
                 en_iyi = (puan, s, d, ayni)
+            if time.time() - basladi > 2700 and en_iyi[3] and en_iyi[0] >= BOZUK:  # yavas makinede sureyi asma
+                break
             if en_iyi[3] and (en_iyi[0] >= 0.95 or tohum >= 9 and en_iyi[0] >= ESIK):
                 break
         puan, s, d, ayni = en_iyi
