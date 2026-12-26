@@ -1,0 +1,18 @@
+name: Kaynak getir
+on:
+  push:
+    branches: [ses-deneme]
+permissions: {}
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          pip install -q requests
+          python - <<'P'
+          import requests,time
+          T="""Max Headroom signal hijacking|Cicada 3301|I Am Rich|Juicero|Leonard v. Pepsico, Inc.|Hoover free flights promotion|New Coke|Great Moon Hoax|Mechanical Turk|Clever Hans|Cardiff Giant|Exploding whale|Pig War (1859)|Principality of Sealand|Emu War|Tama (cat)|Nils Olav|Inky (octopus)|Sergeant Reckless|Lake Peigneur|Darvaza gas crater|Kola Superdeep Borehole|Konami Code|Rubik's Cube|Post-it note|Percy Spencer|Super Soaker|Play-Doh|Pitch drop experiment|Mars Climate Orbiter|Elon Musk's Tesla Roadster|Wow! signal|Emperor Norton|Shizo Kanakuri|Athletics at the 1904 Summer Olympics – Men's marathon|Cooper's Hill Cheese-Rolling and Wake|Whittier, Alaska|Monowi, Nebraska|Antikythera mechanism|Vincenzo Peruggia|Agloe, New York|Popsicle (brand)|Tamagotchi|Eiffel Tower""".split("|")
+          for t in T:
+              r=requests.get("https://en.wikipedia.org/w/api.php",headers={"User-Agent":"ytottomasyon/1.0 (https://github.com/bvrord/Ytottomasyon)"},params=dict(action="query",format="json",formatversion=2,prop="extracts|info",inprop="url",explaintext=1,redirects=1,titles=t)).json()["query"]["pages"][0]
+              print("@@@",t,"=>",r.get("title"),"=>",r.get("fullurl"),flush=True); print("KK "+r.get("extract","YOK")[:9000].replace("\n"," "),flush=True); time.sleep(1)
+          P
