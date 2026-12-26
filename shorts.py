@@ -59,6 +59,8 @@ def ffmpeg(*args, cwd=None):
 
 # ---------------------------------------------------------------- 1. TREND
 def yt(yol, **params):
+    if not os.environ.get("YOUTUBE_API_KEY"):
+        raise RuntimeError("YOUTUBE_API_KEY eklenmemis")
     return istek("GET", YT + yol, params=params,
                  headers={"X-Goog-Api-Key": os.environ["YOUTUBE_API_KEY"]}).json()
 
@@ -436,7 +438,7 @@ def rapor(s, veri, yedek, yukleme):
 
 
 def main():
-    for k in ("GEMINI_API_KEY", "YOUTUBE_API_KEY", "PEXELS_API_KEY"):
+    for k in ("GEMINI_API_KEY", "PEXELS_API_KEY"):
         if not os.environ.get(k):
             sys.exit(f"Eksik anahtar: {k}. GitHub > Settings > Secrets and variables > Actions bolumune ekle.")
     ayar = json.loads((KOK / "ayarlar.json").read_text(encoding="utf-8"))
