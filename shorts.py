@@ -30,6 +30,22 @@ GROQ = "https://api.groq.com/openai/v1/chat/completions"
 YT = "https://www.googleapis.com/youtube/v3/"
 EN, BOY, FPS = 1080, 1920, 30
 KANCA_SN = 2.6
+# Her turun kendi gorunumu ve kurgu ritmi: kanca kutusu, kanca yazisi, vurgu (BGR), altyazi yuksekligi,
+# grup basina kelime, plan suresi (sn), renk ayari
+TEMALAR = {
+    "eglence": ("00E5FF", "101010", "00E5FF", 960, 3, 2.4, "saturation=1.18:contrast=1.05"),
+    "oyun": ("FF4FA0", "FFFFFF", "FFE14D", 1240, 2, 1.9, "saturation=1.35:contrast=1.08"),
+    "gizem": ("101010", "5A5AFF", "5A5AFF", 1120, 3, 3.2, "saturation=0.75:contrast=1.12:brightness=-0.03"),
+    "tarih": ("D7ECF7", "2A3A5C", "7CC4F2", 1300, 4, 3.4, "saturation=0.8:gamma_r=1.06:gamma_b=0.93"),
+    "bilim": ("F0B020", "FFFFFF", "FFD23C", 1180, 3, 2.7, "saturation=1.1:gamma_b=1.05"),
+    "spor": ("3C3CF0", "FFFFFF", "50F078", 1060, 2, 1.8, "saturation=1.25:contrast=1.1"),
+}
+TUR_TEMA = {"oyun": "oyun", "internet": "oyun", "gizem": "gizem", "hile": "gizem", "tarih": "tarih",
+            "bilim": "bilim", "teknoloji": "bilim", "icat": "bilim", "spor": "spor", "hayvan": "eglence"}
+
+
+def tema(s):
+    return TEMALAR[TUR_TEMA.get(s.get("tur"), "eglence")]
 
 
 def log(*a):
@@ -210,6 +226,8 @@ Metin:
 - Her cumle bir oncekine baglansin; ilk kez duyan biri hicbir yerde kopmasin. Hikayeyi yarim birakma.
 - Cumleleri "ustelik", "derken", "meger", "ama" gibi baglaclarla akit. Ozneyi belirsiz birakma. Yazim kusursuz olsun.
 - Butun Turkce harfleri (ç, ğ, ı, İ, ö, ş, ü) dogru kullan; bu talimattaki harfsiz yazimi taklit etme.
+- "Yil 1990." gibi tek basina tarih cumlesi kurma; zamani hikayenin icinde gecir.
+- Hikayenin bir yerine kendi yorumunu ekle: beklenmedik bir bakis, bugunle bag veya dusunduren bir soru (kaynakta olmayan olgu uydurmadan).
 - Yasak: "betimledi", "sonuc olarak", "dolayisiyla", "bu durum", "onemli bir", "gunumuzde", tanim cumleleri, ders verme, klise.
 - Kisaltma, emoji, parantez kullanma. Zor yabanci isimleri mumkunse kullanma; kullanirsan okunuslar alanina yaz.
 - YALNIZCA KAYNAK metnindeki olgulari kullan. Kaynakta olmayan sayi, isim, iddia ekleme.
@@ -438,13 +456,13 @@ def stok_video(aramalar, kullanilan):
 RENKLER = [("0x1b1464", "0x6a0572"), ("0x0b3d3a", "0x1f7a5c"), ("0x3d0c11", "0xb5451b"), ("0x0a1f44", "0x2a6fdb")]
 
 
-def goruntu_uret(sahneler, sinirlar, klasor, kullanilan):
+def goruntu_uret(sahneler, sinirlar, klasor, kullanilan, t):
     """Her sahneyi en fazla ~3,5 saniyelik plana boler; kareler toplam sureden sapmaz."""
     parcalar, kaynaklar, yedek = [], [], 0
     kare = 0
     for si, s in enumerate(sahneler):
         b, e = sinirlar[si], sinirlar[si + 1]
-        adet = max(1, round((e - b) / 2.4))
+        adet = max(1, round((e - b) / t[5]))
         for p in range(adet):
             hedef = round((b + (e - b) * (p + 1) / adet) * FPS)
             n = hedef - kare
@@ -464,7 +482,7 @@ def goruntu_uret(sahneler, sinirlar, klasor, kullanilan):
                     ffmpeg("-stream_loop", -1, "-i", ham, "-vf",  # hafif kayma hareketi
                            f"fps={FPS},scale={EN * 11 // 10}:{BOY * 11 // 10}:force_original_aspect_ratio=increase,"
                            f"crop={EN}:{BOY}:(iw-ow)/2:(ih-oh)*{ilerleme.replace(',', chr(92) + ',')},"
-                           "setsar=1,eq=brightness=-0.03:saturation=1.18:contrast=1.05", *kod)
+                           f"setsar=1,eq={t[6]}", *kod)
                     kaynaklar.append((bulunan[1], bulunan[2]))
                     tamam = True
                 except RuntimeError as h:
@@ -509,12 +527,13 @@ def kanca_satirlari(kanca):
             f"\\t(140,220,\\fscx100\\fscy100)\\fad(0,160)}}{x}" for i, x in enumerate(satirlar)]
 
 
-def altyazi(kelimeler, bas, sahne_baslari, yol, renk, kanca=""):
+def altyazi(kelimeler, bas, sahne_baslari, yol, t, kanca=""):
     """En fazla 3 kelimelik gruplar; o an okunan kelime renkli."""
+    renk, yukseklik, en_cok = f"&H{t[2]}&", t[3], t[4]
     gruplar, g = [], []
     for i, k in enumerate(kelimeler):
-        if g and (i in sahne_baslari or len(g) == 3
-                  or sum(len(kelimeler[x]) + 1 for x in g) + len(k) > 15):
+        if g and (i in sahne_baslari or len(g) == en_cok
+                  or sum(len(kelimeler[x]) + 1 for x in g) + len(k) > (15 if en_cok < 4 else 19)):
             gruplar.append(g)
             g = []
         g.append(i)
@@ -531,8 +550,8 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: K,Poppins,132,&H00101010,&H00101010,&H0000E5FF,&H0000E5FF,-1,0,0,0,100,100,0,0,3,22,0,5,0,0,0,1
-Style: A,Poppins,122,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,110,150,0,1
+Style: K,Poppins,132,&H00{t[1]},&H00{t[1]},&H00{t[0]},&H00{t[0]},-1,0,0,0,100,100,0,0,3,22,0,5,0,0,0,1
+Style: A,Poppins,{122 if en_cok < 4 else 100},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,110,150,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"""]
@@ -545,6 +564,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
                 (f"{{\\c{renk}}}" if x == i else "{\\c&HFFFFFF&}")
                 + buyut(re.sub(r"[{}\\]", "", kelimeler[x]).rstrip(".,:;")) for x in g)
             sat.append(f"Dialogue: 0,{ass_zaman(bas[i])},{ass_zaman(bas[i + 1])},A,,0,0,0,,"
+                       + f"{{\\an5\\pos({EN // 2 - 20},{yukseklik})}}"
                        + (r"{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}" if sira == 0 else "") + metin)
     yol.write_text("\n".join(sat) + "\n", encoding="utf-8")
 
@@ -732,7 +752,7 @@ def video_asamasi():
         kelimeler += x["metin"].split()
     if len(bas) != len(kelimeler) + 1:
         raise RuntimeError("Ses zamanlari senaryoyla uyusmuyor")
-    altyazi(kelimeler, bas, set(sahne_baslari), CIKTI / "altyazi.ass", ayar["vurgu_rengi"],
+    altyazi(kelimeler, bas, set(sahne_baslari), CIKTI / "altyazi.ass", tema(s),
             s.get("kanca", ""))
 
     log("Goruntu ve kurgu")
@@ -740,7 +760,7 @@ def video_asamasi():
     # Son videolarda kullanilan klipler tekrar secilmez.
     eski = {k for g in gecmis[-40:] for k in g.get("klipler", [])}
     kullanilan = set(eski)
-    kaynaklar, yedek = goruntu_uret(s["sahneler"], sinirlar, CIKTI, kullanilan)
+    kaynaklar, yedek = goruntu_uret(s["sahneler"], sinirlar, CIKTI, kullanilan, tema(s))
     if kaynaklar:
         s["aciklama"] += f"\n\nGörüntüler: {kaynaklar[0][1]} / " + ", ".join(dict.fromkeys(k[0] for k in kaynaklar))
         s["aciklama"] = re.sub(r"[<>]", "", s["aciklama"])
