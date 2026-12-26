@@ -607,7 +607,7 @@ def yayin_engeli(d, z):
 
 
 TR = dt.timezone(dt.timedelta(hours=3))
-SAATLER = [(9, 17), (14, 17), (20, 17)]
+SAATLER = [(9, 17), (14, 17), (18, 17)]
 SON_BASLAMA = (21, 30)  # bundan sonra uretim baslamaz; gece yayin yapilmaz
 
 

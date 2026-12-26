@@ -1,6 +1,6 @@
 # YouTube Shorts otomasyonu
 
-Her gün 09:17, 14:17 ve 20:17'de (Türkiye) bir Short üretir. Bilgisayar gerekmez, her şey GitHub Actions'ta çalışır.
+Her gün 09:17, 14:17 ve 18:17'de (Türkiye) bir Short üretir. Bilgisayar gerekmez, her şey GitHub Actions'ta çalışır.
 
 Trend analizi → senaryo + SEO → Türkçe ses → stok görüntü + altyazı → hazır video
 
