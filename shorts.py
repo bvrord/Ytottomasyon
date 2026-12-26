@@ -1,7 +1,7 @@
 """YouTube Shorts otomasyonu: trend -> analiz -> senaryo + SEO -> ses -> video -> (istege bagli) yukleme.
 
 Anahtarlar yalnizca ortam degiskenlerinden okunur:
-  GEMINI_API_KEY, YOUTUBE_API_KEY, PEXELS_API_KEY
+  GEMINI_API_KEY, PIXABAY_API_KEY (veya PEXELS_API_KEY), YOUTUBE_API_KEY (istege bagli)
   Otomatik yukleme icin ayrica: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 """
 import base64
@@ -281,8 +281,39 @@ def pexels(arama, kullanilan):
         if dosyalar:
             f = min(dosyalar, key=lambda f: abs(f["width"] - EN))
             kullanilan.add(v["id"])
-            return f["link"], v["user"]["name"], v["url"]
+            return f["link"], v["user"]["name"], "Pexels"
     return None
+
+
+PIXABAY_ARAMA = {}  # ayni arama icin ikinci kez istek atilmaz
+
+
+def pixabay(arama, kullanilan):
+    if arama not in PIXABAY_ARAMA:
+        PIXABAY_ARAMA[arama] = istek("GET", "https://pixabay.com/api/videos/", deneme=2, params={
+            "key": os.environ["PIXABAY_API_KEY"], "q": arama[:100], "video_type": "film",
+            "safesearch": "true", "per_page": 30}).json().get("hits", [])
+    adaylar = []
+    for sira, v in enumerate(PIXABAY_ARAMA[arama]):
+        if v["id"] in kullanilan or v["duration"] < 4:
+            continue
+        # Dikeye kirpilacagi icin yukseklik onemli; 80 MB ustu dosyalar alinmaz.
+        d = [f for f in v["videos"].values() if f.get("url") and f.get("height", 0) >= 1080
+             and f.get("size", 0) < 80_000_000]
+        if d:
+            f = min(d, key=lambda f: abs(f["height"] - BOY))
+            adaylar.append((f["height"] <= f["width"], sira, v, f["url"]))
+    if not adaylar:
+        return None
+    _, _, v, url = min(adaylar, key=lambda a: a[:2])  # once dikey, sonra en alakali
+    kullanilan.add(v["id"])
+    return url, v["user"], "Pixabay"
+
+
+def stok_video(arama, kullanilan):
+    """Ozel arama sonuc vermezse aramayi son kelimeye indirger."""
+    ara = pixabay if os.environ.get("PIXABAY_API_KEY") else pexels
+    return ara(arama, kullanilan) or (ara(arama.split()[-1], kullanilan) if " " in arama else None)
 
 
 RENKLER = [("0x1b1464", "0x6a0572"), ("0x0b3d3a", "0x1f7a5c"), ("0x3d0c11", "0xb5451b"), ("0x0a1f44", "0x2a6fdb")]
@@ -305,7 +336,7 @@ def goruntu_uret(sahneler, sinirlar, klasor):
             kod = ["-frames:v", n, "-an", "-r", FPS, "-c:v", "libx264", "-preset", "veryfast",
                    "-crf", 18, "-pix_fmt", "yuv420p", cikis]
             tamam = False
-            bulunan = guvenli("stok video", pexels, s["gorsel"], kullanilan)
+            bulunan = guvenli("stok video", stok_video, s["gorsel"], kullanilan)
             if bulunan:
                 try:
                     ham = klasor / "ham.mp4"
@@ -438,8 +469,8 @@ def rapor(s, veri, yedek, yukleme):
 
 
 def main():
-    for k in ("GEMINI_API_KEY", "PEXELS_API_KEY"):
-        if not os.environ.get(k):
+    for k in ("GEMINI_API_KEY", "PIXABAY_API_KEY"):
+        if not os.environ.get(k) and not (k == "PIXABAY_API_KEY" and os.environ.get("PEXELS_API_KEY")):
             sys.exit(f"Eksik anahtar: {k}. GitHub > Settings > Secrets and variables > Actions bolumune ekle.")
     ayar = json.loads((KOK / "ayarlar.json").read_text(encoding="utf-8"))
     gecmis = json.loads(GECMIS.read_text(encoding="utf-8")) if GECMIS.exists() else []
@@ -471,7 +502,7 @@ def main():
     sinirlar = [0.0] + [bas[i] for i in sahne_baslari[1:]] + [toplam]
     kaynaklar, yedek = goruntu_uret(s["sahneler"], sinirlar, CIKTI)
     if kaynaklar:
-        s["aciklama"] += "\n\nVideos provided by Pexels: " + ", ".join(dict.fromkeys(k[0] for k in kaynaklar))
+        s["aciklama"] += f"\n\nGörüntüler: {kaynaklar[0][1]} / " + ", ".join(dict.fromkeys(k[0] for k in kaynaklar))
         s["aciklama"] = re.sub(r"[<>]", "", s["aciklama"])
     video = CIKTI / "short.mp4"
     birlestir(CIKTI, ses, toplam, video)

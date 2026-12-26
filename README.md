@@ -8,10 +8,10 @@ Trend analizi → senaryo + SEO → Türkçe ses → stok görüntü + altyazı 
 
 1. Şu üç ücretsiz anahtarı al. Hiçbirine kart ekleme:
    - **Gemini**: aistudio.google.com → Get API key
-   - **Pexels**: pexels.com/api
+   - **Pixabay**: pixabay.com/api/docs (üye olunca anahtar sayfada görünür)
    - **YouTube**: console.cloud.google.com → yeni proje → "YouTube Data API v3" etkinleştir → Credentials → API key
 2. Depoda **Settings → Secrets and variables → Actions → New repository secret** ile ekle:
-   `GEMINI_API_KEY`, `PEXELS_API_KEY`, `YOUTUBE_API_KEY`
+   `GEMINI_API_KEY`, `PIXABAY_API_KEY`, `YOUTUBE_API_KEY`
 3. **Actions → Shorts uret → Run workflow** ile çalıştır. İstersen konu yaz.
 4. Bitince depo ana sayfasındaki **Releases** bölümünden `short.mp4` dosyasını indir. Başlık, açıklama ve etiketler aynı sayfada kopyalanmaya hazır.
 
