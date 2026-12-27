@@ -2,9 +2,9 @@ name: Shorts uret
 
 on:
   schedule:
-    # Yayin saatleri 09:17, 14:17, 18:17 (Turkiye). GitHub saat atlayabildigi icin yarim saatte bir
+    # Yayin saatleri 09:17, 14:17, 18:17 (Turkiye). GitHub saat atlayabildigi icin 15 dakikada bir
     # bakilir; sirasi gelen video yoksa hicbir sey uretilmez.
-    - cron: "18,48 6-20 * * *"
+    - cron: "4,19,34,49 6-18 * * *"
   workflow_dispatch:
     inputs:
       konu:
@@ -14,6 +14,10 @@ on:
         description: "YouTube'da yayinla"
         type: boolean
         default: true
+      siradan:
+        description: "Gunluk siradan say (sirasi gelmediyse uretmez)"
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -34,7 +38,7 @@ jobs:
       - run: pip install -q requests --break-system-packages
       - id: k
         env:
-          OLAY: ${{ github.event_name }}
+          OLAY: ${{ inputs.siradan && 'schedule' || github.event_name }}
         run: python3 shorts.py kontrol
 
   senaryo:
@@ -125,7 +129,7 @@ jobs:
           fc-cache -f
       - run: python shorts.py video
         env:
-          OLAY: ${{ github.event_name }}
+          OLAY: ${{ inputs.siradan && 'schedule' || github.event_name }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       - name: Telefona indirilebilir yayin olustur
