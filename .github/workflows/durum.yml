@@ -1,0 +1,27 @@
+name: Kanal durumu
+# Sadece okur: abone, izlenme, begeni ve yorum sayilarini yazar.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  durum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: pip install -q requests --break-system-packages
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 - <<'P'
+          import shorts
+          ayar, gecmis = shorts.oku()
+          k = shorts.kanal_analizi(ayar, gecmis)
+          print("DURUM abone", k["abone"])
+          for v in sorted(k["videolar"], key=lambda x: x["gun"]):
+              print("DURUM", v["izlenme"], "izlenme", v["begeni"], "begeni", v["yorum"], "yorum", v["gun"], "gun |", v["baslik"])
+          P
