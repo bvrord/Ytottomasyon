@@ -30,6 +30,7 @@ GROQ = "https://api.groq.com/openai/v1/chat/completions"
 YT = "https://www.googleapis.com/youtube/v3/"
 EN, BOY, FPS = 1080, 1920, 30
 KANCA_SN = 2.6
+KAPANIS_SN = 3.2  # kapanis yazisi son cumleyle birlikte gorunur, video uzamaz
 # Her turun kendi gorunumu ve kurgu ritmi: kanca kutusu, kanca yazisi, vurgu (BGR), altyazi yuksekligi,
 # grup basina kelime, plan suresi (sn), renk ayari
 TEMALAR = {
@@ -168,6 +169,12 @@ def tur_puanlari(videolar):
 
 def hazir_sec(hazir, gecmis, turler):
     """Tutan turlere agirlik verir, ayni turu art arda koymaz, digerlerine de sans tanir."""
+    # Ozel gun senaryolari gunu gelince one gecer; gunu gelmeyen ve suresi dolan secilmez.
+    bugun = dt.datetime.now(TR).date().isoformat()
+    hazir = [x for x in hazir if x.get("gun", bugun) <= bugun <= x.get("son_gun", bugun)] or hazir
+    ozel = sorted((x for x in hazir if x.get("gun")), key=lambda x: x["gun"])
+    if ozel:
+        return ozel[0]
     son = [g.get("tur") for g in gecmis[-2:]]
     aday = [x for x in hazir if x.get("tur") not in son] or [x for x in hazir if x.get("tur") != (son or [None])[-1]] or hazir
     agirlik = [math.exp(1.5 * turler.get(x.get("tur"), 0)) for x in aday]
@@ -565,7 +572,29 @@ def kanca_satirlari(kanca):
             f"\\t(140,220,\\fscx100\\fscy100)\\fad(0,160)}}{x}" for i, x in enumerate(satirlar)]
 
 
-def altyazi(kelimeler, bas, sahne_baslari, yol, t, kanca=""):
+def kapanis_satirlari(soru, toplam):
+    """Son saniyelerde videonun kendi sorusu ile yorum ve abone cagrisi."""
+    satirlar = [""]
+    for k in map(buyut, re.sub(r"[{}\\\n]", " ", soru or "").split()):
+        if satirlar[-1] and len(satirlar[-1]) + 1 + len(k) > 20:
+            satirlar.append(k)
+        else:
+            satirlar[-1] = (satirlar[-1] + " " + k).strip()
+    satirlar = [x for x in satirlar if x]
+    if len(satirlar) > 3:
+        satirlar = []
+    a, b, sat = ass_zaman(max(0, toplam - KAPANIS_SN)), ass_zaman(toplam), []
+    y = 400
+    for x in satirlar:
+        boy = min(76, int(900 / (0.68 * len(x))))
+        sat.append(f"Dialogue: 5,{a},{b},S,,0,0,0,,{{\\pos({EN // 2},{y})\\fs{boy}\\fad(140,0)}}{x}")
+        y += 100
+    sat.append(f"Dialogue: 6,{a},{b},Y,,0,0,0,,{{\\pos({EN // 2},{y + 34})\\fscx70\\fscy70\\t(0,140,\\fscx106\\fscy106)"
+               "\\t(140,230,\\fscx100\\fscy100)}YORUMA YAZ, ABONE OL!")
+    return sat
+
+
+def altyazi(kelimeler, bas, sahne_baslari, yol, t, kanca="", soru=""):
     """En fazla 3 kelimelik gruplar; o an okunan kelime renkli."""
     renk, yukseklik, en_cok = f"&H{t[2]}&", t[3], t[4]
     gruplar, g = [], []
@@ -589,11 +618,14 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: K,Poppins,132,&H00{t[1]},&H00{t[1]},&H00{t[0]},&H00{t[0]},-1,0,0,0,100,100,0,0,3,22,0,5,0,0,0,1
+Style: S,Poppins,76,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,60,60,0,1
+Style: Y,Poppins,64,&H00FFFFFF,&H00FFFFFF,&H002020E0,&H002020E0,-1,0,0,0,100,100,0,0,3,20,0,5,0,0,0,1
 Style: A,Poppins,{122 if en_cok < 4 else 100},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,5,110,150,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"""]
     sat += kanca_satirlari(kanca)
+    sat += kapanis_satirlari(soru, bas[-1])
     for g in gruplar:
         for sira, i in enumerate(g):
             if bas[i + 1] - bas[i] < 0.01:
@@ -807,7 +839,7 @@ def video_asamasi():
     if len(bas) != len(kelimeler) + 1:
         raise RuntimeError("Ses zamanlari senaryoyla uyusmuyor")
     altyazi(kelimeler, bas, set(sahne_baslari), CIKTI / "altyazi.ass", tema(s),
-            s.get("kanca", ""))
+            s.get("kanca", ""), s.get("sabit_yorum", ""))
 
     log("Goruntu ve kurgu")
     sinirlar = [0.0] + [bas[i] for i in sahne_baslari[1:]] + [toplam]
