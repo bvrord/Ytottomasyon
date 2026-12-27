@@ -86,5 +86,26 @@
   "madde": "Great Canadian Maple Syrup Heist",
   "tur": "hile",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-27",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   19600,
+   95240,
+   116643,
+   154197,
+   186512,
+   197511,
+   219241,
+   238827,
+   242154
+  ],
+  "konu": "Bir Domuz Yüzünden Savaşın Eşiğine Geldiler",
+  "baslik": "Bir Domuz Yüzünden Savaşın Eşiğine Geldiler",
+  "madde": "Pig War (1859)",
+  "tur": "tarih",
+  "havuz": null
  }
 ]
