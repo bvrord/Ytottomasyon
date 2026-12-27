@@ -63,5 +63,28 @@
   "madde": "Twitch Plays Pokémon",
   "havuz": null,
   "tur": "oyun"
+ },
+ {
+  "tarih": "2026-12-27",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   18818,
+   64979,
+   76722,
+   81240,
+   114260,
+   120177,
+   172894,
+   197209,
+   204218,
+   208477,
+   208480
+  ],
+  "konu": "3 Bin Ton Şurup Çaldılar, Kimse Fark Etmedi",
+  "baslik": "3 Bin Ton Şurup Çaldılar, Kimse Fark Etmedi",
+  "madde": "Great Canadian Maple Syrup Heist",
+  "tur": "hile",
+  "havuz": null
  }
 ]
