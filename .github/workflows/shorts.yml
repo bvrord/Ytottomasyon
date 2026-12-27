@@ -4,7 +4,7 @@ on:
   schedule:
     # Yayin saatleri 09:17, 14:17, 18:17 (Turkiye). GitHub saat atlayabildigi icin 15 dakikada bir
     # bakilir; sirasi gelen video yoksa hicbir sey uretilmez.
-    - cron: "4,19,34,49 6-18 * * *"
+    - cron: "4,19,34,49 4-18 * * *"
   workflow_dispatch:
     inputs:
       konu:
@@ -106,7 +106,7 @@ jobs:
   video:
     needs: ses
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     permissions:
       contents: write
     steps:
@@ -151,6 +151,7 @@ jobs:
         if: ${{ github.event_name == 'schedule' || inputs.yayinla }}
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          OLAY: ${{ inputs.siradan && 'schedule' || github.event_name }}
           YAYIN_ANAHTARI: short-${{ github.run_id }}
           VIDEO_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/short-${{ github.run_number }}-${{ github.run_attempt }}/short.mp4
         run: python shorts.py yukle

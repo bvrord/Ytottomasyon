@@ -608,17 +608,28 @@ def yayin_engeli(d, z):
 
 TR = dt.timezone(dt.timedelta(hours=3))
 SAATLER = [(9, 17), (14, 17), (18, 17)]
+HAZIRLIK_DK = 100  # uretim yayin saatinden bu kadar once baslar, video hazir olunca saati beklenir
 SON_BASLAMA = (21, 30)  # bundan sonra uretim baslamaz; gece yayin yapilmaz
 
 
 def sira_geldi(gecmis, simdi):
     """Bugun gecen yayin saatleri kadar video cikmadiysa True. GitHub'in atladigi saatler boylece telafi edilir."""
-    if not SAATLER[0] <= (simdi.hour, simdi.minute) <= SON_BASLAMA:
+    if (simdi.hour, simdi.minute) > SON_BASLAMA:
         return False
+    ileri = simdi + dt.timedelta(minutes=HAZIRLIK_DK)
     bugun = [g for g in gecmis if g.get("otomatik") and g.get("tarih") == simdi.date().isoformat()]
-    gecen = sum((simdi.hour, simdi.minute) >= x for x in SAATLER)
+    gecen = sum(ileri >= simdi.replace(hour=h, minute=d, second=0, microsecond=0) for h, d in SAATLER)
     yayinlanan = sum(1 for g in bugun if not g.get("engel"))
     return yayinlanan < gecen and len(bugun) < len(SAATLER) + 2
+
+
+def yayina_kalan(gecmis, simdi):
+    """Bu videonun yayin saatine kalan saniye; saat gectiyse 0."""
+    n = sum(1 for g in gecmis if g.get("otomatik") and g.get("tarih") == simdi.date().isoformat() and not g.get("engel"))
+    if not 1 <= n <= len(SAATLER):
+        return 0
+    h, d = SAATLER[n - 1]
+    return max(0, (simdi.replace(hour=h, minute=d, second=0, microsecond=0) - simdi).total_seconds())
 
 
 def kontrol_asamasi():
@@ -630,7 +641,7 @@ def kontrol_asamasi():
 
 
 def yukle_asamasi():
-    ayar, _ = oku()
+    ayar, gecmis = oku()
     if not ayar["otomatik_yukle"] or not os.environ.get("ZERNIO_API_KEY"):
         log("Otomatik yukleme kapali veya ZERNIO_API_KEY yok; video Releases sayfasinda.")
         return
@@ -638,6 +649,11 @@ def yukle_asamasi():
     if d["engel"]:
         log("::warning::YouTube'a yuklenmedi, once sen bak: " + d["engel"])
         return
+    if os.environ.get("OLAY") == "schedule":
+        kalan = min(yayina_kalan(gecmis, dt.datetime.now(TR)), (HAZIRLIK_DK + 5) * 60)
+        if kalan:
+            log(f"Video hazir, yayin saatine {kalan / 60:.0f} dakika var, bekleniyor")
+            time.sleep(kalan)
     h = zernio("GET", "accounts")
     hesaplar = [x for x in (h.get("accounts") or h.get("data") or h.get("items") or []) if x.get("platform") == "youtube"]
     if len(hesaplar) != 1:
