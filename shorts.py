@@ -221,7 +221,7 @@ KURALLAR = """Izleyici: 13-25 yas, telefonda kaydirarak izleyen Turk gencleri.
 Metin:
 - Toplam {kelime} kelime, 6-8 sahne. Cumleler 5-11 kelime, tam ve akici; telgraf gibi kopuk cumle yok.
 - Arkadasina "olum bunu duydun mu" diye anlatir gibi yaz: gunluk, enerjik, net Turkce. Kufur ve argo yok.
-- 1. cumle kanca: olayin en garip parcasini hemen soyle. Isim, tarih, tanim ile baslama.
+- 1. cumle kanca: EN FAZLA 6 KELIME, olayin en garip parcasi. Ilk iki saniyede kaydirmayi durdurmali. Isim, tarih, tanim ile baslama.
 - Sonra: kim ve nerede, isler nasil sarpa sardi, en az bir "ama" donusu, en sonda en buyuk surpriz.
 - Her cumle bir oncekine baglansin; ilk kez duyan biri hicbir yerde kopmasin. Hikayeyi yarim birakma.
 - Cumleleri "ustelik", "derken", "meger", "ama" gibi baglaclarla akit. Ozneyi belirsiz birakma. Yazim kusursuz olsun.
@@ -456,15 +456,48 @@ def stok_video(aramalar, kullanilan):
 RENKLER = [("0x1b1464", "0x6a0572"), ("0x0b3d3a", "0x1f7a5c"), ("0x3d0c11", "0xb5451b"), ("0x0a1f44", "0x2a6fdb")]
 
 
+def hareket(yol):
+    """Klibin ilk 1,5 saniyesindeki ortalama hareket; durgun klipler dusuk puan alir."""
+    ham = subprocess.run(["ffmpeg", "-v", "error", "-ss", "0.5", "-t", "1.5", "-i", str(yol), "-vf",
+                          "fps=6,scale=36:64,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    k = [ham[i:i + 2304] for i in range(0, len(ham) - 2303, 2304)]
+    fark = [sum(abs(a - b) for a, b in zip(x, y)) / 2304 for x, y in zip(k, k[1:])]
+    parlak = sum(k[0]) / 2304 if k else 0
+    return (sum(fark) / len(fark) if fark else 0) * (1 if parlak > 45 else 0.4)  # karanlik kare de durdurmaz
+
+
+def acilis_klipleri(aramalar, klasor, kullanilan):
+    """Ilk iki saniye kaydirip gecmeyi belirler: 4 aday indirilir, en hareketliler basa konur."""
+    adaylar = []
+    for i in range(4):
+        b = guvenli("acilis klibi", stok_video, aramalar, kullanilan)
+        if not b:
+            break
+        yol = klasor / f"acilis{i}.mp4"
+        try:
+            yol.write_bytes(istek("GET", b[0], deneme=2).content)
+            adaylar.append((hareket(yol), yol, b))
+        except RuntimeError as h:
+            log("UYARI: acilis klibi inmedi:", h)
+    adaylar.sort(key=lambda x: -x[0])
+    log("Acilis klipleri hareket puani:", [round(x[0], 1) for x in adaylar])
+    return adaylar
+
+
 def goruntu_uret(sahneler, sinirlar, klasor, kullanilan, t):
     """Her sahneyi en fazla ~3,5 saniyelik plana boler; kareler toplam sureden sapmaz."""
     parcalar, kaynaklar, yedek = [], [], 0
     kare = 0
+    acilis = acilis_klipleri(sahneler[0]["gorsel"], klasor, kullanilan)
     for si, s in enumerate(sahneler):
         b, e = sinirlar[si], sinirlar[si + 1]
         adet = max(1, round((e - b) / t[5]))
-        for p in range(adet):
-            hedef = round((b + (e - b) * (p + 1) / adet) * FPS)
+        kesmeler = [b + (e - b) * (p + 1) / adet for p in range(adet)]
+        if si == 0 and e - b > 2.4:  # ilk iki saniyede iki hizli kesme
+            kalan = max(1, round((e - b - 1.7) / t[5]))
+            kesmeler = [0.8, 1.7] + [1.7 + (e - 1.7) * (p + 1) / kalan for p in range(kalan)]
+        for kesme in kesmeler:
+            hedef = round(kesme * FPS)
             n = hedef - kare
             if n <= 0:
                 continue
@@ -473,16 +506,21 @@ def goruntu_uret(sahneler, sinirlar, klasor, kullanilan, t):
             kod = ["-frames:v", n, "-an", "-r", FPS, "-c:v", "libx264", "-preset", "veryfast",
                    "-crf", 18, "-pix_fmt", "yuv420p", cikis]
             tamam = False
-            bulunan = guvenli("stok video", stok_video, s["gorsel"], kullanilan)
+            hazir = acilis.pop(0) if si == 0 and acilis else None
+            bulunan = hazir[2] if hazir else guvenli("stok video", stok_video, s["gorsel"], kullanilan)
             if bulunan:
                 try:
-                    ham = klasor / "ham.mp4"
-                    ham.write_bytes(istek("GET", bulunan[0], deneme=2).content)
+                    ham = hazir[1] if hazir else klasor / "ham.mp4"
+                    if not hazir:
+                        ham.write_bytes(istek("GET", bulunan[0], deneme=2).content)
                     ilerleme = f"min(n/{n},1)" if len(parcalar) % 2 else f"(1-min(n/{n},1))"
-                    ffmpeg("-stream_loop", -1, "-i", ham, "-vf",  # hafif kayma hareketi
+                    # Acilis planlari hizla yakinlasir, digerleri hafifce kayar.
+                    vurus = (f",scale=w=trunc({EN}*(1.3-0.3*min(t/0.3\\,1)+0.06*t)/2)*2:h=-2:eval=frame,"
+                             f"crop={EN}:{BOY}") if si == 0 and len(parcalar) < 2 else ""
+                    ffmpeg(*(["-ss", 0.5] if hazir else ["-stream_loop", -1]), "-i", ham, "-vf",
                            f"fps={FPS},scale={EN * 11 // 10}:{BOY * 11 // 10}:force_original_aspect_ratio=increase,"
                            f"crop={EN}:{BOY}:(iw-ow)/2:(ih-oh)*{ilerleme.replace(',', chr(92) + ',')},"
-                           f"setsar=1,eq={t[6]}", *kod)
+                           f"setsar=1{vurus},setsar=1,eq={t[6]}", *kod)
                     kaynaklar.append((bulunan[1], bulunan[2]))
                     tamam = True
                 except RuntimeError as h:

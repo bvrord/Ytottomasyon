@@ -443,9 +443,9 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dünya Kupası çalındı. Onu polis değil, bir köpek buldu.",
+    "metin": "Dünya Kupası çalındı! Bulan ise bir köpek.",
     "gorsel": [
-     "dog walking",
+     "dog running",
      "dog",
      "puppy"
     ]
@@ -532,11 +532,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Yirmi bir yaşında bir öğrenci, tek bir sayfayla bir milyon dolar topladı.",
+    "metin": "Tek sayfa, bir milyon dolar. Yaşı yirmi bir.",
     "gorsel": [
-     "student laptop",
-     "laptop",
-     "computer"
+     "money falling",
+     "dollars",
+     "money"
     ]
    },
    {
@@ -623,11 +623,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir oyun şirketi, satamadığı yüz binlerce oyunu çöle gömdü.",
+    "metin": "Bu oyunları çöle gömdüler! Yüz binlercesini.",
     "gorsel": [
+     "excavator",
      "desert",
-     "sand",
-     "desert road"
+     "sand"
     ]
    },
    {
@@ -712,7 +712,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir maymun demiryolunda işe alındı. Üstelik maaşı bile vardı.",
+    "metin": "Bu maymunun maaşı vardı! Demiryolunda çalışıyordu.",
     "gorsel": [
      "baboon",
      "monkey",
@@ -804,11 +804,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dev bir araştırma gemisinin adını internete sordular. Büyük hataydı.",
+    "metin": "İnternete asla isim sordurma. Bak ne oldu.",
     "gorsel": [
-     "ship",
-     "big ship",
-     "sea"
+     "people laughing",
+     "phone",
+     "laptop"
     ]
    },
    {
@@ -893,10 +893,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir ahtapot, Dünya Kupası'nda sekiz maçın sekizini de bildi.",
+    "metin": "Sekiz maç, sekiz doğru tahmin. Tahmin eden ise bir ahtapot.",
     "gorsel": [
      "octopus",
-     "aquarium",
+     "tentacles",
      "underwater"
     ]
    },
@@ -982,11 +982,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dünyanın ilk web kamerası, birkaç kişi boşuna yürümesin diye yapıldı.",
+    "metin": "İlk web kamerası kahve için yapıldı. Ciddiyim.",
     "gorsel": [
-     "webcam",
-     "camera lens",
-     "camera"
+     "coffee pouring",
+     "coffee",
+     "coffee machine"
     ]
    },
    {
@@ -1073,7 +1073,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Televizyon, makarnanın ağaçta yetiştiğini söyledi. İnsanlar da inandı.",
+    "metin": "Makarna ağaçta yetişir! Bütün bir ülke buna inandı.",
     "gorsel": [
      "spaghetti",
      "pasta",
@@ -1165,10 +1165,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu güvercin, kuşatılmış yüzlerce askerin son umuduydu.",
+    "metin": "Kurşunların arasından uçtu. Yüzlerce askerin son umudu bu kuştu.",
     "gorsel": [
+     "pigeon flying",
      "pigeon",
-     "dove",
      "birds"
     ]
    },
@@ -1256,7 +1256,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir ayı orduya katıldı ve rütbe bile aldı.",
+    "metin": "Orduda gerçek bir ayı vardı. Rütbesi bile oldu.",
     "gorsel": [
      "brown bear",
      "bear",
@@ -1434,11 +1434,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu oyunda bir puan almak için tam sekiz saat otobüs sürmen gerekiyor.",
+    "metin": "Sekiz saat oyna, bir puan al. Böyle bir oyun var.",
     "gorsel": [
-     "bus driving",
+     "driving",
      "bus",
-     "driving"
+     "desert road"
     ]
    },
    {
@@ -1526,11 +1526,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Yarışta sonuncuydu. Birkaç saniye sonra olimpiyat şampiyonu oldu.",
+    "metin": "Sonuncuydu. Birkaç saniye sonra olimpiyat şampiyonu oldu.",
     "gorsel": [
      "ice skating",
      "skating",
-     "ice"
+     "skates"
     ]
    },
    {
@@ -1617,11 +1617,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu adam bir maratonu tam elli dört yılda bitirdi.",
+    "metin": "Bu maraton elli dört yıl sürdü! Şaka değil.",
     "gorsel": [
-     "marathon",
-     "runners",
-     "running"
+     "runner",
+     "running",
+     "marathon"
     ]
    },
    {
@@ -1708,11 +1708,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "İnternetin en zor bulmacasını kimin yaptığını hâlâ kimse bilmiyor.",
+    "metin": "Bunu kimin yaptığını kimse bilmiyor. İnternetin en zor bulmacası.",
     "gorsel": [
      "hacker",
      "code",
-     "computer"
+     "matrix"
     ]
    },
    {
@@ -1799,7 +1799,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir öğrenci, kola puanlarıyla savaş uçağı almaya kalktı.",
+    "metin": "Kolayla savaş uçağı alınır mı? Bu çocuk denedi.",
     "gorsel": [
      "fighter jet",
      "jet plane",
@@ -1890,10 +1890,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir ahtapot, gece yarısı akvaryumdan firar etti. Ve bir daha bulunamadı.",
+    "metin": "Bir ahtapot gece akvaryumdan kaçtı! Bir daha da bulunamadı.",
     "gorsel": [
      "octopus",
-     "aquarium",
+     "tentacles",
      "underwater"
     ]
    },
@@ -1983,10 +1983,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Oyun tarihinin en ünlü hilesi, aslında silinmesi unutulan bir koddu.",
+    "metin": "Bu hileyi silmeyi unuttular! Sonra efsane oldu.",
     "gorsel": [
+     "gamepad",
      "joystick",
-     "retro game",
      "gaming"
     ]
    },
@@ -2074,10 +2074,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Uzay aracı Mars'a ulaştı ve yok oldu. Sebebi, bir birim hatasıydı.",
+    "metin": "Tek bir birim hatası, bir uzay aracını yok etti.",
     "gorsel": [
-     "mars planet",
-     "planet",
+     "meteor",
+     "mars",
      "space"
     ]
    },
@@ -2165,7 +2165,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir dolandırıcı, Eyfel Kulesi'ni hurda diye sattı.",
+    "metin": "Eyfel Kulesi'ni sattı! Hem de hurda diye.",
     "gorsel": [
      "eiffel tower",
      "paris",
@@ -2256,7 +2256,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu kedi, kapanmak üzere olan bir tren hattını kurtardı.",
+    "metin": "Bu kedi bir tren istasyonunun şefi. Üstelik hattı batmaktan kurtardı.",
     "gorsel": [
      "calico cat",
      "cat",
@@ -2349,7 +2349,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Maskeli biri canlı yayını ele geçirdi. Kim olduğu hâlâ bilinmiyor.",
+    "metin": "Yayın birden kesildi. Ekranda maskeli biri vardı.",
     "gorsel": [
      "tv static",
      "old television",
@@ -2440,11 +2440,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir şirket süpürge alana Amerika bileti verdi. Ve bu kampanya onu bitirdi.",
+    "metin": "Süpürge al, Amerika'ya bedava uç! Bu fikir şirketi bitirdi.",
     "gorsel": [
-     "vacuum cleaner",
      "airplane",
-     "plane"
+     "plane",
+     "vacuum cleaner"
     ]
    },
    {
@@ -2531,10 +2531,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu meyve suyu makinesi yedi yüz dolardı. Ama aslında ona hiç gerek yoktu.",
+    "metin": "Bu makine yedi yüz dolar. Ama iki elin aynı işi yapıyor.",
     "gorsel": [
      "juice",
-     "juicer",
+     "squeezing lemon",
      "orange juice"
     ]
    },
@@ -2622,11 +2622,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Avustralya ordusu kuşlarla savaştı. Ve kaybetti.",
+    "metin": "Bir ordu kuşlara savaş açtı. Ve kaybetti.",
     "gorsel": [
      "emu",
      "ostrich",
-     "australia"
+     "soldiers"
     ]
    },
    {
@@ -2711,11 +2711,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu ampul yüz yirmi yıldan uzun süredir yanıyor.",
+    "metin": "Bu ampul yüz yirmi yıldır sönmedi. Neredeyse hiç.",
     "gorsel": [
      "light bulb",
      "bulb",
-     "lamp"
+     "filament"
     ]
    },
    {
@@ -2802,7 +2802,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Rubik Küpü'nü icat eden adam, kendi küpünü çözemedi.",
+    "metin": "Rubik Küpü'nü yapan adam bile çözemedi.",
     "gorsel": [
      "rubik cube",
      "cube",
@@ -2891,11 +2891,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir sondaj hatası koca bir gölü yerin dibine akıttı.",
+    "metin": "Koca bir göl, bir delikten aktı gitti!",
     "gorsel": [
-     "lake",
+     "whirlpool",
      "water vortex",
-     "whirlpool"
+     "vortex"
     ]
    },
    {
@@ -2982,11 +2982,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir bilim insanı dünyanın en güçlü yapıştırıcısını yapmak istedi. Tam tersi oldu.",
+    "metin": "Dünyanın en kötü yapıştırıcısı, milyarlarca sattı.",
     "gorsel": [
-     "glue",
-     "laboratory",
-     "scientist"
+     "sticky notes",
+     "yellow paper",
+     "glue"
     ]
    },
    {
@@ -3071,11 +3071,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Mikrodalga fırın, cebinde çikolatası eriyen bir adam sayesinde bulundu.",
+    "metin": "Cebindeki çikolata eridi. Mutfaklar sonsuza kadar değişti.",
     "gorsel": [
-     "chocolate",
      "melted chocolate",
-     "microwave"
+     "chocolate",
+     "popcorn"
     ]
    },
    {
@@ -3162,10 +3162,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Satranç oynayan bir robot Napolyon'u yendi. Ama sırrı içindeydi.",
+    "metin": "Bu robot Napolyon'u yendi. Ama içinde bir sır vardı.",
     "gorsel": [
      "chess",
-     "chess board",
+     "chess pieces",
      "robot"
     ]
    },
@@ -3255,10 +3255,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu penguen, Norveç ordusunda general.",
+    "metin": "Bu penguen bir general. Hem de gerçek orduda.",
     "gorsel": [
-     "penguin",
      "king penguin",
+     "penguin",
      "penguins"
     ]
    },
@@ -3344,11 +3344,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu insanlar bir tekerlek peynir için kendilerini tepeden atıyor.",
+    "metin": "Bir peynir için kendini tepeden atar mısın? Bunlar atıyor.",
     "gorsel": [
-     "cheese",
-     "cheese wheel",
-     "green hill"
+     "falling man",
+     "tumbling",
+     "running hill"
     ]
    },
    {
@@ -3435,11 +3435,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dünyanın en derin deliği, bir yemek tabağı kadar dar.",
+    "metin": "Dünyanın en derin deliği, bir tabak kadar dar.",
     "gorsel": [
      "drilling",
-     "hole",
-     "metal"
+     "deep",
+     "tunnel"
     ]
    },
    {
@@ -3524,11 +3524,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu uygulama bin dolardı. Ve kelimenin tam anlamıyla hiçbir şey yapmıyordu.",
+    "metin": "Bin dolarlık uygulama. Açıyorsun, hiçbir şey olmuyor.",
     "gorsel": [
      "smartphone",
      "phone hand",
-     "phone"
+     "diamond"
     ]
    },
    {
@@ -3616,11 +3616,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Mona Lisa'yı çalan adam, müzenin eski çalışanıydı.",
+    "metin": "Mona Lisa çalındı! Hırsız kapıdan yürüyerek çıktı.",
     "gorsel": [
-     "museum",
      "art gallery",
-     "gallery"
+     "museum",
+     "corridor"
     ]
    },
    {
@@ -3794,7 +3794,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Çubuklu buzu on bir yaşında bir çocuk icat etti. Hem de unutkanlıktan.",
+    "metin": "Bunu on bir yaşında bir çocuk icat etti. Hem de yanlışlıkla.",
     "gorsel": [
      "popsicle",
      "ice cream",
@@ -3885,7 +3885,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Haritacılar olmayan bir kasaba uydurdu. Sonra o kasaba gerçek oldu.",
+    "metin": "Bu kasaba yoktu. Haritaya yazdılar ve gerçek oldu.",
     "gorsel": [
      "old map",
      "map",
@@ -3976,11 +3976,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Uzaydan yetmiş iki saniyelik bir sinyal geldi. Nereden geldiğini hâlâ bilmiyoruz.",
+    "metin": "Uzaydan bir sinyal geldi. Yetmiş iki saniye sürdü ve kesildi.",
     "gorsel": [
      "radio telescope",
-     "telescope",
-     "space"
+     "satellite dish",
+     "stars"
     ]
    },
    {
@@ -4069,10 +4069,10 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dünyanın en ünlü su tabancasını, bir NASA mühendisi banyosunda buldu.",
+    "metin": "Bu su tabancasını bir NASA mühendisi yaptı. Banyosunda!",
     "gorsel": [
      "water splash",
-     "bathroom",
+     "water jet",
      "water"
     ]
    },
@@ -4160,11 +4160,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir adam tartışmayı kaybetti. İntikam için toprağa üç metrelik bir dev gömdü.",
+    "metin": "Toprağın altından üç metrelik bir dev çıktı! Tabii ki sahteydi.",
     "gorsel": [
      "digging",
-     "stone statue",
-     "shovel"
+     "shovel",
+     "stone statue"
     ]
    },
    {
@@ -4251,11 +4251,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Alaska'da neredeyse bütün şehir aynı binada yaşıyor.",
+    "metin": "Bütün şehir tek bir binada yaşıyor. Burası gerçek.",
     "gorsel": [
      "apartment building",
-     "alaska",
-     "building"
+     "snow mountain",
+     "alaska"
     ]
    },
    {
