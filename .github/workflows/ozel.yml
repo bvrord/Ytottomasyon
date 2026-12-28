@@ -1,11 +1,13 @@
 name: Ozel video yayinla
-# Elle baslatilir: ozel/<klasor>/short.mp4 dosyasini yayinlar. Gunluk siraya sayilmaz.
+# ozel/takvim.json'daki gunun videosunu 18:17'de yayinlar. Elle: klasor verilirse hemen yayinlar.
 on:
+  schedule:
+    - cron: "11,26,41,56 13-18 * * *"
   workflow_dispatch:
     inputs:
       klasor:
-        description: "ozel/ altindaki klasor adi"
-        required: true
+        description: "ozel/ altindaki klasor adi (bos: takvime bak)"
+        required: false
 
 permissions: {}
 
@@ -15,23 +17,43 @@ concurrency:
 jobs:
   yayinla:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     permissions:
       contents: write
-    env:
-      KLASOR: ${{ inputs.klasor }}
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
-      - run: |
-          pip install -q requests --break-system-packages
-          mkdir -p cikti && cp "ozel/$KLASOR/yayin.json" cikti/
-      - env:
+      - run: pip install -q requests --break-system-packages
+      - id: takvim
+        if: ${{ !inputs.klasor }}
+        run: python3 shorts.py ozel
+      - id: sec
+        env:
+          ELLE: ${{ inputs.klasor }}
+          TAKVIM: ${{ steps.takvim.outputs.klasor }}
+        run: echo "klasor=${ELLE:-$TAKVIM}" >> "$GITHUB_OUTPUT"
+      - if: ${{ steps.sec.outputs.klasor }}
+        env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release view "ozel-$KLASOR" >/dev/null 2>&1 || gh release create "ozel-$KLASOR" "ozel/$KLASOR/short.mp4" --title "$KLASOR" --notes "Ozel video"
-      - env:
+          KLASOR: ${{ steps.sec.outputs.klasor }}
+        run: |
+          mkdir -p cikti && cp "ozel/$KLASOR/yayin.json" cikti/
+          gh release view "ozel-$KLASOR" >/dev/null 2>&1 || gh release create "ozel-$KLASOR" "ozel/$KLASOR/short.mp4" --title "$KLASOR" --notes "Ozel video"
+      - if: ${{ steps.takvim.outputs.klasor }}
+        env:
+          BEKLE: ${{ steps.takvim.outputs.bekle }}
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add gecmis.json
+          git commit -m "Gecmis guncellendi (ozel video)"
+          git pull --rebase
+          git push
+          sleep "$BEKLE"
+      - if: ${{ steps.sec.outputs.klasor }}
+        env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-          YAYIN_ANAHTARI: ozel-${{ inputs.klasor }}
-          VIDEO_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/ozel-${{ inputs.klasor }}/short.mp4
+          YAYIN_ANAHTARI: ozel-${{ steps.sec.outputs.klasor }}
+          VIDEO_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/ozel-${{ steps.sec.outputs.klasor }}/short.mp4
         run: python3 shorts.py yukle

@@ -1,0 +1,10 @@
+import sys;src=open('/home/claude/ritim/yazi.py').read().split('for i in range(10)')[0];exec(src)
+K=(255,80,80);G=(14,10,34)
+y('baslik',[('TOP',.95),('KAÇABİLECEK Mİ?',1)],112,[S,B],13,G)
+y('altbas',['TOP KAÇABİLECEK Mİ?'],58,B,9,G)
+for i in range(10): y(f'n{i}',[str(i)],150,B,12,G);y(f'k{i}',[str(i)],150,K,12,G);y(f'b{i}',[str(i)],330,B,1,B)
+y('nn',['.'],150,B,12,G);y('kn',['.'],150,K,12,G);y('sn',['SANİYE'],46,S,7,G)
+y('sonh',['SON HALKA!'],128,S,14,G);y('kacti',['KAÇTI!'],210,T,17,G);y('kala',['Bitime 1 saniye kala!'],62,B,9,G);y('soru',['30 HALKADAN','KAÇABİLİR Mİ?'],84,[B,B],11,G)
+# kirmizi kutu
+f=ImageFont.truetype(P,64);t='YORUMA YAZ, ABONE OL!';b=f.getbbox(t,anchor='ls');w=b[2]-b[0]+90;im=Image.new('RGBA',(w,130),(0,0,0,0));d=ImageDraw.Draw(im);d.rounded_rectangle((6,6,w-6,124),22,fill=(226,32,38,255));d.text((w//2,65),t,font=f,fill=(255,255,255,255),anchor='mm')
+a=np.asarray(im).astype(np.uint16).copy();a[...,:3]=a[...,:3]*a[...,3:]//255;open('yazi/kutu.raw','wb').write(struct.pack('ii',w,130)+a.astype(np.uint8).tobytes())

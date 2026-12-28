@@ -682,6 +682,34 @@ HAZIRLIK_DK = 100  # uretim yayin saatinden bu kadar once baslar, video hazir ol
 SON_BASLAMA = (21, 30)  # bundan sonra uretim baslamaz; gece yayin yapilmaz
 
 
+def ozel_bekleyen(gecmis, simdi):
+    """ozel/takvim.json'da bugune yazilan ve henuz yayina girmemis klasor (gunun son saatinde cikar)."""
+    yol, bugun = KOK / "ozel" / "takvim.json", simdi.date().isoformat()
+    klasor = json.loads(yol.read_text(encoding="utf-8")).get(bugun) if yol.exists() else None
+    if klasor and not any(g.get("ozel") == klasor for g in gecmis):
+        return klasor
+    return None
+
+
+def ozel_asamasi():
+    """Zamani geldiyse ozel videoyu gecmise yazar; yayin adimlari klasor adini ciktidan okur."""
+    _, gecmis = oku()
+    simdi = dt.datetime.now(TR)
+    klasor = ozel_bekleyen(gecmis, simdi)
+    h, d = SAATLER[-1]
+    bas = simdi.replace(hour=h, minute=d, second=0, microsecond=0)
+    if not klasor or not bas - dt.timedelta(minutes=HAZIRLIK_DK) <= simdi or (simdi.hour, simdi.minute) > SON_BASLAMA:
+        log("Zamani gelen ozel video yok")
+        return
+    s = json.loads((KOK / "ozel" / klasor / "yayin.json").read_text(encoding="utf-8"))["s"]
+    gecmis.append({"tarih": simdi.date().isoformat(), "otomatik": True, "engel": "", "klipler": [], "konu": s["baslik"],
+                   "baslik": s["baslik"], "madde": None, "tur": None, "havuz": None, "ozel": klasor})
+    GECMIS.write_text(json.dumps(gecmis, ensure_ascii=False, indent=1), encoding="utf-8")
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write(f"klasor={klasor}\nbekle={max(0, int((bas - simdi).total_seconds()))}\n")
+    log("Ozel video:", klasor)
+
+
 def sira_geldi(gecmis, simdi):
     """Bugun gecen yayin saatleri kadar video cikmadiysa True. GitHub'in atladigi saatler boylece telafi edilir."""
     if (simdi.hour, simdi.minute) > SON_BASLAMA:
@@ -690,6 +718,8 @@ def sira_geldi(gecmis, simdi):
     bugun = [g for g in gecmis if g.get("otomatik") and g.get("tarih") == simdi.date().isoformat()]
     gecen = sum(ileri >= simdi.replace(hour=h, minute=d, second=0, microsecond=0) for h, d in SAATLER)
     yayinlanan = sum(1 for g in bugun if not g.get("engel"))
+    if ozel_bekleyen(gecmis, simdi):  # son saat ozel videoya ayrildi
+        gecen = min(gecen, len(SAATLER) - 1)
     return yayinlanan < gecen and len(bugun) < len(SAATLER) + 2
 
 
@@ -867,4 +897,4 @@ def video_asamasi():
 
 
 if __name__ == "__main__":
-    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi, "kontrol": kontrol_asamasi}[sys.argv[1]]()
+    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi, "kontrol": kontrol_asamasi, "ozel": ozel_asamasi}[sys.argv[1]]()
