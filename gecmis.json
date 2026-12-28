@@ -170,5 +170,30 @@
   "madde": "Gemini 6A",
   "tur": "bilim",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-28",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   21357,
+   30423,
+   38084,
+   86866,
+   99856,
+   119507,
+   122265,
+   139027,
+   139029,
+   142926,
+   143323,
+   241939,
+   274403
+  ],
+  "konu": "Çocuk Noel Baba'yı Aradı, Telefonu Ordu Açtı",
+  "baslik": "Çocuk Noel Baba'yı Aradı, Telefonu Ordu Açtı",
+  "madde": "NORAD Tracks Santa",
+  "tur": "tarih",
+  "havuz": null
  }
 ]
