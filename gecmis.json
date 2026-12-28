@@ -143,5 +143,32 @@
   "madde": "Saint Nicholas",
   "tur": "tarih",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-28",
+  "otomatik": true,
+  "engel": "bazı cümleler bozuk okunmuş olabilir",
+  "klipler": [
+   227,
+   232,
+   233,
+   15153,
+   27337,
+   41878,
+   133840,
+   138010,
+   141415,
+   173315,
+   179777,
+   201404,
+   204738,
+   329292,
+   345991
+  ],
+  "konu": "Uzayda Çalınan İlk Şarkı Bir Şakaydı",
+  "baslik": "Uzayda Çalınan İlk Şarkı Bir Şakaydı",
+  "madde": "Gemini 6A",
+  "tur": "bilim",
+  "havuz": null
  }
 ]
