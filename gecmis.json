@@ -118,5 +118,30 @@
   "madde": null,
   "tur": null,
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-28",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   3723,
+   3726,
+   36528,
+   36529,
+   74717,
+   74718,
+   74719,
+   74720,
+   134202,
+   172455,
+   213096,
+   218551,
+   387368
+  ],
+  "konu": "Noel Baba Aslında Antalyalıydı",
+  "baslik": "Noel Baba Aslında Antalyalıydı",
+  "madde": "Saint Nicholas",
+  "tur": "tarih",
+  "havuz": null
  }
 ]
