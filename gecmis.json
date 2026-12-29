@@ -196,5 +196,31 @@
   "madde": "Gemini 6A",
   "tur": "bilim",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-29",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   3068,
+   14155,
+   28340,
+   40132,
+   46284,
+   62216,
+   129005,
+   143419,
+   146048,
+   158663,
+   165063,
+   171423,
+   280884,
+   318026
+  ],
+  "konu": "Savaşın Ortasında Düşmanıyla Top Oynadılar",
+  "baslik": "Savaşın Ortasında Düşmanıyla Top Oynadılar",
+  "madde": "Christmas truce",
+  "tur": "tarih",
+  "havuz": null
  }
 ]
