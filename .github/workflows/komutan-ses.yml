@@ -11,6 +11,9 @@ jobs:
   ses:
     runs-on: ubuntu-latest
     timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix: {ad: [A, B, C]}
     steps:
       - uses: actions/checkout@v5
         with: {ref: komutan-ses, persist-credentials: false}
@@ -20,10 +23,16 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 librosa soundfile
-      - run: python komutan/ses_komutan.py
+      - run: python komutan/ses_komutan.py ${{ matrix.ad }}
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add komutan/cikti && git commit -m "Komutan ses dosyalari"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:komutan-ses
+          git add -f komutan/cikti
+          git commit -m "Komutan ses dosyalari ${{ matrix.ad }}"
+          U="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase "$U" komutan-ses && git push "$U" HEAD:komutan-ses && exit 0
+            sleep $((i * 4))
+          done
+          exit 1
