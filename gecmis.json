@@ -222,5 +222,31 @@
   "madde": "Christmas truce",
   "tur": "tarih",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-29",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   1035,
+   7769,
+   8706,
+   11323,
+   16401,
+   50383,
+   58142,
+   62083,
+   92361,
+   129422,
+   134872,
+   141046,
+   143799,
+   387100
+  ],
+  "konu": "700 Dolarlık Makineyi Elle Yendiler",
+  "baslik": "700 Dolarlık Makineyi Elle Yendiler",
+  "madde": "Juicero",
+  "tur": "teknoloji",
+  "havuz": null
  }
 ]
