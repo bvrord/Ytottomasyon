@@ -1,0 +1,76 @@
+{
+ "tohum": 104,
+ "perde": 162.0419935401828,
+ "cumle": {
+  "1_kanca": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 188.30018349522015,
+   "sure": 3.050666666666667,
+   "duyulan": " Yıl 1402 Ankara, karşında Timur'un filleri var."
+  },
+  "2_ordu": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 187.21565424320963,
+   "sure": 2.912,
+   "duyulan": " Onun 140.000 askeri var, senin 85.000!"
+  },
+  "3_soru": {
+   "puan": 0.9454545454545454,
+   "ayni": true,
+   "perde": 205.34280616382452,
+   "sure": 2.538666666666667,
+   "duyulan": " Saldırımı bekleme. 3 saniyen var."
+  },
+  "4_saldir": {
+   "puan": 1.0,
+   "ayni": false,
+   "perde": 270.9514571534715,
+   "sure": 1.9146666666666667,
+   "duyulan": " Saldırdın. Ama ok yağmuru başladı."
+  },
+  "5_ihanet": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 176.70804697206307,
+   "sure": 4.08,
+   "duyulan": " Askerlerinin bir kısmı taraf değiştirdi, etrafın sarıldı ve esir düştün."
+  },
+  "6_geri": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 192.71435068084023,
+   "sure": 1.84,
+   "duyulan": " Peki, ya bekleseydin?"
+  },
+  "7_dere": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 168.72819499468193,
+   "sure": 3.28,
+   "duyulan": " Timur Dere'yi kesti. Su yok. Sen de ordunu dağa çektin."
+  },
+  "8_dag": {
+   "puan": 0.9767441860465116,
+   "ayni": true,
+   "perde": 188.30018349522015,
+   "sure": 3.1146666666666665,
+   "duyulan": " Filler ve atlar yokuşta yoruldu, Ordu'nun hala ayakta."
+  },
+  "9_gercek": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 170.68872218367378,
+   "sure": 5.674666666666667,
+   "duyulan": " Gerçekte paşalar bekle dedi. Bayezid saldırdı. Esir düştü.  Taht kavgası on bir yıl sürdü."
+  },
+  "10_son": {
+   "puan": 1.0,
+   "ayni": true,
+   "perde": 185.60133523450054,
+   "sure": 3.7706666666666666,
+   "duyulan": " Sen hangisini seçtin?  Yoruma yaz, sıradaki savaş için abone ol."
+  }
+ }
+}
