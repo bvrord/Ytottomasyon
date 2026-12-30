@@ -1273,7 +1273,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu keçiyi helikopterle kaçırmayı planladılar!",
+    "metin": "Bu keçi için helikopterli kaçırma planı yaptılar!",
     "gorsel": [
      "helicopter",
      "helicopter flying",
@@ -1281,23 +1281,15 @@
     ]
    },
    {
-    "metin": "Keçi samandan yapılma. Boyu dört katlı bina kadar. İsveç'te her kış meydana dikiliyor.",
+    "metin": "Keçi samandan. Dört katlı bina kadar. Ve herkes onu yakmak istiyor.",
     "gorsel": [
      "straw",
-     "sweden winter",
+     "fire",
      "goat"
     ]
    },
    {
-    "metin": "İlk yıl, yılbaşı gecesi biri onu yaktı. Şehir yenisini yaptı. Onu da rahat bırakmadılar.",
-    "gorsel": [
-     "fire night",
-     "bonfire",
-     "fire"
-    ]
-   },
-   {
-    "metin": "Çit çektiler. 2005'te Noel Baba kılığında saldırganlar geldi ve alevli ok attı!",
+    "metin": "Çit çektiler. Noel Baba kılığında biri geldi, alevli ok attı!",
     "gorsel": [
      "santa claus",
      "flaming arrow",
@@ -1305,7 +1297,7 @@
     ]
    },
    {
-    "metin": "Bekçi koydular. Bu kez iki adam bekçiye rüşvet teklif etti. Bir an başka yere bak dediler.",
+    "metin": "Bekçi koydular. Bu kez bekçiye rüşvet teklif ettiler.",
     "gorsel": [
      "security guard",
      "money hand",
@@ -1313,23 +1305,31 @@
     ]
    },
    {
-    "metin": "Planları keçiyi helikopterle havalandırıp götürmekti. Ama bekçi parayı almadı.",
+    "metin": "Plan şuydu. Keçiyi helikoptere bağla ve kaçır.",
     "gorsel": [
-     "helicopter",
      "helicopter night",
+     "helicopter",
      "flying helicopter"
     ]
    },
    {
-    "metin": "Altmış keçinin kırk biri zarar gördü. Şehir yine de her yıl yenisini dikiyor.",
+    "metin": "Bekçi hayır dedi. O yıl keçi kurtuldu.",
     "gorsel": [
-     "ashes",
-     "fire",
-     "snow city"
+     "guard",
+     "snow city",
+     "sweden winter"
     ]
    },
    {
-    "metin": "En tuhafı da şu. İlk keçiyi oraya diken ekip, itfaiyecilerdi.",
+    "metin": "Ama bugüne kadar kırk biri kurtulamadı. Peki ilk keçiyi oraya kim dikmişti?",
+    "gorsel": [
+     "ashes",
+     "bonfire",
+     "fire"
+    ]
+   },
+   {
+    "metin": "İtfaiyeciler.",
     "gorsel": [
      "firefighter",
      "fire truck",
@@ -1362,55 +1362,55 @@
   "sabit_yorum": "O gece sen olsan uçağa biner miydin?",
   "sahneler": [
    {
-    "metin": "O gece bazıları kıyameti bekledi. Sebebi iki küçük rakamdı.",
+    "metin": "Gece yarısı uçaklar düşecek dediler! Yılbaşı gecesiydi.",
     "gorsel": [
+     "airplane night",
      "clock midnight",
-     "countdown clock",
-     "clock"
+     "airplane"
     ]
    },
    {
-    "metin": "31 Aralık 1999. Bilgisayarlar yılı sadece son iki rakamıyla yazıyordu.",
+    "metin": "31 Aralık 1999. Bütün dünya saate bakıyor.",
+    "gorsel": [
+     "countdown clock",
+     "clock",
+     "crowd night"
+    ]
+   },
+   {
+    "metin": "Bilgisayarlar yılı iki rakamla yazıyor. Doksan dokuzdan sonra sıfır sıfır gelecek.",
     "gorsel": [
      "old computer",
-     "computer screen",
-     "keyboard"
-    ]
-   },
-   {
-    "metin": "Yani gece yarısı doksan dokuzdan sıfır sıfıra geçecekti. Makineler 1900 yılına döndük sanabilirdi.",
-    "gorsel": [
      "digital clock",
-     "code screen",
      "numbers"
     ]
    },
    {
-    "metin": "Korku büyüdü. Elektrik kesilecek, bankalar çökecek, uçaklar düşecek diyenler vardı.",
+    "metin": "Makineler 1900 yılına döndük sanırsa her şey durabilir.",
     "gorsel": [
+     "code screen",
      "blackout city",
-     "airplane night",
-     "city night"
-    ]
-   },
-   {
-    "metin": "Yüz milyarlarca dolar harcandı. Yazılımcılar yıllarca eski kodları satır satır düzeltti.",
-    "gorsel": [
-     "programmer",
-     "coding",
      "computer code"
     ]
    },
    {
-    "metin": "Ve geri sayım başladı. Üç, iki, bir. Işıklar yanmaya devam etti.",
+    "metin": "Üç. İki. Bir.",
     "gorsel": [
-     "fireworks",
      "new year countdown",
-     "fireworks city"
+     "clock midnight",
+     "countdown clock"
     ]
    },
    {
-    "metin": "Sadece ufak tefek hatalar çıktı. Amerika'da bir adam videocuya kaset götürdü. Ekranda çıkan borç inanılmazdı.",
+    "metin": "Işıklar sönmedi. Uçaklar düşmedi. Herkes rahat bir nefes aldı.",
+    "gorsel": [
+     "fireworks city",
+     "fireworks",
+     "happy crowd"
+    ]
+   },
+   {
+    "metin": "Bir kişi hariç. O adam videocuya kaset götürmüştü.",
     "gorsel": [
      "vhs tape",
      "video cassette",
@@ -1418,7 +1418,7 @@
     ]
    },
    {
-    "metin": "Sisteme göre kaseti yüz yıl geciktirmişti. Borcu da tam doksan bir bin dolardı!",
+    "metin": "Bilgisayar yüz yıl geciktin dedi. Borcun, doksan bir bin dolar!",
     "gorsel": [
      "money",
      "dollars",
@@ -1449,29 +1449,29 @@
   "kontrol_edilecek_iddialar": [],
   "tur": "tarih",
   "kanca": "133 GÜN TEK BAŞINA",
-  "konu": "Okyanusun Ortasında 133 Gün Tek Başına",
-  "baslik": "Okyanusun Ortasında 133 Gün Tek Başına",
+  "konu": "Okyanusta Tek Başına, Yanında Köpekbalığı",
+  "baslik": "Okyanusta Tek Başına, Yanında Köpekbalığı",
   "aciklama": "Elinde sadece bir fener ve bir çivi vardı. #hayattakalma #okyanus #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Poon_Lim",
   "sabit_yorum": "Sen kaç gün dayanırdın?",
   "sahneler": [
    {
-    "metin": "Okyanusun ortasında tek başınaydı. Üstelik iyi yüzemiyordu.",
+    "metin": "Tek başına bir salda. Ve köpekbalığını kendisi sala çekti!",
     "gorsel": [
-     "ocean",
-     "open sea",
-     "raft ocean"
+     "shark",
+     "shark underwater",
+     "ocean"
     ]
    },
    {
-    "metin": "1942'de gemisi battı. Poon Lim dalgaların arasında küçük bir tahta sal buldu.",
+    "metin": "Gemisi battı. Etrafında sadece okyanus var.",
     "gorsel": [
      "stormy sea",
-     "ship storm",
+     "open sea",
      "big waves"
     ]
    },
    {
-    "metin": "Salda biraz yiyecek ve su vardı. İki aya kalmadan yiyecek bitti. Sonra su da bitti.",
+    "metin": "Yemek bitti. Su bitti. Beş gün susuz kaldı.",
     "gorsel": [
      "empty bottle",
      "thirsty",
@@ -1479,7 +1479,7 @@
     ]
    },
    {
-    "metin": "Beş gün susuz kaldı. Sonunda yağmur yağdı ve suyu can yeleğinin beziyle topladı.",
+    "metin": "Derken yağmur başladı. Her damlayı topladı.",
     "gorsel": [
      "rain sea",
      "rain",
@@ -1487,35 +1487,35 @@
     ]
    },
    {
-    "metin": "Açlık için fenerin yayını söktü ve ondan olta yaptı. Balık tuttu.",
+    "metin": "Tahtadan çivi söktü, olta yaptı. İpe asıldı.",
     "gorsel": [
-     "flashlight",
      "fishing hook",
-     "fish"
+     "rope hands",
+     "fishing"
     ]
    },
    {
-    "metin": "Sonra gözünü daha büyüğüne dikti. Tahtadan çektiği çiviyle bir köpekbalığı yakaladı!",
+    "metin": "Köpekbalığı salda üstüne geldi! Elinde tek bir su kabı vardı.",
     "gorsel": [
      "shark",
-     "shark underwater",
-     "shark fin"
+     "shark fin",
+     "water splash"
     ]
    },
    {
-    "metin": "Köpekbalığı salda ona saldırdı. Lim elindeki su kabıyla kendini savundu ve kazandı.",
-    "gorsel": [
-     "shark",
-     "big waves",
-     "ocean storm"
-    ]
-   },
-   {
-    "metin": "Yüz otuz üçüncü gün balıkçılar onu buldu. Rekor kırdığını söylediler. Cevabı şu oldu. Umarım kimse bu rekoru kırmak zorunda kalmaz.",
+    "metin": "O kazandı. Yüz otuz üçüncü gün balıkçılar onu buldu.",
     "gorsel": [
      "fishing boat",
      "fisherman",
      "sunrise sea"
+    ]
+   },
+   {
+    "metin": "Rekor kırdın dediler. Umarım kimse kırmaz dedi.",
+    "gorsel": [
+     "sunrise sea",
+     "ocean sunset",
+     "old photo"
     ]
    }
   ]
@@ -1546,7 +1546,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Sahibi olmadığı bir şeyi sattı. Eyfel Kulesi'ni!",
+    "metin": "Eyfel Kulesi'ni sattı! Kule onun değildi.",
     "gorsel": [
      "eiffel tower",
      "paris",
@@ -1554,31 +1554,15 @@
     ]
    },
    {
-    "metin": "Yirmili yıllar, Paris. Gazeteler kulenin bakımının çok pahalı olduğunu yazıyordu.",
+    "metin": "Takım elbise giydi. Devlet görevlisiyim dedi.",
     "gorsel": [
-     "newspaper",
-     "old newspaper",
-     "paris"
+     "man suit",
+     "businessman",
+     "luxury hotel"
     ]
    },
    {
-    "metin": "Victor Lustig haberi okudu. Aklına inanılmaz bir plan geldi.",
-    "gorsel": [
-     "man reading newspaper",
-     "thinking man",
-     "man suit"
-    ]
-   },
-   {
-    "metin": "Devlet görevlisi kılığına girdi. Hurdacıları lüks bir otele çağırdı.",
-    "gorsel": [
-     "luxury hotel",
-     "hotel lobby",
-     "businessmen"
-    ]
-   },
-   {
-    "metin": "Kule sökülecek, hurdası satılacak dedi. Ama sakın kimseye söylemeyin, bu bir devlet sırrı.",
+    "metin": "Kule sökülecek, hurdası satılık. Ama sakın kimseye söyleme.",
     "gorsel": [
      "secret",
      "whisper",
@@ -1586,27 +1570,43 @@
     ]
    },
    {
-    "metin": "Hurdacılardan biri inandı ve parayı verdi. Lustig çantayı alıp kayboldu.",
+    "metin": "Hurdacı inandı. Çantayı uzattı. İçi para doluydu.",
     "gorsel": [
      "money briefcase",
      "briefcase",
-     "train station"
+     "money"
     ]
    },
    {
-    "metin": "Her gün gazetelere baktı. Ama tek satır haber yoktu. Çünkü adam utancından polise gidememişti!",
+    "metin": "Lustig kaçtı ve gazeteleri bekledi. Bir gün. İki gün. Tek satır haber yok.",
     "gorsel": [
      "newspaper",
-     "embarrassed man",
-     "sad man"
+     "train station",
+     "old newspaper"
     ]
    },
    {
-    "metin": "Lustig bunu anlayınca ne yaptı dersin? Paris'e döndü ve aynı kuleyi bir kez daha satmaya kalktı.",
+    "metin": "Çünkü kandırılan adam utanmış, polise gitmemişti!",
     "gorsel": [
-     "eiffel tower",
-     "eiffel tower night",
+     "embarrassed man",
+     "sad man",
+     "thinking man"
+    ]
+   },
+   {
+    "metin": "Lustig buna çok sevindi. Peki sonra ne yaptı?",
+    "gorsel": [
+     "smiling man",
+     "man suit",
      "paris night"
+    ]
+   },
+   {
+    "metin": "Geri döndü. Aynı kuleyi bir daha satmaya kalktı.",
+    "gorsel": [
+     "eiffel tower night",
+     "eiffel tower",
+     "paris"
     ]
    }
   ]
@@ -1637,31 +1637,31 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bir gece internette garip bir mesaj belirdi.",
+    "metin": "Zeki insanlar arıyoruz. Mesaj böyle başlıyordu.",
     "gorsel": [
+     "dark screen",
      "hacker",
-     "computer dark",
-     "dark screen"
+     "computer dark"
     ]
    },
    {
-    "metin": "Zeki insanlar arıyoruz diyordu. Bu resmin içinde gizli bir mesaj var.",
+    "metin": "Altında bir resim vardı. Resmin içinde gizli bir şifre.",
     "gorsel": [
-     "laptop dark",
      "computer code",
-     "hacker"
+     "laptop dark",
+     "code screen"
     ]
    },
    {
-    "metin": "Yıl 2012. Binlerce kişi peşine düştü. Mesajı bulanlar yeni bir şifreyle karşılaştı.",
+    "metin": "Binlerce kişi denedi. Çözen, karşısında yeni bir şifre buldu.",
     "gorsel": [
      "coding",
-     "computer code",
-     "keyboard"
+     "keyboard",
+     "typing"
     ]
    },
    {
-    "metin": "Onu çözünce bir şifre daha. Her cevap, daha zor bir soruya açılıyordu.",
+    "metin": "Sonra bir tane daha. Ve bir tane daha.",
     "gorsel": [
      "maze",
      "puzzle",
@@ -1669,7 +1669,7 @@
     ]
    },
    {
-    "metin": "Bir ay sonra her şey birden sustu. Aradığımızı bulduk yazıp kayboldular.",
+    "metin": "Bir ay sonra ekran değişti. Aradığımızı bulduk. Ve sustular.",
     "gorsel": [
      "dark screen",
      "empty room",
@@ -1677,27 +1677,27 @@
     ]
    },
    {
-    "metin": "Ama ertesi yıl, aynı gün, yeni bulmaca geldi.",
-    "gorsel": [
-     "calendar",
-     "computer night",
-     "typing"
-    ]
-   },
-   {
-    "metin": "Çözdüğünü söyleyen bazıları gizli bir foruma alındıklarını anlattı. Kimi istihbarat dedi, kimi gizli topluluk.",
+    "metin": "Kimi buldular? Neden aradılar? Kimse bilmiyor.",
     "gorsel": [
      "silhouette",
-     "mask man",
-     "hooded man"
+     "hooded man",
+     "mask man"
     ]
    },
    {
-    "metin": "Üçüncü bulmaca 2014'te geldi. Bugün hâlâ çözülemedi. Onu yapanın kim olduğunu da kimse bilmiyor.",
+    "metin": "Ertesi yıl geri geldiler. Sonra bir kez daha.",
+    "gorsel": [
+     "calendar",
+     "hacker",
+     "computer night"
+    ]
+   },
+   {
+    "metin": "Son bulmaca hâlâ açık. Bugüne kadar çözen çıkmadı.",
     "gorsel": [
      "question mark",
-     "hacker",
-     "dark tunnel"
+     "dark tunnel",
+     "hacker"
     ]
    }
   ]
@@ -1730,31 +1730,23 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Haberler kesildi. Ekranda maskeli biri vardı.",
+    "metin": "Haberler kesildi. Ekranda maskeli biri var!",
     "gorsel": [
      "tv static",
-     "television static",
+     "mask man",
      "old television"
     ]
    },
    {
-    "metin": "Sunucu değildi. Kanaldan biri de değildi. Hiçbir şey söylemeden sallanıyordu.",
+    "metin": "Konuşmuyor. Sadece sallanıyor. Evlerde herkes ekrana bakıyor.",
     "gorsel": [
-     "mask man",
-     "old television",
-     "mask"
-    ]
-   },
-   {
-    "metin": "Chicago, 1987. Binlerce kişi evinde ne olduğunu anlamaya çalışıyordu.",
-    "gorsel": [
-     "chicago night",
+     "mask",
      "watching tv",
-     "city night"
+     "old television"
     ]
    },
    {
-    "metin": "Teknisyenler yayını zar zor geri aldı. Sunucu bile şaşkındı. Herkes bitti sandı.",
+    "metin": "Teknisyenler koşuyor. Yayını geri aldılar. Bitti sandılar.",
     "gorsel": [
      "control room",
      "tv studio",
@@ -1762,15 +1754,15 @@
     ]
    },
    {
-    "metin": "Ama iki saat sonra başka bir kanalda yine o çıktı!",
+    "metin": "İki saat sonra, başka bir kanal. Yine o!",
     "gorsel": [
-     "tv static",
      "television static",
-     "old television"
+     "tv static",
+     "glitch screen"
     ]
    },
    {
-    "metin": "Bu kez konuşuyordu. Bir buçuk dakika boyunca anlamsız şeyler söyledi ve kayboldu.",
+    "metin": "Bu kez konuşuyor. Söylediklerinin hiçbir anlamı yok.",
     "gorsel": [
      "microphone",
      "mask man",
@@ -1778,19 +1770,27 @@
     ]
    },
    {
-    "metin": "Bunu yapmak için koca bir televizyon kulesinin sinyalini bastırması gerekiyordu. Yani sıradan bir şakacı değildi.",
+    "metin": "Bir buçuk dakika sonra ekran karardı. O da kayboldu.",
     "gorsel": [
-     "tv tower",
-     "antenna",
-     "radio tower"
+     "dark screen",
+     "dark street",
+     "tv static"
     ]
    },
    {
-    "metin": "Yetkililer peşine düştü. Aradan neredeyse kırk yıl geçti. Maskenin altında kim vardı, hâlâ bilmiyoruz.",
+    "metin": "Polis aradı. Yıllar geçti. Tam kırk yıla yaklaştı.",
     "gorsel": [
      "detective",
-     "dark street",
-     "silhouette"
+     "police",
+     "old files"
+    ]
+   },
+   {
+    "metin": "Maskenin altındaki yüzü hâlâ kimse bilmiyor.",
+    "gorsel": [
+     "silhouette",
+     "mask",
+     "dark street"
     ]
    }
   ]
@@ -1819,7 +1819,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Koca göl gözlerinin önünde boşalıyordu. Sebebi bir delikti.",
+    "metin": "Göl boşalıyor. Altında elli beş kişi var!",
     "gorsel": [
      "whirlpool",
      "lake",
@@ -1827,59 +1827,59 @@
     ]
    },
    {
-    "metin": "Amerika, 1980. Bir ekip sığ bir gölde petrol arıyordu. Matkap birden sıkıştı.",
+    "metin": "Her şey bir matkapla başladı. Petrol arıyorlardı.",
     "gorsel": [
-     "oil rig",
      "drilling",
+     "oil rig",
      "oil platform"
     ]
    },
    {
-    "metin": "Kule yan yatmaya başladı. Ekip kaçtı. Birkaç dakika sonra kule suya gömüldü.",
+    "metin": "Matkap yanlış yeri deldi. Gölün altındaki madenin tavanını.",
     "gorsel": [
-     "oil rig",
-     "sinking",
-     "storm water"
-    ]
-   },
-   {
-    "metin": "Ama asıl korkunç olan aşağıdaydı. Gölün altında dev bir tuz madeni vardı. Ve içinde elli beş kişi çalışıyordu!",
-    "gorsel": [
+     "drill",
      "mine tunnel",
-     "miner",
      "salt mine"
     ]
    },
    {
-    "metin": "Matkap madenin tavanını delmişti. Göl, küvet gibi madene boşalıyordu.",
+    "metin": "Su madene dolmaya başladı. Aşağıda işçiler çalışıyordu.",
     "gorsel": [
      "water flood",
-     "water drain",
-     "whirlpool"
+     "miner",
+     "mine tunnel"
     ]
    },
    {
-    "metin": "Girdap büyüdü. On bir mavnayı ve ağaçları yuttu.",
+    "metin": "Yukarıda dev bir girdap açıldı. Kuleyi yuttu. Mavnaları yuttu.",
     "gorsel": [
      "whirlpool",
      "river barge",
-     "fallen tree"
+     "sinking"
     ]
    },
    {
-    "metin": "Madendekiler alarmı duyup koştu. Ve inanılmaz ama elli beş kişinin hepsi kurtuldu.",
+    "metin": "Aşağıda herkes koşuyor. Su arkalarından geliyor.",
+    "gorsel": [
+     "running tunnel",
+     "tunnel light",
+     "water flood"
+    ]
+   },
+   {
+    "metin": "Peki kaçı kurtuldu?",
+    "gorsel": [
+     "dark tunnel",
+     "tunnel light",
+     "miner"
+    ]
+   },
+   {
+    "metin": "Elli beşinin hepsi.",
     "gorsel": [
      "miner",
-     "running tunnel",
-     "tunnel light"
-    ]
-   },
-   {
-    "metin": "Sonra deniz ters yöne akıp gölü doldurdu. Batan mavnaların dokuzu, mantar gibi yüzeye fırladı!",
-    "gorsel": [
-     "waterfall",
-     "water splash",
-     "barge"
+     "happy workers",
+     "sunrise"
     ]
    }
   ]
@@ -1910,39 +1910,31 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Uzaydan bir sinyal geldi. Tam yetmiş iki saniye sürdü.",
+    "metin": "Uzaydan bir ses geldi. Yetmiş iki saniye sürdü!",
     "gorsel": [
      "space stars",
-     "galaxy",
+     "radio telescope",
+     "galaxy"
+    ]
+   },
+   {
+    "metin": "Dev bir teleskop yıllardır tek bir şey dinliyordu. Uzaylıları.",
+    "gorsel": [
+     "telescope",
+     "satellite dish",
      "night sky"
     ]
    },
    {
-    "metin": "Amerika'da dev bir teleskop gökyüzünü dinliyordu. Aradıkları şey belliydi. Uzaylılar.",
-    "gorsel": [
-     "radio telescope",
-     "telescope",
-     "satellite dish"
-    ]
-   },
-   {
-    "metin": "1977'de bir gönüllü, bilgisayar çıktısındaki sayılara bakıyordu. Birden dondu kaldı.",
+    "metin": "Bir gece kağıtta garip bir şey çıktı. Sinyal çok güçlüydü.",
     "gorsel": [
      "paper numbers",
-     "old computer",
+     "signal wave",
      "numbers"
     ]
    },
    {
-    "metin": "Bir sinyal, etrafındaki her şeyden kat kat güçlüydü.",
-    "gorsel": [
-     "signal wave",
-     "sound wave",
-     "radio wave"
-    ]
-   },
-   {
-    "metin": "Kalemi aldı ve kenara tek kelime yazdı. Vay canına.",
+    "metin": "Bilim insanı kırmızı kalemi aldı. Kenara vay canına yazdı.",
     "gorsel": [
      "red pen",
      "writing",
@@ -1950,7 +1942,7 @@
     ]
    },
    {
-    "metin": "Teleskobu hemen aynı noktaya çevirdiler. Sessizlik. Ertesi gün yine baktılar. Yine sessizlik.",
+    "metin": "Teleskobu hemen aynı yere çevirdiler. Sessizlik.",
     "gorsel": [
      "radio telescope",
      "night sky",
@@ -1958,19 +1950,27 @@
     ]
    },
    {
-    "metin": "Doğal bir olay diyen oldu. Dünyadan yansıma diyen oldu. Ama hiç kimse kesin kanıtlayamadı.",
+    "metin": "Ertesi gün yine baktılar. Yine sessizlik.",
     "gorsel": [
-     "scientist",
-     "asteroid",
-     "comet"
+     "satellite dish",
+     "milky way",
+     "galaxy"
     ]
    },
    {
-    "metin": "Neredeyse elli yıldır aynı yeri dinliyoruz. O ses bir daha hiç gelmedi.",
+    "metin": "Neydi o? Kimse kanıtlayamadı.",
     "gorsel": [
-     "satellite dish",
+     "scientist",
+     "asteroid",
+     "question mark"
+    ]
+   },
+   {
+    "metin": "Neredeyse elli yıl oldu. O ses bir daha hiç gelmedi.",
+    "gorsel": [
+     "milky way",
      "galaxy",
-     "milky way"
+     "space stars"
     ]
    }
   ]
@@ -2001,67 +2001,67 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bitişe metreler kalmıştı. O ise en sondaydı.",
+    "metin": "Final. Son viraj. O en sonda!",
     "gorsel": [
-     "ice skating",
      "speed skating",
+     "ice skating",
      "ice rink"
     ]
    },
    {
-    "metin": "2002 Kış Olimpiyatları, final. Avustralyalı Bradbury'ye kimse şans vermiyordu.",
+    "metin": "Olimpiyat altını birkaç saniye uzakta. Ama önünde dört kişi var.",
     "gorsel": [
+     "ice skates",
      "stadium crowd",
-     "ice rink",
-     "australia flag"
+     "ice rink"
     ]
    },
    {
-    "metin": "Kendi de biliyordu. Rakipleri ondan çok hızlıydı. Onlara yetişemezdi.",
+    "metin": "Hepsi ondan hızlı. Yetişmesi imkansız. O da biliyor.",
+    "gorsel": [
+     "skater",
+     "ice skating",
+     "speed skating"
+    ]
+   },
+   {
+    "metin": "Öndekiler omuz omuza. Kimse yol vermiyor.",
     "gorsel": [
      "speed skating",
-     "ice skating",
-     "skater"
+     "skating",
+     "ice skates"
     ]
    },
    {
-    "metin": "O yüzden geride kaldı ve bekledi. Belki biri düşer diye.",
+    "metin": "Biri kaydı. Öbürüne çarptı.",
     "gorsel": [
-     "waiting",
+     "fall",
      "ice skates",
      "ice"
     ]
    },
    {
-    "metin": "Son viraj. Öndeki dört kişi altın için birbirine girdi.",
-    "gorsel": [
-     "speed skating",
-     "ice skates",
-     "skating"
-    ]
-   },
-   {
-    "metin": "Biri kaydı, öbürüne çarptı. Ve dördü birden yere serildi!",
+    "metin": "Dördü birden yerde!",
     "gorsel": [
      "falling ice",
-     "fall",
-     "ice rink"
+     "ice rink",
+     "ice"
     ]
    },
    {
-    "metin": "Bradbury aralarından tek başına süzülüp çizgiyi geçti. Kolunu kaldırdı ama yüzünde şaşkınlık vardı.",
+    "metin": "Bradbury aralarından geçti. Tek başına. Çizgiye doğru.",
     "gorsel": [
-     "celebration",
-     "winner",
+     "ice skating",
+     "finish line",
      "crowd cheering"
     ]
    },
    {
-    "metin": "Bir saniye önce sonuncuydu. Şimdi, ülkesine kışın ilk altını getiren adam olmuştu.",
+    "metin": "Bir saniye önce sonuncuydu. Artık olimpiyat şampiyonu!",
     "gorsel": [
      "gold medal",
-     "medal",
-     "podium"
+     "podium",
+     "celebration"
     ]
    }
   ],
@@ -2094,67 +2094,67 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Maratonda koşarken kayboldu. Polis onu yıllarca kayıp saydı.",
+    "metin": "Maratonda koşarken kayboldu. Onu yıllarca bulamadılar!",
     "gorsel": [
-     "runner",
      "running man",
-     "marathon"
-    ]
-   },
-   {
-    "metin": "1912, Stockholm. Japon koşucu yarış için on sekiz gün yol gelmişti. Bitkindi.",
-    "gorsel": [
-     "old train",
-     "stockholm",
-     "japan"
-    ]
-   },
-   {
-    "metin": "Yarış günü hava yanıyordu. Yolun yarısında gözden kayboldu. Bitiş çizgisine hiç gelmedi.",
-    "gorsel": [
-     "hot sun",
-     "empty road",
-     "tired runner"
-    ]
-   },
-   {
-    "metin": "Arandı, bulunamadı. Peki nereye gitmişti?",
-    "gorsel": [
-     "searching",
-     "forest path",
+     "marathon",
      "empty road"
     ]
    },
    {
-    "metin": "Yıllar sonra gerçek ortaya çıktı. Sıcağa dayanamamış, yol kenarında bir bahçe partisine dalmıştı!",
+    "metin": "Hava yanıyor. Yolun yarısı geçti. Artık ayakta duramıyor.",
     "gorsel": [
-     "garden party",
-     "garden",
-     "orange juice"
+     "hot sun",
+     "tired runner",
+     "runner"
     ]
    },
    {
-    "metin": "Bir saat portakal suyu içti. Sonra utancından kimseye haber vermeden Japonya'ya döndü.",
+    "metin": "Bitiş çizgisinde bekliyorlar. O gelmiyor.",
     "gorsel": [
+     "finish line",
+     "stadium",
+     "empty road"
+    ]
+   },
+   {
+    "metin": "Aradılar. İsveç onu kayıp yazdı.",
+    "gorsel": [
+     "searching",
+     "forest path",
+     "old files"
+    ]
+   },
+   {
+    "metin": "Peki neredeydi? Bir bahçe partisinde. Portakal suyu içiyordu!",
+    "gorsel": [
+     "garden party",
      "orange juice",
+     "garden"
+    ]
+   },
+   {
+    "metin": "Sonra utandı. Kimseye söylemeden ülkesine, Japonya'ya döndü.",
+    "gorsel": [
      "ship sea",
+     "japan",
      "embarrassed man"
     ]
    },
    {
-    "metin": "1967'de İsveçliler onu buldu ve davet etti. Gel, yarışı bitir. Yaşlı adam geldi ve çizgiyi geçti.",
+    "metin": "Elli dört yıl sonra onu buldular. Gel, yarışı bitir dediler.",
     "gorsel": [
      "old man running",
-     "finish line",
+     "old man",
      "stadium"
     ]
    },
    {
-    "metin": "Resmi süresi, elli dört yıl. Arada evlendim, altı çocuğum, on torunum oldu dedi.",
+    "metin": "Geldi. Çizgiyi geçti. Süresi, elli dört yıl.",
     "gorsel": [
+     "finish line",
      "old man smile",
-     "grandfather",
-     "happy family"
+     "celebration"
     ]
    }
   ]
@@ -2185,47 +2185,39 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Sabah geldiklerinde tank boştu. Yerde ıslak izler vardı.",
+    "metin": "Sabah tank boştu. Yerde ıslak izler vardı!",
     "gorsel": [
-     "aquarium",
+     "aquarium tank",
      "wet floor",
-     "aquarium tank"
+     "aquarium"
     ]
    },
    {
-    "metin": "Kaybolan, Inky adında bir ahtapottu. Yeni Zelanda'da bir akvaryumda yaşıyordu.",
-    "gorsel": [
-     "octopus",
-     "octopus underwater",
-     "new zealand"
-    ]
-   },
-   {
-    "metin": "Kapılar kilitliydi. Peki nereye gitmişti? Görevliler izleri takip etti.",
+    "metin": "Kapılar kilitli. Ahtapot yok.",
     "gorsel": [
      "locked door",
-     "flashlight",
+     "empty aquarium",
      "corridor"
     ]
    },
    {
-    "metin": "Gece tankın kapağı hafif aralık kalmıştı. Inky bunu fark etmişti!",
+    "metin": "Görevliler izi takip etti. Tankın kapağı aralıktı.",
     "gorsel": [
-     "aquarium tank",
-     "octopus tentacles",
-     "aquarium night"
+     "flashlight",
+     "aquarium night",
+     "octopus tentacles"
     ]
    },
    {
-    "metin": "Dışarı çıktı, yere indi ve odayı sürünerek geçti.",
+    "metin": "Yere inmiş. Odayı sürünerek geçmiş.",
     "gorsel": [
-     "octopus",
      "octopus tentacles",
+     "octopus",
      "wet floor"
     ]
    },
    {
-    "metin": "İzler küçücük bir su borusunda bitiyordu. Bir ahtapot oraya nasıl sığar?",
+    "metin": "İzler küçücük bir boruda bitiyordu. Oraya nasıl sığar?",
     "gorsel": [
      "pipe",
      "drain",
@@ -2233,19 +2225,27 @@
     ]
    },
    {
-    "metin": "Kemiği yok. Gagası geçiyorsa bütün vücudu geçer. Ve o elli metrelik boru doğruca denize açılıyordu.",
+    "metin": "Kemiği yok. Gagası geçerse, kendisi de geçer.",
     "gorsel": [
      "octopus underwater",
-     "tunnel water",
-     "ocean"
+     "octopus eye",
+     "octopus"
     ]
    },
    {
-    "metin": "Tankta bir ahtapot daha vardı. Aynı kapağı o da gördü. Ama kaçmadı, kaldı.",
+    "metin": "Peki o boru nereye gidiyordu?",
     "gorsel": [
-     "octopus",
-     "aquarium",
-     "octopus eye"
+     "tunnel water",
+     "pipe",
+     "drain"
+    ]
+   },
+   {
+    "metin": "Doğruca okyanusa.",
+    "gorsel": [
+     "ocean",
+     "ocean waves",
+     "octopus underwater"
     ]
    }
   ]
@@ -2274,67 +2274,67 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Çöle bir şey gömdüler. Üstüne de beton döktüler.",
+    "metin": "Çöle bir şey gömdüler. Üstüne beton döktüler!",
+    "gorsel": [
+     "desert",
+     "truck desert",
+     "concrete"
+    ]
+   },
+   {
+    "metin": "Kamyonlar geldi, boşalttı, gitti. Şirket pek konuşmadı.",
     "gorsel": [
      "truck desert",
-     "desert night",
-     "desert"
-    ]
-   },
-   {
-    "metin": "1983, Amerika. Şirketin adı Atari. Oyun dünyasının kralı.",
-    "gorsel": [
-     "retro game",
-     "arcade",
-     "joystick"
-    ]
-   },
-   {
-    "metin": "Peki ne saklıyorlardı? Yıllarca söylentiler dolaştı. Şirket bu konuda pek konuşmadı.",
-    "gorsel": [
-     "whisper",
      "desert road",
      "secret"
     ]
    },
    {
-    "metin": "Söylentiye göre orada, tarihin en kötü oyunu yatıyordu.",
+    "metin": "Yıllarca söylenti dolaştı. Orada tarihin en kötü oyunu yatıyor.",
     "gorsel": [
      "retro game",
      "old video game",
+     "joystick"
+    ]
+   },
+   {
+    "metin": "Koca Atari oyunlarını çöle mi gömecek? Kimse inanmadı.",
+    "gorsel": [
+     "laughing people",
+     "arcade",
      "game controller"
     ]
    },
    {
-    "metin": "Ünlü bir filmin oyunuydu. Yaklaşık beş haftada yetiştirilmişti. Milyonlarca basıldı ama kimse istemedi.",
-    "gorsel": [
-     "cinema",
-     "game store",
-     "empty shelf"
-    ]
-   },
-   {
-    "metin": "İnsanlar buna şehir efsanesi dedi. Koca şirket oyunlarını çöle mi gömecekti?",
-    "gorsel": [
-     "desert",
-     "laughing people",
-     "question mark"
-    ]
-   },
-   {
-    "metin": "2014'te bir ekip kazmaya başladı. Saatlerce sadece çöp çıktı.",
+    "metin": "Otuz bir yıl sonra bir ekip kazmaya başladı.",
     "gorsel": [
      "excavator",
      "digging",
-     "garbage"
+     "desert"
     ]
    },
    {
-    "metin": "Sonra kepçe durdu. Toprağın altından ezilmiş oyun kutuları çıktı! Efsane gerçekti.",
+    "metin": "Çöp. Yine çöp. Yine çöp.",
+    "gorsel": [
+     "garbage",
+     "digging hands",
+     "excavator"
+    ]
+   },
+   {
+    "metin": "Sonra kepçe durdu. Toprakta bir kutu vardı.",
     "gorsel": [
      "excavator",
      "digging hands",
-     "retro game"
+     "old box"
+    ]
+   },
+   {
+    "metin": "Efsane gerçekti!",
+    "gorsel": [
+     "retro game",
+     "joystick",
+     "celebration"
     ]
    }
   ],
@@ -2368,15 +2368,15 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Ordu makineli tüfeklerle geldi. Karşısındaki düşman kuştu!",
+    "metin": "Ordu makineli tüfekle geldi. Düşman bir kuş sürüsüydü!",
     "gorsel": [
      "machine gun",
-     "soldiers",
-     "emu"
+     "emu",
+     "soldiers"
     ]
    },
    {
-    "metin": "Avustralya, 1932. Yirmi bin dev emu tarlalara dalmıştı.",
+    "metin": "Avustralya. Yirmi bin dev emu tarlaları talan ediyor.",
     "gorsel": [
      "emu",
      "ostrich",
@@ -2384,23 +2384,15 @@
     ]
    },
    {
-    "metin": "Çiftçiler çaresizdi. Buğday gidiyor, çitler yıkılıyordu. Orduyu çağırdılar.",
-    "gorsel": [
-     "farmer",
-     "wheat field",
-     "broken fence"
-    ]
-   },
-   {
-    "metin": "Askerler on bin mermiyle geldi. Birkaç günde biter sanıyorlardı.",
+    "metin": "Askerler pusuya yattı. Ateş!",
     "gorsel": [
      "soldiers",
-     "army truck",
-     "ammunition"
+     "machine gun",
+     "army"
     ]
    },
    {
-    "metin": "İlk ateşte kuşlar ne yaptı dersin? Küçük gruplara ayrılıp her yöne dağıldılar!",
+    "metin": "Kuşlar bir anda dağıldı. Her biri başka yöne.",
     "gorsel": [
      "emu running",
      "ostrich running",
@@ -2408,26 +2400,34 @@
     ]
    },
    {
-    "metin": "Askerler pusu kurdu, olmadı. Silahı kamyona bağlayıp kovaladılar. Kuşlar kamyondan kıvraktı.",
+    "metin": "Silahı kamyona bağladılar. Gaza bastılar. Yine yetişemediler!",
     "gorsel": [
-     "truck field",
      "old truck",
+     "truck field",
      "dust road"
     ]
    },
    {
-    "metin": "Sonunda komutan pes etti. Bu hayvanlar tank gibi dedi.",
+    "metin": "Binlerce mermi gitti. Kuşlar hâlâ tarlada.",
     "gorsel": [
-     "tank",
+     "ammunition",
+     "emu",
+     "wheat field"
+    ]
+   },
+   {
+    "metin": "Komutan bunlar tank gibi dedi.",
+    "gorsel": [
      "army commander",
+     "tank",
      "soldier"
     ]
    },
    {
-    "metin": "Ordu geri çekildi. Tarlada kalan ise emulardı. Tarihe Emu Savaşı diye geçti.",
+    "metin": "Ordu geri çekildi. Savaşı kuşlar kazandı.",
     "gorsel": [
-     "emu",
      "emu head",
+     "emu",
      "ostrich"
     ]
    }
@@ -2460,31 +2460,15 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Süpürge alana Amerika bileti. Şaka değildi!",
+    "metin": "Süpürge alana iki uçak bileti! Şaka değildi.",
     "gorsel": [
      "vacuum cleaner",
      "airplane",
-     "new york"
+     "airplane ticket"
     ]
    },
    {
-    "metin": "İngiltere, 1992. Hoover'ın depoları satılmayan süpürgelerle doluydu.",
-    "gorsel": [
-     "warehouse",
-     "boxes warehouse",
-     "vacuum cleaner"
-    ]
-   },
-   {
-    "metin": "Biri fikir attı. Yüz sterlinlik alışverişe iki uçak bileti verelim.",
-    "gorsel": [
-     "business meeting",
-     "airplane ticket",
-     "idea"
-    ]
-   },
-   {
-    "metin": "Biletlerin değeri altı yüz sterlindi. Yani süpürge bedavadan ucuzdu. Peki neden böyle bir şey yaptılar?",
+    "metin": "Süpürge yüz sterlin. Biletler altı yüz sterlin.",
     "gorsel": [
      "money",
      "calculator",
@@ -2492,34 +2476,50 @@
     ]
    },
    {
-    "metin": "Çünkü bir planları vardı. Formlar o kadar uzundu ki, kimse uğraşmaz sandılar.",
+    "metin": "Peki şirket neden böyle bir şey yaptı?",
+    "gorsel": [
+     "business meeting",
+     "thinking man",
+     "warehouse"
+    ]
+   },
+   {
+    "metin": "Çünkü formlar çok uzundu. Kimse uğraşmaz sandılar.",
     "gorsel": [
      "paperwork",
-     "filling form",
-     "documents"
+     "documents",
+     "filling form"
     ]
    },
    {
-    "metin": "Yanıldılar. Herkes uğraştı! İnsanlar süpürge için değil, bilet için sıraya girdi.",
+    "metin": "Herkes uğraştı!",
     "gorsel": [
      "crowd line",
+     "shopping crowd",
+     "people queue"
+    ]
+   },
+   {
+    "metin": "İnsanlar süpürgeyi değil, bileti almaya geliyordu.",
+    "gorsel": [
      "people queue",
-     "shopping crowd"
+     "shopping crowd",
+     "vacuum cleaner"
     ]
    },
    {
-    "metin": "Şirket biletleri veremedi. Öfkeli müşteriler mahkemeye koştu.",
+    "metin": "Biletler yetmedi. Müşteriler mahkemeye gitti.",
     "gorsel": [
-     "angry man",
+     "angry crowd",
      "courtroom",
-     "angry crowd"
+     "angry man"
     ]
    },
    {
-    "metin": "Zarar milyonları buldu. Sonunda şirketin Avrupa kolu satıldı. Alan da rakip bir şirketti.",
+    "metin": "Zarar milyonları buldu. Şirketin Avrupa kolunu rakibi satın aldı.",
     "gorsel": [
-     "handshake",
      "empty office",
+     "handshake",
      "factory"
     ]
    }
@@ -2551,47 +2551,39 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu kasaba aslında yoktu. Sonra insanlar oraya gitti!",
-    "gorsel": [
-     "empty road",
-     "small town",
-     "country road"
-    ]
-   },
-   {
-    "metin": "Yirmili yıllar. İki haritacı, haritalarının kopyalanmasından bıkmıştı.",
+    "metin": "Haritadaki bu kasaba yalandı. Sonra biri kapısını açtı!",
     "gorsel": [
      "old map",
-     "map",
-     "drawing map"
+     "country road",
+     "small town"
     ]
    },
    {
-    "metin": "Gizli bir tuzak kurdular. Bomboş bir kavşağa uydurma bir isim yazdılar. Agloe.",
+    "metin": "İki haritacı tuzak kurmuştu. Boş bir kavşağa uydurma isim yazdılar.",
     "gorsel": [
+     "drawing map",
      "crossroads",
-     "map",
-     "writing map"
-    ]
-   },
-   {
-    "metin": "Bu isim başka bir haritada çıkarsa, hırsız yakalanacaktı. Beklediler.",
-    "gorsel": [
-     "magnifying glass map",
-     "waiting",
      "map"
     ]
    },
    {
-    "metin": "Ve bir gün rakip şirketin haritasında o isim göründü. Yakaladık sizi dediler!",
+    "metin": "Bu isim başka haritada çıkarsa hırsız belli olacak.",
     "gorsel": [
+     "magnifying glass map",
      "map",
+     "waiting"
+    ]
+   },
+   {
+    "metin": "Çıktı! Hemen hesap sordular.",
+    "gorsel": [
      "surprised man",
+     "map",
      "old map"
     ]
    },
    {
-    "metin": "Ama rakip çok sakindi. Biz kopyalamadık, orası gerçekten var dedi.",
+    "metin": "Rakip çok sakindi. Orası gerçekten var dedi.",
     "gorsel": [
      "businessman",
      "smiling man",
@@ -2599,7 +2591,15 @@
     ]
    },
    {
-    "metin": "İmkansızdı. Gidip bakınca donakaldılar. Orada Agloe tabelalı bir dükkan duruyordu!",
+    "metin": "İmkansız. Orada hiçbir şey yoktu.",
+    "gorsel": [
+     "empty road",
+     "crossroads",
+     "country road"
+    ]
+   },
+   {
+    "metin": "Gittiler. Kavşakta bir dükkan duruyordu. Tabelasında aynı isim.",
     "gorsel": [
      "old store",
      "country store",
@@ -2607,11 +2607,11 @@
     ]
    },
    {
-    "metin": "Meğer dükkanı açan kişi, ismi haritada görmüş. Burası demek ki Agloe deyip tabelayı asmıştı.",
+    "metin": "Dükkan sahibi ismi nereden bulmuştu dersin? O haritadan.",
     "gorsel": [
+     "map",
      "open sign",
-     "wooden sign",
-     "country road"
+     "wooden sign"
     ]
    }
   ]
@@ -2640,7 +2640,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Dünya Kupası çalındı! Turnuvaya dört ay vardı.",
+    "metin": "Dünya Kupası çalındı! Turnuvaya dört ay var.",
     "gorsel": [
      "trophy",
      "gold cup",
@@ -2648,59 +2648,59 @@
     ]
    },
    {
-    "metin": "İngiltere, 1966. Kupa bir sergide, camın içinde duruyordu. Bir sabah baktılar, yok.",
+    "metin": "Camın içi boş. Yanındaki milyonluk pullar duruyor.",
     "gorsel": [
-     "museum glass",
      "empty display",
-     "museum"
+     "museum glass",
+     "stamps"
     ]
    },
    {
-    "metin": "Yanında milyonluk pullar vardı. Hırsız onlara dokunmadı bile. Sadece kupayı istiyordu.",
-    "gorsel": [
-     "stamps",
-     "thief",
-     "shadow"
-    ]
-   },
-   {
-    "metin": "Sonra bir fidye notu geldi. Parayı isteyen adam yakalandı ama kupa onda değildi.",
-    "gorsel": [
-     "letter",
-     "police",
-     "handcuffs"
-    ]
-   },
-   {
-    "metin": "Bütün ülke arıyordu. Günler geçti, tek bir iz yoktu.",
+    "metin": "Bütün polis arıyor. İz yok.",
     "gorsel": [
      "police car",
-     "london",
+     "police",
      "searching"
     ]
    },
    {
-    "metin": "Bir akşam bir adam köpeğini gezdiriyordu. Köpek birden çalılara daldı ve çıkmadı.",
+    "metin": "Bir fidye notu geldi. Adam yakalandı. Ama kupa onda değil!",
     "gorsel": [
-     "dog walking",
-     "dog",
-     "dog bushes"
+     "letter",
+     "handcuffs",
+     "police"
     ]
    },
    {
-    "metin": "Orada gazeteye sarılı ağır bir paket vardı. Adam bir köşesini yırttı ve donakaldı.",
+    "metin": "Günler geçiyor. Koca ülke rezil olmak üzere.",
     "gorsel": [
+     "london",
      "newspaper",
+     "worried man"
+    ]
+   },
+   {
+    "metin": "Bir akşam bir köpek yürüyüşe çıktı. Birden çalıya daldı.",
+    "gorsel": [
+     "dog walking",
+     "dog bushes",
+     "dog"
+    ]
+   },
+   {
+    "metin": "Sahibi baktı. Gazeteye sarılı, ağır bir paket.",
+    "gorsel": [
      "package",
+     "newspaper",
      "gold"
     ]
    },
    {
-    "metin": "Koca polisin bulamadığını Pickles bulmuştu. İngiltere o yaz şampiyon oldu, köpek de bir yıllık bedava mama kazandı.",
+    "metin": "Polisin bulamadığı kupayı köpek bulmuştu.",
     "gorsel": [
+     "trophy",
      "happy dog",
-     "dog eating",
-     "trophy"
+     "dog"
     ]
    }
   ],
@@ -2731,31 +2731,31 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Listede bir asker vardı. Ama insan değildi.",
+    "metin": "Orduda bir asker vardı. İnsan değildi!",
     "gorsel": [
      "soldiers",
-     "military list",
+     "bear",
      "army"
     ]
    },
    {
-    "metin": "Her şey savaş yıllarında, İran'da başladı. Polonyalı askerler annesiz bir yavru buldu.",
-    "gorsel": [
-     "desert road",
-     "soldiers walking",
-     "bear cub"
-    ]
-   },
-   {
-    "metin": "Küçücüktü. Onu şişeyle beslediler. Adını Wojtek koydular.",
+    "metin": "Onu savaş yolunda buldular. Yavruydu ve annesi yoktu.",
     "gorsel": [
      "bear cub",
      "baby bear",
-     "milk bottle"
+     "desert road"
     ]
    },
    {
-    "metin": "Yavru büyüdü. Büyüdü. Ve askerlerle güreşen, selam veren kocaman bir ayıya dönüştü!",
+    "metin": "Şişeyle beslediler. Yanlarında uyudu. Büyüdü.",
+    "gorsel": [
+     "milk bottle",
+     "bear cub",
+     "sleeping bear"
+    ]
+   },
+   {
+    "metin": "Artık askerlerle güreşen koca bir ayıydı.",
     "gorsel": [
      "brown bear",
      "bear standing",
@@ -2763,7 +2763,7 @@
     ]
    },
    {
-    "metin": "Sonra emir geldi. Birlik gemiyle savaşa gidecekti. Ama gemiye hayvan almak yasaktı.",
+    "metin": "Sonra emir geldi. Gemiye binin. Hayvan almak yasak.",
     "gorsel": [
      "military ship",
      "ship port",
@@ -2771,32 +2771,32 @@
     ]
    },
    {
-    "metin": "Onu bırakacaklar mıydı? Asla. Birinin aklına çılgın bir fikir geldi.",
+    "metin": "Onu orada mı bırakacaklardı?",
     "gorsel": [
-     "soldier thinking",
-     "soldiers",
-     "bear"
+     "sad soldier",
+     "bear",
+     "soldier thinking"
     ]
    },
    {
-    "metin": "Ayıyı resmen askere yazdılar! Rütbesi, numarası, yeri oldu. Ve gemiye asker olarak bindi.",
+    "metin": "Birinin aklına bir fikir geldi. Kağıt kalem getirdiler.",
     "gorsel": [
+     "signing document",
      "stamp document",
-     "army",
-     "signing document"
+     "writing"
     ]
    },
    {
-    "metin": "Anlatılanlara göre cephede mermi kasası bile taşıdı. Savaştan sonra onu görmeye gelen eski arkadaşları vardı.",
+    "metin": "Ayıyı asker yazdılar. Gemiye rütbesiyle bindi!",
     "gorsel": [
      "bear walking",
      "brown bear",
-     "old soldier"
+     "army"
     ]
    }
   ],
   "tur": "hayvan",
-  "kanca": "BU ASKER BİR AYIYDI"
+  "kanca": "BU ASKER İNSAN DEĞİLDİ"
  },
  {
   "tur": "teknoloji",
@@ -2822,7 +2822,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bin dolar verip uygulamayı açtı. Ekrana baktı ve dondu.",
+    "metin": "Uygulamaya bin dolar verdi. Açtı ve dondu!",
     "gorsel": [
      "shocked man phone",
      "smartphone",
@@ -2830,67 +2830,67 @@
     ]
    },
    {
-    "metin": "2008. Telefonlarda uygulama mağazası daha yeni açılmıştı. İnsanlar bir dolara bile pahalı diyordu.",
+    "metin": "Oyun değil. Müzik değil. Peki ne?",
     "gorsel": [
-     "smartphone",
+     "mobile game",
      "phone app",
-     "coins"
+     "headphones"
     ]
    },
    {
-    "metin": "Bir yazılımcı buna güldü. Madem öyle, size en pahalısını yapayım dedi.",
+    "metin": "Bunu yapan adam insanlara kızmıştı. Bir dolara pahalı diyorlardı.",
     "gorsel": [
      "programmer",
-     "laughing man",
+     "coins",
      "coding"
     ]
    },
    {
-    "metin": "Fiyatı izin verilen en yüksek rakama koydu. Neredeyse bin dolar!",
+    "metin": "O da fiyatı en yükseğe çekti. Neredeyse bin dolar.",
     "gorsel": [
      "dollars",
-     "money",
-     "price tag"
+     "price tag",
+     "money"
     ]
    },
    {
-    "metin": "Peki bu uygulama ne yapıyordu? Müzik mi çalıyor, oyun mu oynatıyor?",
-    "gorsel": [
-     "phone app",
-     "headphones",
-     "mobile game"
-    ]
-   },
-   {
-    "metin": "Hiçbiri. Ekranda kırmızı bir taş parlıyordu. Bu kadar.",
-    "gorsel": [
-     "ruby",
-     "red gem",
-     "red crystal"
-    ]
-   },
-   {
-    "metin": "Adı da Ben Zenginim'di. Yani tek işi, parayı verdiğini göstermekti.",
-    "gorsel": [
-     "luxury",
-     "gold watch",
-     "rich man"
-    ]
-   },
-   {
-    "metin": "Yine de sekiz kişi satın aldı! İçlerinden biri, şaka sanıp bastım dedi. Uygulama bir gün dolmadan silindi.",
+    "metin": "Sekiz kişi satın aldı. Biri, yanlışlıkla bastım dedi!",
     "gorsel": [
      "finger phone",
      "shocked man",
      "smartphone"
+    ]
+   },
+   {
+    "metin": "Bir gün dolmadan mağazadan silindi.",
+    "gorsel": [
+     "phone app",
+     "smartphone",
+     "dark screen"
+    ]
+   },
+   {
+    "metin": "Peki açınca ne çıkıyordu?",
+    "gorsel": [
+     "man phone",
+     "smartphone",
+     "question mark"
+    ]
+   },
+   {
+    "metin": "Kırmızı bir taş. Uygulamanın adı da, Ben Zenginim.",
+    "gorsel": [
+     "ruby",
+     "red gem",
+     "red crystal"
     ]
    }
   ]
  },
  {
   "madde": "East Germany balloon escape",
-  "konu": "Evde Diktikleri Şeyle Ülkeden Kaçtılar",
-  "baslik": "Evde Diktikleri Şeyle Ülkeden Kaçtılar",
+  "konu": "Sekiz Kişi Gökyüzündeydi, Ateş Söndü",
+  "baslik": "Sekiz Kişi Gökyüzündeydi, Ateş Söndü",
   "aciklama": "Sekiz kişi, bir dikiş makinesi, tek şans. #gerçekhikaye #kaçış #shorts\n\nKaynak: https://en.wikipedia.org/wiki/East_Germany_balloon_escape",
   "etiketler": [
    "kaçış hikayesi",
@@ -2909,47 +2909,23 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Sekiz kişi, evde dikilmiş bir balona bindi. Dördü çocuktu.",
+    "metin": "Sekiz kişi gökyüzünde. Balonun ateşi az önce söndü!",
     "gorsel": [
+     "balloon fire",
      "hot air balloon night",
-     "hot air balloon",
-     "balloon fire"
+     "dark sky"
     ]
    },
    {
-    "metin": "Doğu Almanya, 1979. Ülkeden çıkmak yasaktı. Sınırda askerler kaçanlara ateş ediyordu.",
+    "metin": "Sepette dört çocuk var. Altlarında sadece karanlık.",
     "gorsel": [
-     "barbed wire",
-     "watchtower",
-     "soldier silhouette"
+     "night clouds",
+     "scared child",
+     "dark forest"
     ]
    },
    {
-    "metin": "İki aile kararını verdi. Yürüyerek geçemiyorsak, üstünden uçarız dediler.",
-    "gorsel": [
-     "family silhouette",
-     "night sky",
-     "hot air balloon"
-    ]
-   },
-   {
-    "metin": "İlk balon havalanmadı bile. İkincisi uçtu ama sınıra çok az kala yere düştü!",
-    "gorsel": [
-     "forest night",
-     "dark forest",
-     "fallen balloon"
-    ]
-   },
-   {
-    "metin": "Polis balonun kalıntılarını buldu. Artık her yerde onları arıyorlardı. Zaman daralıyordu.",
-    "gorsel": [
-     "police flashlight",
-     "police car night",
-     "detective"
-    ]
-   },
-   {
-    "metin": "Metrelerce kumaşı gizlice topladılar. Eski bir dikiş makinesinde gece gündüz son balonu diktiler.",
+    "metin": "Bu balonu evde, eski bir dikiş makinesinde diktiler. Çünkü ülkeden çıkmak yasaktı.",
     "gorsel": [
      "sewing machine",
      "sewing",
@@ -2957,24 +2933,48 @@
     ]
    },
    {
-    "metin": "Gece ikide havalandılar. İki bin metrenin üstünde, açık bir sepette, karanlıkta. Derken ateş söndü ve düşmeye başladılar.",
+    "metin": "Aşağıda sınır var. Askerler kaçanı vuruyor.",
     "gorsel": [
-     "balloon fire",
-     "night clouds",
-     "dark sky"
+     "watchtower",
+     "barbed wire",
+     "soldier silhouette"
     ]
    },
    {
-    "metin": "Sert bir şekilde yere indiler. Neredeydiler, bilmiyorlardı. Karanlıkta iki polis belirdi. Sordular, burası Batı mı? Cevap geldi. Evet.",
+    "metin": "Balon düşüyor. Ağaçlar yaklaşıyor. Yakıt bitti.",
+    "gorsel": [
+     "forest night",
+     "falling forest",
+     "trees night"
+    ]
+   },
+   {
+    "metin": "Yere çarptılar! Hayattalar. Ama sınırı geçtiler mi, bilmiyorlar.",
+    "gorsel": [
+     "dark forest",
+     "night field",
+     "smoke night"
+    ]
+   },
+   {
+    "metin": "Karanlıktan iki polis çıktı. Tek soru sordular. Burası Batı mı?",
     "gorsel": [
      "police flashlight",
      "flashlight dark",
-     "sunrise field"
+     "police night"
+    ]
+   },
+   {
+    "metin": "Polis cevap verdi. Evet.",
+    "gorsel": [
+     "family hug",
+     "sunrise field",
+     "sunrise"
     ]
    }
   ],
   "tur": "tarih",
-  "kanca": "TEK ŞANSLARI KALDI",
+  "kanca": "BALONUN ATEŞİ SÖNDÜ",
   "gun": "2026-12-30",
   "son_gun": "2027-12-31"
  },
@@ -3004,72 +3004,72 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "On sekiz yaşındaydı. Küçücük uçağıyla dünyanın en korkulan sınırına uçtu.",
-    "gorsel": [
-     "small airplane",
-     "propeller plane",
-     "airplane sky"
-    ]
-   },
-   {
-    "metin": "1987. Mathias Rust daha yeni pilot olmuştu. Kiraladığı uçağın koltuklarını söküp yakıt deposu koydu.",
-    "gorsel": [
-     "cockpit",
-     "pilot",
-     "small airplane"
-    ]
-   },
-   {
-    "metin": "Yola çıktı, radyosunu kapattı ve rotayı Sovyetler Birliği'ne çevirdi.",
-    "gorsel": [
-     "propeller plane",
-     "clouds airplane",
-     "radar screen"
-    ]
-   },
-   {
-    "metin": "Radarlar onu gördü. Bir savaş uçağı yanına kadar geldi. Pilotla göz göze geldiler!",
+    "metin": "On sekiz yaşında. Yanında bir savaş uçağı uçuyor!",
     "gorsel": [
      "fighter jet",
-     "radar",
-     "jet airplane"
+     "small airplane",
+     "cockpit"
     ]
    },
    {
-    "metin": "Ama kimse ateş etmedi. Savaş uçağı döndü, gitti. Rust saatlerce uçmaya devam etti.",
+    "metin": "Küçücük uçağıyla yasak ülkeye girdi. Radarlar onu görüyor.",
+    "gorsel": [
+     "propeller plane",
+     "radar screen",
+     "radar"
+    ]
+   },
+   {
+    "metin": "Ateş edecekler mi?",
+    "gorsel": [
+     "fighter jet",
+     "scared man",
+     "pilot"
+    ]
+   },
+   {
+    "metin": "Savaş uçağı döndü. Gitti.",
     "gorsel": [
      "jet sky",
+     "jet airplane",
+     "clouds airplane"
+    ]
+   },
+   {
+    "metin": "Saatlerce uçtu. Karşısına Moskova çıktı.",
+    "gorsel": [
+     "moscow",
      "sunset airplane",
-     "propeller plane"
+     "city aerial"
     ]
    },
    {
-    "metin": "Karşısına Moskova çıktı. Kızıl Meydan'a inecekti ama meydan insan doluydu.",
+    "metin": "Meydan insan dolu. İnemez. Yandaki köprüyü gördü.",
     "gorsel": [
-     "moscow",
      "red square",
-     "crowd square"
-    ]
-   },
-   {
-    "metin": "Yandaki köprüyü seçti. Trafiğin arasına indi ve uçağı meydanın yanına park etti!",
-    "gorsel": [
-     "bridge traffic",
-     "moscow",
+     "crowd square",
      "bridge city"
     ]
    },
    {
-    "metin": "İnsanlar imza istedi. Sonra tutuklandı. Ama işini kaybeden sadece o değildi. Koca ülkenin savunma bakanı da görevden alındı.",
+    "metin": "Arabaların arasına indi!",
     "gorsel": [
-     "moscow night",
+     "bridge traffic",
+     "traffic",
+     "small airplane"
+    ]
+   },
+   {
+    "metin": "Genç tutuklandı. Koltuğunu kaybeden ise savunma bakanı oldu.",
+    "gorsel": [
      "handcuffs",
-     "soldiers marching"
+     "moscow night",
+     "empty chair"
     ]
    }
   ],
   "tur": "tarih",
-  "kanca": "18 YAŞINDA, YASAK BÖLGEDE"
+  "kanca": "SAVAŞ UÇAĞI YANINDA"
  },
  {
   "madde": "Press Your Luck scandal",
@@ -3095,7 +3095,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu adam yarışmada kaybetmiyordu. Yapımcılar panikledi!",
+    "metin": "Bu adam bir türlü kaybetmiyor. Yapımcılar panikte!",
     "gorsel": [
      "tv studio",
      "game show",
@@ -3103,39 +3103,23 @@
     ]
    },
    {
-    "metin": "Amerika, 1984. Işıklar ekranda deli gibi dönüyor. Düğmeye basınca para da çıkabilir, her şeyini de kaybedebilirsin.",
-    "gorsel": [
-     "flashing lights",
-     "slot machine",
-     "red button"
-    ]
-   },
-   {
-    "metin": "Herkes birkaç kez basıp duruyordu. Çünkü bu sadece şanstı. Öyle sanılıyordu.",
-    "gorsel": [
-     "casino",
-     "slot machine",
-     "audience"
-    ]
-   },
-   {
-    "metin": "O gün yarışan Larson, işsiz bir dondurma kamyonu şoförüydü. Yol parası için birikimini harcamıştı.",
-    "gorsel": [
-     "ice cream truck",
-     "ice cream",
-     "empty wallet"
-    ]
-   },
-   {
-    "metin": "Bastı, kazandı. Bir daha bastı, yine kazandı. Durmuyordu!",
+    "metin": "Düğmeye bas. Ya para çıkar ya her şeyin gider.",
     "gorsel": [
      "red button",
+     "flashing lights",
+     "slot machine"
+    ]
+   },
+   {
+    "metin": "Bastı, kazandı. Bir daha. Yine kazandı.",
+    "gorsel": [
      "money falling",
+     "red button",
      "audience clapping"
     ]
    },
    {
-    "metin": "On bin dolar. Elli bin. Yüz bin. Sunucu gözlerine inanamıyordu.",
+    "metin": "On bin. Elli bin. Yüz bin dolar!",
     "gorsel": [
      "money",
      "dollars",
@@ -3143,18 +3127,34 @@
     ]
    },
    {
-    "metin": "Peki bunu nasıl yaptı? Haftalarca evde bölümleri videoya kaydedip kare kare izlemişti.",
+    "metin": "Kim bu adam? İşsiz bir dondurmacı.",
     "gorsel": [
-     "vhs tape",
+     "ice cream truck",
+     "ice cream",
+     "empty wallet"
+    ]
+   },
+   {
+    "metin": "Hile mi yapıyor? Her saniyeyi incelediler.",
+    "gorsel": [
      "old television",
+     "detective",
      "watching tv"
     ]
    },
    {
-    "metin": "Ve kimsenin fark etmediği şeyi görmüştü. Işıklar rastgele değildi. Sadece beş düzen vardı. Hepsini ezberlemişti!",
+    "metin": "Hile yoktu. Evde haftalarca bölümleri izlemişti.",
     "gorsel": [
-     "flashing lights",
+     "vhs tape",
+     "watching tv",
+     "old television"
+    ]
+   },
+   {
+    "metin": "Işıklar rastgele değildi. Beş düzen vardı. Hepsini ezberlemişti.",
+    "gorsel": [
      "colorful lights",
+     "flashing lights",
      "brain"
     ]
    }

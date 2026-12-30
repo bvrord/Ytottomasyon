@@ -226,12 +226,16 @@ SEMA = """Yalnizca su JSON'u dondur:
 
 KURALLAR = """Izleyici: 13-25 yas, telefonda kaydirarak izleyen Turk gencleri.
 Metin:
-- Toplam {kelime} kelime, 6-8 sahne. Cumleler 5-11 kelime, tam ve akici; telgraf gibi kopuk cumle yok.
+- Toplam {kelime} kelime, 6-8 sahne. Video 20-30 saniye. Cumleler 2-9 kelime, kisa ve vurucu; konusma dili.
 - Arkadasina "olum bunu duydun mu" diye anlatir gibi yaz: gunluk, enerjik, net Turkce. Kufur ve argo yok.
 - 1. cumle kanca: EN FAZLA 6 KELIME, olayin en garip parcasi. Ilk iki saniyede kaydirmayi durdurmali. Isim, tarih, tanim ile baslama.
 - MERAK: baslik, kanca ve ilk cumle SORUYU acar ama CEVABI VERMEZ. Asil surprizi yalnizca SON sahnede acikla.
 - Izleyici her sahnede "peki sonra ne oldu" demeli: tehlike, engel veya sir buyusun; en az iki "ama" donusu olsun.
 - Olayi o an yasaniyormus gibi, sahne sahne anlat. Kahramanin ne istedigi ve neyi kaybedebilecegi belli olsun.
+- Hikayeye en tehlikeli ANIN ICINDEN basla (ornek: "Sekiz kisi gokyuzunde. Ates az once sondu!"), sonra tek cumleyle nedenini ver.
+- BILGI YIGMA: en fazla bir tarih ve iki sayi. Her cumle tek goruntu. Hikayeye yaramayan yer, isim, teknik ayrinti cikar.
+- "Basardilar mi?" sorusunun cevabini final sahnesinden once SEZDIRME. Korku ve belirsizlik anlarini kisa cumlelerle uzat.
+- FINAL en fazla iki kisa cumle; vurucu soz en sonda ve tek basina dursun.
 - Her cumle bir oncekine baglansin; ilk kez duyan biri hicbir yerde kopmasin. Hikayeyi yarim birakma.
 - Cumleleri "ustelik", "derken", "meger", "ama" gibi baglaclarla akit. Ozneyi belirsiz birakma. Yazim kusursuz olsun.
 - Butun Turkce harfleri (ç, ğ, ı, İ, ö, ş, ü) dogru kullan; bu talimattaki harfsiz yazimi taklit etme.

@@ -44,9 +44,23 @@ def sayilari_ac(metin):
     return re.sub(r"\d+(?:\.\d{3})*", lambda m: sayi_oku(int(m[0].replace(".", ""))), metin)
 
 
-def cumlelere_bol(sahneler):
-    """Sahne metnini cumlelere boler; kelime sirasi video asamasindakiyle ayni kalir."""
-    return [c for x in sahneler for c in re.split(r"(?<=[.?!…])\s+", " ".join(x["metin"].split())) if c]
+def cumlelere_bol(sahneler, en_az=5):
+    """Sahne metnini okuma parcalarina boler; kelime sirasi video asamasindakiyle ayni kalir.
+    Cok kisa cumleler ("Evet.") tek basina bozuk okunup yanlis duyuldugu icin komsusuyla birlikte okunur."""
+    parcalar = []
+    for x in sahneler:
+        sahne = []
+        for c in re.split(r"(?<=[.?!…])\s+", " ".join(x["metin"].split())):
+            if c and sahne and (len(sahne[-1].split()) < en_az or len(c.split()) < 3):
+                sahne[-1] += " " + c
+            elif c:
+                sahne.append(c)
+        if len(sahne) > 1 and len(sahne[-1].split()) < en_az:
+            sahne[-2:] = [" ".join(sahne[-2:])]
+        if parcalar and len(sahne) == 1 and len(sahne[0].split()) < 4:
+            parcalar[-1] += " " + sahne.pop()
+        parcalar += sahne
+    return parcalar
 
 
 def soylenis(kelime, okunuslar):
