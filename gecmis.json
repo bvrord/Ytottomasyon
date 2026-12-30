@@ -260,5 +260,30 @@
   "tur": null,
   "havuz": null,
   "ozel": "top-kacis"
+ },
+ {
+  "tarih": "2026-12-30",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [
+   6301,
+   9085,
+   15604,
+   32826,
+   44612,
+   141489,
+   141768,
+   180574,
+   185330,
+   202684,
+   202770,
+   214822,
+   301503
+  ],
+  "konu": "Bu Ülke 30 Aralık'ı Hiç Yaşamadı",
+  "baslik": "Bu Ülke 30 Aralık'ı Hiç Yaşamadı",
+  "madde": "Time in Samoa",
+  "tur": "tarih",
+  "havuz": null
  }
 ]
