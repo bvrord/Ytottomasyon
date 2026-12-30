@@ -2909,27 +2909,27 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu balonu evde diktiler. Şimdi içinde düşüyorlar!",
+    "metin": "Sınırı geçmek yasak. Yakalanırsan kurşun yersin.",
     "gorsel": [
-     "hot air balloon night",
-     "balloon fire",
-     "hot air balloon"
-    ]
-   },
-   {
-    "metin": "1979. Doğu Almanya. Sınırı geçmek yasak. Yakalanırsan kurşun yersin.",
-    "gorsel": [
-     "watchtower",
      "barbed wire",
+     "watchtower",
      "soldier silhouette"
     ]
    },
    {
-    "metin": "İki aile karar verdi. Yürüyerek geçemiyorsak, uçarız. Sekiz kişi. Dördü çocuk.",
+    "metin": "1979. Doğu Almanya. İki aile karar verdi. Yürüyerek geçemiyorsak, uçarız.",
     "gorsel": [
      "family silhouette",
+     "night sky",
+     "hot air balloon"
+    ]
+   },
+   {
+    "metin": "Sekiz kişi. Dördü çocuk.",
+    "gorsel": [
      "scared child",
-     "children night"
+     "children night",
+     "family walking"
     ]
    },
    {
@@ -2990,7 +2990,7 @@
    }
   ],
   "tur": "tarih",
-  "kanca": "İÇİNDE 4 ÇOCUK VAR",
+  "kanca": "TEK ÇIKIŞ: GÖKYÜZÜ",
   "gun": "2026-12-30",
   "son_gun": "2027-12-31"
  },
