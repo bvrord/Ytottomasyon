@@ -229,12 +229,14 @@ Metin:
 - Toplam {kelime} kelime, 6-8 sahne. Cumleler 5-11 kelime, tam ve akici; telgraf gibi kopuk cumle yok.
 - Arkadasina "olum bunu duydun mu" diye anlatir gibi yaz: gunluk, enerjik, net Turkce. Kufur ve argo yok.
 - 1. cumle kanca: EN FAZLA 6 KELIME, olayin en garip parcasi. Ilk iki saniyede kaydirmayi durdurmali. Isim, tarih, tanim ile baslama.
-- Sonra: kim ve nerede, isler nasil sarpa sardi, en az bir "ama" donusu, en sonda en buyuk surpriz.
+- MERAK: baslik, kanca ve ilk cumle SORUYU acar ama CEVABI VERMEZ. Asil surprizi yalnizca SON sahnede acikla.
+- Izleyici her sahnede "peki sonra ne oldu" demeli: tehlike, engel veya sir buyusun; en az iki "ama" donusu olsun.
+- Olayi o an yasaniyormus gibi, sahne sahne anlat. Kahramanin ne istedigi ve neyi kaybedebilecegi belli olsun.
 - Her cumle bir oncekine baglansin; ilk kez duyan biri hicbir yerde kopmasin. Hikayeyi yarim birakma.
 - Cumleleri "ustelik", "derken", "meger", "ama" gibi baglaclarla akit. Ozneyi belirsiz birakma. Yazim kusursuz olsun.
 - Butun Turkce harfleri (ç, ğ, ı, İ, ö, ş, ü) dogru kullan; bu talimattaki harfsiz yazimi taklit etme.
 - "Yil 1990." gibi tek basina tarih cumlesi kurma; zamani hikayenin icinde gecir.
-- Hikayenin bir yerine kendi yorumunu ekle: beklenmedik bir bakis, bugunle bag veya dusunduren bir soru (kaynakta olmayan olgu uydurmadan).
+- Son cumle hikayenin en buyuk surprizi olsun. Ders, ogut, ozet ve genel yorumla BITIRME.
 - Yasak: "betimledi", "sonuc olarak", "dolayisiyla", "bu durum", "onemli bir", "gunumuzde", tanim cumleleri, ders verme, klise.
 - Kisaltma, emoji, parantez kullanma. Zor yabanci isimleri mumkunse kullanma; kullanirsan okunuslar alanina yaz.
 - YALNIZCA KAYNAK metnindeki olgulari kullan. Kaynakta olmayan sayi, isim, iddia ekleme.
