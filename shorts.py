@@ -648,20 +648,38 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
     yol.write_text("\n".join(sat) + "\n", encoding="utf-8")
 
 
+def ses_kazanci(yol):
+    """Konusmayi -14 LUFS'a getiren kazanc (dB). Tek gecisli loudnorm sesi 3 saniyelik parcalar halinde koparabiliyor."""
+    r = subprocess.run(["ffmpeg", "-i", str(yol), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    return max(-12.0, min(20.0, -14 - float(m[-1]))) if m else 0.0
+
+
+def ses_tam(yol, toplam):
+    """Videodaki ses paketleri kesintisiz ve tam uzunlukta mi?"""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "packet=pts_time",
+                        "-of", "csv=p=0", str(yol)], capture_output=True, text=True, check=True)
+    p = [float(x.split(",")[0]) for x in r.stdout.split() if x and x[0].isdigit()]
+    return bool(p) and p[-1] > toplam - 0.3 and all(b - a < 0.06 for a, b in zip(p, p[1:]))
+
+
 def birlestir(klasor, ses, toplam, cikis):
     muzik = KOK / "muzik.mp3"
+    seviye = f"volume={ses_kazanci(ses):.1f}dB,alimiter=limit=0.84:level=0,aresample=48000"
     giris = ["-f", "concat", "-safe", 0, "-i", "liste.txt", "-i", ses.name]
     if muzik.exists():
         giris += ["-stream_loop", -1, "-i", muzik]
         sesf = ("[1:a]aresample=48000,apad,asplit[v][k];[2:a]aresample=48000,volume=0.18[m];"
                 "[m][k]sidechaincompress=threshold=0.03:ratio=6:release=400[d];"
-                "[v][d]amix=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+                f"[v][d]amix=2:duration=longest:normalize=0,{seviye}[a]")
     else:
-        sesf = "[1:a]aresample=48000,apad,loudnorm=I=-14:TP=-1.5[a]"
+        sesf = f"[1:a]aresample=48000,apad,{seviye}[a]"
     ffmpeg(*giris, "-filter_complex", f"[0:v]ass=altyazi.ass[g];{sesf}", "-map", "[g]", "-map", "[a]",
            "-t", f"{toplam:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", 23, "-maxrate", "7M", "-bufsize", "14M", "-profile:v", "high", "-level", "4.1",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", 48000,
            "-movflags", "+faststart", cikis, cwd=klasor)
+    if not ses_tam(cikis, toplam):
+        raise RuntimeError("Videonun sesi kopuk veya eksik, yayinlanmadi")
 
 
 # -------------------------------------------------------- 6. YUKLEME
