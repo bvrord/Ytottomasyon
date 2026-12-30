@@ -1,0 +1,11 @@
+[
+ {"id":"1_kanca","m":"Yıl bin yetmiş bir, Malazgirt. Sen Bizans imparatorusun ve Türkler kaçıyor!"},
+ {"id":"2_soru","m":"Hava kararıyor. Kovalamaya devam mı, geri dönmek mi? Üç saniyen var!"},
+ {"id":"3_devam","m":"Devam ettin. Ama kaçmıyorlardı, bu bir tuzaktı! Hilal kapandı."},
+ {"id":"4_geri","m":"Peki, geri dönseydin?"},
+ {"id":"5_emir","m":"Karanlıkta emrin yanlış anlaşıldı. Ordun bozguna uğradığını sandı."},
+ {"id":"6_dukas","m":"Arkandaki Dukas seni bırakıp gitti. Selçuklu atlıları geri döndü!"},
+ {"id":"7_gercek","m":"Gerçekte imparator geri dönmeyi seçti ve esir düştü."},
+ {"id":"8_af","m":"Ama Alparslan onu öldürmedi, serbest bıraktı!"},
+ {"id":"9_son","m":"Sence en büyük hatası neydi? Yoruma yaz!"}
+]

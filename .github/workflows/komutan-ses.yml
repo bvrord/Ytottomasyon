@@ -13,7 +13,8 @@ jobs:
     timeout-minutes: 25
     strategy:
       fail-fast: false
-      matrix: {ad: ["4-21","4-22","5-21","5-22","6-21","6-22","7-21","7-22","8-21","8-22","9-21","9-22"]}
+      max-parallel: 17
+      matrix: {ad: ["0-21", "0-22", "1-21", "1-22", "2-21", "2-22", "3-21", "3-22", "4-21", "4-22", "5-21", "5-22", "6-21", "6-22", "7-21", "7-22", "8-21", "8-22"]}
     steps:
       - uses: actions/checkout@v5
         with: {ref: komutan-ses, persist-credentials: false}
@@ -31,7 +32,7 @@ jobs:
           git add -f komutan/cikti
           git commit -m "Komutan ses dosyalari ${{ matrix.ad }}"
           U="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          for i in $(seq 1 15); do
+          for i in $(seq 1 25); do
             git pull -q --rebase "$U" komutan-ses && git push "$U" HEAD:komutan-ses && exit 0
             sleep $((RANDOM % 9 + 2))
           done
