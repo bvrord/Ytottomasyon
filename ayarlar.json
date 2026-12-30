@@ -24,6 +24,7 @@
   "kategori_id": "24",
   "otomatik_yukle": true,
   "yukleme_gizliligi": "public",
-  "hiz": 1.05,
+  "hiz": 1.0,
+  "akici": true,
   "kanal": "@perde60d"
 }
