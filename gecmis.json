@@ -368,5 +368,32 @@
   "madde": "Gävle goat",
   "tur": "tarih",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-30",
+  "otomatik": false,
+  "engel": "",
+  "klipler": [
+   1021,
+   4733,
+   10811,
+   16346,
+   25029,
+   78917,
+   102799,
+   142647,
+   144997,
+   172892,
+   204169,
+   216239,
+   223892,
+   361683,
+   397171
+  ],
+  "konu": "Bu Gece Uçaklar Düşecek Dediler! 😱",
+  "baslik": "Bu Gece Uçaklar Düşecek Dediler! 😱",
+  "madde": "Year 2000 problem",
+  "tur": "teknoloji",
+  "havuz": null
  }
 ]
