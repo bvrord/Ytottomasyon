@@ -1,0 +1,40 @@
+name: Erkek ses denemesi
+# Dort erkek anlatici adayi uretir ve Releases sayfasina koyar. Yayin yapmaz.
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "erkek-ses-${{ github.run_id }}" --prerelease --title "Erkek ses adaylari" --notes "Dinleme icin"
+  dene:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        ad: ["1-samimi", "2-belgesel", "3-enerjik", "4-gerilim"]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts librosa soundfile requests
+      - run: python ses_deneme.py "${{ matrix.ad }}"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mv ornek.wav "ornek-${{ matrix.ad }}.wav"; mv deneme.wav "deneme-${{ matrix.ad }}.wav"
+          gh release upload "erkek-ses-${{ github.run_id }}" "ornek-${{ matrix.ad }}.wav" "deneme-${{ matrix.ad }}.wav"
