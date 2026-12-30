@@ -1,0 +1,19 @@
+name: Konu rekabeti
+# Sadece okur: hangi konu Turkce YouTube'da az islenmis.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  rekabet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: pip install -q requests --break-system-packages
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 rekabet.py
