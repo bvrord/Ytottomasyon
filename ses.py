@@ -237,6 +237,7 @@ def main():
     (shorts.CIKTI / "zaman.json").write_text(
         json.dumps({"bas": bas, "supheli": supheli, "bozuk": bozuk}, ensure_ascii=False), encoding="utf-8")
     print(f"Ses: {bas[-1]:.1f} saniye, supheli cumle: {len(supheli)}")
+    print("ZAMAN " + json.dumps([round(x, 3) for x in bas]))
 
 
 if __name__ == "__main__":
