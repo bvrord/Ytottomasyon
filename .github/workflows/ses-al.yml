@@ -1,0 +1,29 @@
+name: Sesi yayina koy
+# Bir uretimin ses dosyasini ve kelime zamanlarini Releases sayfasina kopyalar (elle cizilen videolar icin).
+on:
+  workflow_dispatch:
+    inputs:
+      calisma:
+        description: "Shorts uret calisma numarasi"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  kopyala:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: ses
+          path: ses
+          run-id: ${{ inputs.calisma }}
+          github-token: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NO: ${{ inputs.calisma }}
+        run: gh release create "ses-$NO" ses/ses.wav ses/zaman.json --prerelease --title "Ses $NO" --notes "Ham seslendirme"
