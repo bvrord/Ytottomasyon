@@ -1,0 +1,32 @@
+name: Kilic Payi
+# Kilic Payi kanali: her gun 18:00'de siradaki videoyu yayinlar. Icerik ve kod "kilic-payi" dalindadir, Perde60'a dokunmaz.
+on:
+  schedule:
+    - cron: "4,19,34,49 13-18 * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "kontrol: yalnizca bagli kanallara bakar | yayinla: siradakini zamani geldiyse yayinlar"
+        default: kontrol
+
+permissions: {}
+
+concurrency:
+  group: kilic-payi
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: kilic-payi
+      - run: pip install -q requests --break-system-packages
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          MOD: ${{ inputs.mod || 'yayinla' }}
+        run: python3 yayinla.py

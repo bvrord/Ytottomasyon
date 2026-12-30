@@ -676,6 +676,18 @@ def yayin_engeli(d, z):
     return ""
 
 
+def hesap_adi(x):
+    """Hesabin ad alanlarini tek, sade bir metne cevirir (Turkce harfler latinceye iner)."""
+    m = " ".join(str(v) for k, v in x.items() if isinstance(v, str) and "name" in k.lower() or k in ("handle", "profileUrl"))
+    return re.sub(r"[^a-z0-9]", "", m.replace("İ", "i").lower().translate(str.maketrans("ıçğöşü", "icgosu")))
+
+
+def perde60_hesabi(hesaplar):
+    """Zernio'da Kilic Payi da bagli olabilir; Perde60 disindaki kanala asla yukleme yapilmaz."""
+    kalan = [x for x in hesaplar if "kilicpayi" not in hesap_adi(x)]
+    return [x for x in kalan if "perde60" in hesap_adi(x)] or kalan
+
+
 TR = dt.timezone(dt.timedelta(hours=3))
 SAATLER = [(9, 17), (14, 17), (18, 17)]
 HAZIRLIK_DK = 100  # uretim yayin saatinden bu kadar once baslar, video hazir olunca saati beklenir
@@ -755,7 +767,8 @@ def yukle_asamasi():
             log(f"Video hazir, yayin saatine {kalan / 60:.0f} dakika var, bekleniyor")
             time.sleep(kalan)
     h = zernio("GET", "accounts")
-    hesaplar = [x for x in (h.get("accounts") or h.get("data") or h.get("items") or []) if x.get("platform") == "youtube"]
+    hesaplar = perde60_hesabi([x for x in (h.get("accounts") or h.get("data") or h.get("items") or [])
+                               if x.get("platform") == "youtube"])
     if len(hesaplar) != 1:
         sys.exit(f"Zernio'da tam bir YouTube kanali bagli olmali, bulunan: {len(hesaplar)}")
     s = d["s"]
