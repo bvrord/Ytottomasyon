@@ -1,8 +1,8 @@
 name: Ozel video yayinla
-# ozel/takvim.json'daki gunun videosunu 18:17'de yayinlar. Elle: klasor verilirse hemen yayinlar.
+# ozel/takvim.json'daki gunun videolarini saatinde yayinlar. Elle: klasor verilirse hemen yayinlar.
 on:
   schedule:
-    - cron: "11,26,41,56 13-18 * * *"
+    - cron: "11,26,41,56 4-18 * * *"
   workflow_dispatch:
     inputs:
       klasor:
