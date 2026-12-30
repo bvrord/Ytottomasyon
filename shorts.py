@@ -233,6 +233,9 @@ Metin:
 - Izleyici her sahnede "peki sonra ne oldu" demeli: tehlike, engel veya sir buyusun; en az iki "ama" donusu olsun.
 - Olayi o an yasaniyormus gibi, sahne sahne anlat. Kahramanin ne istedigi ve neyi kaybedebilecegi belli olsun.
 - Hikayeye en tehlikeli ANIN ICINDEN basla (ornek: "Sekiz kisi gokyuzunde. Ates az once sondu!"), sonra tek cumleyle nedenini ver.
+- Ilk cumle olayin NEREDE gectigini de belli etsin ("Dogu Almanya'dan kacmak yasak."); izleyici "hangi ulke, hangi sinir" diye sormasin.
+- Baslik ders kitabi gibi olmasin: tehlike veya sok onde, cevap gizli (ornek: "Kacani Vuruyorlardi! 4 Cocukla Bunu Denediler").
+- gorsel aramalari hikayenin asil nesnesini gostersin; alakasiz plaj, sehir, doga goruntusu isteme.
 - BILGI YIGMA: en fazla bir tarih ve iki sayi. Her cumle tek goruntu. Hikayeye yaramayan yer, isim, teknik ayrinti cikar.
 - "Basardilar mi?" sorusunun cevabini final sahnesinden once SEZDIRME. Korku ve belirsizlik anlarini kisa cumlelerle uzat.
 - FINAL en fazla iki kisa cumle; vurucu soz en sonda ve tek basina dursun.

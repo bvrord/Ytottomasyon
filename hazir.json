@@ -1249,8 +1249,8 @@
   "tur": "tarih",
   "kanca": "BU KEÇİYİ KORUYAMIYORLAR",
   "madde": "Gävle goat",
-  "konu": "Bu Keçiyi Neden Kimse Koruyamıyor?",
-  "baslik": "Bu Keçiyi Neden Kimse Koruyamıyor?",
+  "konu": "Noel Baba Kılığında Geldiler, Alevli Ok Attılar! 🔥",
+  "baslik": "Noel Baba Kılığında Geldiler, Alevli Ok Attılar! 🔥",
   "aciklama": "Kamera, bekçi, itfaiye... Yetmedi. #yılbaşı #isveç #shorts\n\nKaynak: https://en.wikipedia.org/wiki/G%C3%A4vle_goat",
   "etiketler": [
    "gavle keçisi",
@@ -1273,7 +1273,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu keçi için helikopterli kaçırma planı yaptılar!",
+    "metin": "İsveç'te bir keçiyi helikopterle kaçırmayı planladılar!",
     "gorsel": [
      "helicopter",
      "helicopter flying",
@@ -1281,7 +1281,7 @@
     ]
    },
    {
-    "metin": "Keçi samandan. Dört katlı bina kadar. Ve herkes onu yakmak istiyor.",
+    "metin": "Keçi samandan. Dört katlı bina kadar. Birileri onu yakmaya kafayı takmış.",
     "gorsel": [
      "straw",
      "fire",
@@ -1289,7 +1289,7 @@
     ]
    },
    {
-    "metin": "Çit çektiler. Noel Baba kılığında biri geldi, alevli ok attı!",
+    "metin": "Çit çektiler. Noel Baba kılığında geldiler, alevli ok attılar!",
     "gorsel": [
      "santa claus",
      "flaming arrow",
@@ -1297,23 +1297,23 @@
     ]
    },
    {
-    "metin": "Bekçi koydular. Bu kez bekçiye rüşvet teklif ettiler.",
+    "metin": "Bekçi diktiler. Bir gece iki adam bekçiye yaklaştı.",
     "gorsel": [
      "security guard",
-     "money hand",
-     "night guard"
+     "night guard",
+     "silhouette night"
     ]
    },
    {
-    "metin": "Plan şuydu. Keçiyi helikoptere bağla ve kaçır.",
+    "metin": "Al bu parayı, başka yere bak. Helikopter hazırdı.",
     "gorsel": [
+     "money hand",
      "helicopter night",
-     "helicopter",
-     "flying helicopter"
+     "helicopter"
     ]
    },
    {
-    "metin": "Bekçi hayır dedi. O yıl keçi kurtuldu.",
+    "metin": "Bekçi parayı almadı. Keçi o yıl kurtuldu.",
     "gorsel": [
      "guard",
      "snow city",
@@ -1321,7 +1321,7 @@
     ]
    },
    {
-    "metin": "Ama bugüne kadar kırk biri kurtulamadı. Peki ilk keçiyi oraya kim dikmişti?",
+    "metin": "Ama kırk bir keçi kurtulamadı.",
     "gorsel": [
      "ashes",
      "bonfire",
@@ -1329,7 +1329,7 @@
     ]
    },
    {
-    "metin": "İtfaiyeciler.",
+    "metin": "Peki ilk keçiyi meydana kim dikmişti? İtfaiyeciler.",
     "gorsel": [
      "firefighter",
      "fire truck",
@@ -1351,18 +1351,21 @@
    "shorts"
   ],
   "ana_gorsel": "computer",
-  "okunuslar": {},
+  "okunuslar": {
+   "York'ta": "york'ta",
+   "New": "nyu"
+  },
   "neden_bu_konu": "Elle yazılmış senaryo",
   "kontrol_edilecek_iddialar": [],
   "tur": "teknoloji",
-  "kanca": "UÇAKLAR DÜŞECEK SANDILAR",
-  "konu": "O Yılbaşı Gecesi Dünya Felaket Bekledi",
-  "baslik": "O Yılbaşı Gecesi Dünya Felaket Bekledi",
+  "kanca": "BU GECE NE OLACAK?",
+  "konu": "Bu Gece Uçaklar Düşecek Dediler! 😱",
+  "baslik": "Bu Gece Uçaklar Düşecek Dediler! 😱",
   "aciklama": "Geri sayımı herkes nefesini tutarak izledi. #yılbaşı #teknoloji #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Year_2000_problem",
   "sabit_yorum": "O gece sen olsan uçağa biner miydin?",
   "sahneler": [
    {
-    "metin": "Gece yarısı uçaklar düşecek dediler! Yılbaşı gecesiydi.",
+    "metin": "31 Aralık 1999. Gece yarısı uçaklar düşecek dediler!",
     "gorsel": [
      "airplane night",
      "clock midnight",
@@ -1370,15 +1373,15 @@
     ]
    },
    {
-    "metin": "31 Aralık 1999. Bütün dünya saate bakıyor.",
+    "metin": "Elektrik kesilecek, bankalar çökecek. Bütün dünya saate bakıyordu.",
     "gorsel": [
+     "blackout city",
      "countdown clock",
-     "clock",
      "crowd night"
     ]
    },
    {
-    "metin": "Bilgisayarlar yılı iki rakamla yazıyor. Doksan dokuzdan sonra sıfır sıfır gelecek.",
+    "metin": "Sebebi iki küçük rakamdı. Bilgisayarlar yılı sadece doksan dokuz diye yazıyordu.",
     "gorsel": [
      "old computer",
      "digital clock",
@@ -1386,11 +1389,11 @@
     ]
    },
    {
-    "metin": "Makineler 1900 yılına döndük sanırsa her şey durabilir.",
+    "metin": "Gece yarısı sıfır sıfır olacaktı. Ya makineler 1900 yılına döndük sanırsa?",
     "gorsel": [
      "code screen",
-     "blackout city",
-     "computer code"
+     "computer code",
+     "digital clock"
     ]
    },
    {
@@ -1402,7 +1405,7 @@
     ]
    },
    {
-    "metin": "Işıklar sönmedi. Uçaklar düşmedi. Herkes rahat bir nefes aldı.",
+    "metin": "Işıklar sönmedi. Uçaklar düşmedi. Herkes rahatladı. Bir kişi hariç.",
     "gorsel": [
      "fireworks city",
      "fireworks",
@@ -1410,7 +1413,7 @@
     ]
    },
    {
-    "metin": "Bir kişi hariç. O adam videocuya kaset götürmüştü.",
+    "metin": "New York'ta bir adam kiraladığı kaseti geri götürdü. Bilgisayar, yüz yıl geciktin dedi.",
     "gorsel": [
      "vhs tape",
      "video cassette",
@@ -1418,7 +1421,7 @@
     ]
    },
    {
-    "metin": "Bilgisayar yüz yıl geciktin dedi. Borcun, doksan bir bin dolar!",
+    "metin": "Borcun, doksan bir bin dolar!",
     "gorsel": [
      "money",
      "dollars",
