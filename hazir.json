@@ -2909,7 +2909,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Sekiz kişi gökyüzünde. Balonun ateşi az önce söndü!",
+    "metin": "Gökyüzündeler. Balonun ateşi az önce söndü!",
     "gorsel": [
      "balloon fire",
      "hot air balloon night",
@@ -2917,23 +2917,7 @@
     ]
    },
    {
-    "metin": "Sepette dört çocuk var. Altlarında sadece karanlık.",
-    "gorsel": [
-     "night clouds",
-     "scared child",
-     "dark forest"
-    ]
-   },
-   {
-    "metin": "Bu balonu evde, eski bir dikiş makinesinde diktiler. Çünkü ülkeden çıkmak yasaktı.",
-    "gorsel": [
-     "sewing machine",
-     "sewing",
-     "fabric"
-    ]
-   },
-   {
-    "metin": "Aşağıda sınır var. Askerler kaçanı vuruyor.",
+    "metin": "1979. Doğu Almanya. Sınırı geçmek yasak. Yakalanırsan kurşun yersin.",
     "gorsel": [
      "watchtower",
      "barbed wire",
@@ -2941,35 +2925,67 @@
     ]
    },
    {
-    "metin": "Balon düşüyor. Ağaçlar yaklaşıyor. Yakıt bitti.",
+    "metin": "İki aile karar verdi. Yürüyerek geçemiyorsak, uçarız. Sekiz kişi. Dördü çocuk.",
     "gorsel": [
-     "forest night",
-     "falling forest",
+     "family silhouette",
+     "scared child",
+     "children night"
+    ]
+   },
+   {
+    "metin": "Eski bir dikiş makinesinde ilk balonu diktiler. Kalkmadı.",
+    "gorsel": [
+     "sewing machine",
+     "sewing",
+     "fabric"
+    ]
+   },
+   {
+    "metin": "İkincisi sınıra az kala düştü. Polis kalıntıları buldu. Artık aranıyorlardı.",
+    "gorsel": [
+     "police flashlight",
+     "dark forest",
+     "police car night"
+    ]
+   },
+   {
+    "metin": "Gizlice son balonu diktiler.",
+    "gorsel": [
+     "sewing",
+     "sewing machine",
+     "fabric hands"
+    ]
+   },
+   {
+    "metin": "Gece ikide, açık sepette, iki bin metrede, buz gibi karanlıkta…",
+    "gorsel": [
+     "night clouds",
+     "hot air balloon night",
+     "night sky"
+    ]
+   },
+   {
+    "metin": "Ateş söndü. Düşmeye başladılar.",
+    "gorsel": [
+     "dark sky",
+     "smoke dark",
      "trees night"
     ]
    },
    {
-    "metin": "Yere çarptılar! Hayattalar. Ama sınırı geçtiler mi, bilmiyorlar.",
+    "metin": "Yere sert indiler. Karanlıkta iki siluet belirdi.",
     "gorsel": [
-     "dark forest",
-     "night field",
-     "smoke night"
+     "silhouette night",
+     "flashlight dark",
+     "dark forest"
     ]
    },
    {
-    "metin": "Karanlıktan iki polis çıktı. Tek soru sordular. Burası Batı mı?",
+    "metin": "Sordular. Burası Batı mı? Cevap: Evet.",
     "gorsel": [
      "police flashlight",
-     "flashlight dark",
-     "police night"
-    ]
-   },
-   {
-    "metin": "Polis cevap verdi. Evet.",
-    "gorsel": [
-     "family hug",
      "sunrise field",
-     "sunrise"
+     "family hug"
     ]
    }
   ],
