@@ -723,7 +723,8 @@ SON_BASLAMA = (21, 30)  # bundan sonra uretim baslamaz; gece yayin yapilmaz
 
 def ozel_bekleyen(gecmis, simdi):
     """ozel/takvim.json'da bugune yazilan ve henuz yayina girmemis [(yayin zamani, klasor)] listesi.
-    Deger tek klasor adi (gunun son saati) veya {"09:17": "klasor", ...} olabilir."""
+    Deger tek klasor adi (gunun son saati) veya {"09:17": "klasor", ...} olabilir.
+    Bos klasor adi ("") o saatin bos birakildigini gosterir: ne ozel ne otomatik video cikar."""
     yol = KOK / "ozel" / "takvim.json"
     g = json.loads(yol.read_text(encoding="utf-8")).get(simdi.date().isoformat()) if yol.exists() else None
     if isinstance(g, str):
@@ -740,7 +741,7 @@ def ozel_asamasi():
     """Zamani geldiyse ozel videoyu gecmise yazar; yayin adimlari klasor adini ciktidan okur."""
     _, gecmis = oku()
     simdi = dt.datetime.now(TR)
-    bas, klasor = (ozel_bekleyen(gecmis, simdi) or [(simdi, None)])[0]
+    bas, klasor = ([x for x in ozel_bekleyen(gecmis, simdi) if x[1]] or [(simdi, None)])[0]
     if not klasor or not bas - dt.timedelta(minutes=HAZIRLIK_DK) <= simdi or (simdi.hour, simdi.minute) > SON_BASLAMA:
         log("Zamani gelen ozel video yok")
         return
