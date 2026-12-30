@@ -15,9 +15,12 @@ import numpy as np
 import shorts
 
 ESIK = 0.9
+ADIM, ARA = 10, 0.1  # okuma kalitesi ve parcalar arasi sessizlik
 BOZUK = 0.8  # altindaki cumle varsa video otomatik yayinlanmaz
 ORNEK = shorts.KOK / "ses_ornek.wav"
-ORNEK_METIN = "Bugün size inanması zor ama tamamen gerçek bir hikâye anlatacağım. Hazırsanız başlıyoruz!"
+_m = shorts.KOK / "ses_ornek.txt"  # ornek seste okunan metin
+ORNEK_METIN = _m.read_text(encoding="utf-8").strip() if _m.exists() else \
+    "Bugün size inanması zor ama tamamen gerçek bir hikâye anlatacağım. Hazırsanız başlıyoruz!"
 TARIF = "A young Turkish woman, lively and warm storyteller, clear and natural, slightly fast"
 BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
 ONLAR = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
@@ -60,6 +63,18 @@ def cumlelere_bol(sahneler, en_az=5):
         if parcalar and len(sahne) == 1 and len(sahne[0].split()) < 4:
             parcalar[-1] += " " + sahne.pop()
         parcalar += sahne
+    return parcalar
+
+
+def paragrafla(sahneler, en_az=11, en_cok=26):
+    """Akici okuma: cumleler tek tek degil, 11-26 kelimelik paragraflar halinde okunur."""
+    parcalar = []
+    for x in sahneler:
+        m = " ".join(x["metin"].split())
+        if parcalar and len(parcalar[-1].split()) < en_az and len((parcalar[-1] + " " + m).split()) <= en_cok:
+            parcalar[-1] += " " + m
+        else:
+            parcalar.append(m)
     return parcalar
 
 
@@ -124,7 +139,7 @@ class Vox:
     def say(self, metin, seed, speed):
         self.torch.manual_seed(seed)
         w = np.asarray(self.m.generate(text=metin, prompt_wav_path=str(ORNEK), prompt_text=ORNEK_METIN,
-                                       reference_wav_path=str(ORNEK), cfg_value=2.0, inference_timesteps=10), np.float32)
+                                       reference_wav_path=str(ORNEK), cfg_value=2.0, inference_timesteps=ADIM), np.float32)
         w = kirp(w, self.hz)
         if speed != 1:
             ham = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(self.hz), "-ac", "1", "-i", "-",
@@ -209,7 +224,7 @@ def seslendir(cumleler, tts, model, hiz=1.0, okunuslar=None):
         wav, hz = np.asarray(s.audio, np.float32), s.sample_rate
         kelimeler = s.words if s.words is not None else hizala(model, wav, hz, soylenen)
         bas += [t + x for x in baslangiclar(soylenen, kelimeler, len(wav) / hz)]
-        ara = np.zeros(int((0.4 if i == len(cumleler) - 1 else 0.1) * hz), np.float32)
+        ara = np.zeros(int((0.4 if i == len(cumleler) - 1 else ARA) * hz), np.float32)
         parcalar += [wav, ara]
         t += (len(wav) + len(ara)) / hz
     bas[0] = 0.0
@@ -222,7 +237,9 @@ def main():
     ayar, _ = shorts.oku()
     s = json.loads((shorts.CIKTI / "senaryo.json").read_text(encoding="utf-8"))["s"]
     model = stable_whisper.load_faster_whisper("medium", device="cpu", compute_type="int8")
-    cumleler, t0 = cumlelere_bol(s["sahneler"]), time.time()
+    cumleler, t0 = (paragrafla if ayar.get("akici") else cumlelere_bol)(s["sahneler"]), time.time()
+    global ADIM, ARA
+    ADIM, ARA = (16, 0.28) if ayar.get("akici") else (10, 0.1)
     try:
         sonuc = seslendir(cumleler, Vox(), model, ayar.get("hiz", 1.0), s.get("okunuslar"))
     except Exception as e:

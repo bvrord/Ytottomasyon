@@ -1,0 +1,54 @@
+name: Senaryoyu secilen seslerle oku
+# hazir.json'daki bir senaryoyu verilen ornek seslerle okur, Releases sayfasina koyar. Yayin yapmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      madde:
+        required: true
+      kaynak:
+        description: "Ornek seslerin bulundugu surum etiketi"
+        required: true
+      sesler:
+        description: 'JSON liste, ornek: ["3-enerjik"]'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        ad: ${{ fromJSON(inputs.sesler) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AD: ${{ matrix.ad }}
+      KAYNAK: ${{ inputs.kaynak }}
+      MADDE: ${{ inputs.madde }}
+      ETIKET: oku-${{ github.run_id }}-${{ matrix.ad }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts librosa soundfile requests
+      - run: |
+          gh release download "$KAYNAK" -p "ornek-$AD.wav" -O ses_ornek.wav --clobber
+          python - <<'P'
+          import json, os, pathlib, re
+          pathlib.Path("cikti").mkdir(exist_ok=True)
+          s = next(h for h in json.load(open("hazir.json")) if h["madde"] == os.environ["MADDE"])
+          json.dump({"s": s}, open("cikti/senaryo.json", "w"), ensure_ascii=False)
+          pathlib.Path("ses_ornek.txt").write_text(re.search(r'^ORNEK = "(.*)"', open("ses_deneme.py").read(), re.M)[1])
+          a = json.load(open("ayarlar.json")); a.update(akici=True, hiz=1.0); json.dump(a, open("ayarlar.json", "w"), ensure_ascii=False)
+          P
+      - run: python ses.py
+      - run: gh release create "$ETIKET" cikti/ses.wav cikti/zaman.json --prerelease --title "Okuma $AD" --notes "$MADDE"
