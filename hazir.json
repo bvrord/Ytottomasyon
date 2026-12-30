@@ -2889,8 +2889,8 @@
  },
  {
   "madde": "East Germany balloon escape",
-  "konu": "Sekiz Kişi Gökyüzündeydi, Ateş Söndü",
-  "baslik": "Sekiz Kişi Gökyüzündeydi, Ateş Söndü",
+  "konu": "Evde Diktikleri Balonla Kaçarken Havada Ateş Söndü",
+  "baslik": "Evde Diktikleri Balonla Kaçarken Havada Ateş Söndü",
   "aciklama": "Sekiz kişi, bir dikiş makinesi, tek şans. #gerçekhikaye #kaçış #shorts\n\nKaynak: https://en.wikipedia.org/wiki/East_Germany_balloon_escape",
   "etiketler": [
    "kaçış hikayesi",
@@ -2909,11 +2909,11 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Gökyüzündeler. Balonun ateşi az önce söndü!",
+    "metin": "Bu balonu evde diktiler. Şimdi içinde düşüyorlar!",
     "gorsel": [
-     "balloon fire",
      "hot air balloon night",
-     "dark sky"
+     "balloon fire",
+     "hot air balloon"
     ]
    },
    {
@@ -2990,7 +2990,7 @@
    }
   ],
   "tur": "tarih",
-  "kanca": "BALONUN ATEŞİ SÖNDÜ",
+  "kanca": "İÇİNDE 4 ÇOCUK VAR",
   "gun": "2026-12-30",
   "son_gun": "2027-12-31"
  },
