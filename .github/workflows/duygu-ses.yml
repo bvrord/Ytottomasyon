@@ -36,5 +36,5 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts librosa soundfile requests
-      - run: python duygu_ses.py "$MADDE" "$AD"
+      - run: python duygu_ses.py "$MADDE" "$AD" kisa
       - run: gh release create "$ETIKET" ses.wav ornek.wav zaman.json --prerelease --title "Duygu $AD" --notes "$MADDE"

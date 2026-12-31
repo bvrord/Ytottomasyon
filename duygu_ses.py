@@ -7,11 +7,13 @@ ADAY = {
     "A": "A 22-year-old Turkish guy, bright playful voice, amazed and laughing a little, chatting with his best friend, spontaneous casual speech, big pitch swings",
     "B": "A 28-year-old Turkish man, slightly husky charming voice, mischievous storyteller, spontaneous casual speech, teasing, lots of emotion and rhythm changes",
     "C": "A 25-year-old Turkish man, crisp confident voice, thrilled true crime podcaster, spontaneous conversational speech, whispers then bursts with excitement",
+    "D": "A cheerful 21-year-old Turkish YouTuber, bright clear smiling voice, upbeat, high energy, laughing while telling a funny unbelievable story to friends, fast casual speech",
+    "E": "A friendly 26-year-old Turkish man, warm bright smiling voice, cheerful football-fan enthusiasm, lively casual everyday chat, quick and fun, not dramatic",
 }
 ORNEK = "Oğlum bak, buna inanamayacaksın! Adam gerçekten yaptı. Hem de herkesin gözü önünde! Sonra ne oldu biliyor musun? Hiç kimse, ama hiç kimse fark etmedi."
-DUYGU = ["shocked and excited, fast, can't believe it", "lowering the voice, setting up a story, a little sad", "teasing, playful, then sudden warning",
-         "getting more and more excited, bursting with amazement at the end", "suspicious, tense, whispery", "revealing a secret, impressed, with a smile",
-         "satisfied, then mysterious", "slow and quiet, sad, stunned at the end"]
+DUYGU = ["cheerful, amazed, fast, smiling", "casual, friendly, light, smiling", "playful and fun, fast", "excited, laughing, celebrating at the end",
+         "amused, chatty, fast", "impressed, cheerful, like sharing a clever trick", "cheerful, then curious", "casual, surprised, a bit sorry but still light"]
+KISA = len(sys.argv) > 3  # deneme: yalnizca ilk dort sahne
 madde, ad = sys.argv[1:3]
 m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=False); hz = m.tts_model.sample_rate
 w8 = stable_whisper.load_faster_whisper("medium", device="cpu", compute_type="int8")
@@ -25,16 +27,16 @@ def uret(tohum, **k):
     torch.manual_seed(tohum)
     return ses.kirp(np.asarray(m.generate(cfg_value=2.0, inference_timesteps=16, **k), np.float32), hz)
 en = None
-for t in range(21, 29):
+for t in range(31, 37):
     w = uret(t, text=f"({ADAY[ad]}){ORNEK}"); (p, c), s = perde(w), puan(ORNEK, w)
     print(f"ORNEK {ad} {t}: {p:.0f} Hz canlilik {c:.1f} puan {s:.2f} {len(w)/hz:.1f} sn", flush=True)
-    a = (85 < p < 175 and s > .9, c if c < 6 else 0)
+    a = (100 < p < 185 and s > .9, c if c < 6 else 0)
     if en is None or a > en[0]: en = (a, w, p)
 soundfile.write("ornek.wav", en[1], hz); hedef = en[2]
 s = next(h for h in json.load(open("hazir.json")) if h["madde"] == madde)
 ok = {shorts.sade(k): v for k, v in (s.get("okunuslar") or {}).items()}
 par, bas, t0 = [], [], 0.0
-for i, x in enumerate(s["sahneler"]):
+for i, x in enumerate(s["sahneler"][:4] if KISA else s["sahneler"]):
     soy = [ses.soylenis(k, ok) for k in x["metin"].split()]; metin = " ".join(soy); iyi = None
     for t in (7, 8, 9, 10):
         w = uret(t, text=f"({DUYGU[i % len(DUYGU)]}){metin}", reference_wav_path="ornek.wav")
