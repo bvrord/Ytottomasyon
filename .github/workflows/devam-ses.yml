@@ -18,13 +18,17 @@ permissions:
 jobs:
   oku:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        parca: ["1a", "1b", "1c", "4", "5", "6", "7"]
     env:
       GH_TOKEN: ${{ github.token }}
       KAYNAK: ${{ inputs.kaynak }}
       HEDEF: ${{ inputs.hedef }}
       MADDE: ${{ inputs.madde }}
-      ETIKET: devam-${{ github.run_id }}
+      ETIKET: devam-${{ github.run_id }}-${{ matrix.parca }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -37,5 +41,5 @@ jobs:
           pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts librosa soundfile requests
       - run: gh release download "$KAYNAK" -p ornek.wav --clobber
-      - run: python devam_ses.py "$MADDE" D "$HEDEF"
+      - run: python devam_ses.py "$MADDE" D "$HEDEF" "${{ matrix.parca }}"
       - run: gh release create "$ETIKET" parca/* --prerelease --title "Kalan sahneler" --notes "$MADDE"

@@ -9,11 +9,12 @@ s = next(h for h in json.load(open("hazir.json")) if h["madde"] == madde)
 ok = {shorts.sade(k): v for k, v in (s.get("okunuslar") or {}).items()}
 YIL = {"1a": "bin dokuz yüz seksen dört.", "1b": "bindokuzyüz seksendört.", "1c": "bin dokuzyüz, seksendört."}
 isler = [(k, 1, v) for k, v in YIL.items()] + [(str(i), i, None) for i in (4, 5, 6, 7)]
+if len(sys.argv) > 4: isler = [x for x in isler if x[0] == sys.argv[4]]
 os.makedirs("parca", exist_ok=True); zaman = {}
 for isim, i, yil in isler:
     soy = [yil if yil and k.startswith("1984") else ses.soylenis(k, ok) for k in s["sahneler"][i]["metin"].split()]
     metin, iyi = " ".join(soy), None
-    for t in (7, 8, 9, 10, 11):
+    for t in (7, 8, 9, 10):
         w = uret(t, text=f"({DUYGU[i]}){metin}", reference_wav_path="ornek.wav")
         (p, c), d = perde(w), ses.dinle(w8, w, hz)
         import difflib
@@ -22,7 +23,7 @@ for isim, i, yil in isler:
         uzak = abs(float(np.log2(p / HEDEF)))
         a = (uzak < .3 and q >= .93, uzak < .3, q if q < .97 else 1, -uzak)
         if iyi is None or a > iyi[0]: iyi = (a, w, t)
-        if t >= 9 and iyi[0][0]: break
+        if t >= 8 and iyi[0][0]: break
     w = iyi[1]; soundfile.write(f"parca/p{isim}.wav", w, hz)
     zaman[isim] = {"bas": ses.baslangiclar(soy, ses.hizala(w8, w, hz, soy), len(w) / hz), "sure": len(w) / hz, "tohum": iyi[2]}
-json.dump(zaman, open("parca/zaman.json", "w")); print("BITTI")
+json.dump(zaman, open(f"parca/zaman{'-' + sys.argv[4] if len(sys.argv) > 4 else ''}.json", "w")); print("BITTI")
