@@ -8,11 +8,14 @@ HEDEF = float(sys.argv[3])
 s = next(h for h in json.load(open("hazir.json")) if h["madde"] == madde)
 ok = {shorts.sade(k): v for k, v in (s.get("okunuslar") or {}).items()}
 YIL = {"1a": "bin dokuz yüz seksen dört.", "1b": "bindokuzyüz seksendört.", "1c": "bin dokuzyüz, seksendört."}
-isler = [(k, 1, v) for k, v in YIL.items()] + [(str(i), i, None) for i in (4, 5, 6, 7)]
+ONEK = {'4b': 'Adam yüz on bin dolar kazandı!'}  # cumle basi bozulmasin diye one eklenir, sonra kesilir
+isler = [('4b', 4, None), ('4c', 4, None)] + [(k, 1, v) for k, v in YIL.items()] + [(str(i), i, None) for i in (4, 5, 6, 7)]
 if len(sys.argv) > 4: isler = [x for x in isler if x[0] == sys.argv[4].split('@')[0]]
 os.makedirs("parca", exist_ok=True); zaman = {}
 for isim, i, yil in isler:
     soy = [yil if yil and k.startswith("1984") else ses.soylenis(k, ok) for k in s["sahneler"][i]["metin"].split()]
+    if isim in ONEK: soy = ONEK[isim].split() + soy
+    if isim == '4c': soy = ['Kanal,', '"Hile', 'yaptı!"', 'dedi.'] + soy[4:]
     metin, iyi = " ".join(soy), None
     ilk = int(sys.argv[4].split('@')[1]) if '@' in sys.argv[-1] else 7
     for t in range(ilk, ilk + (4 if ilk == 7 else 3)):
