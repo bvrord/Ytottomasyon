@@ -1,0 +1,30 @@
+name: Gemini ile seslendirme denemesi
+# Yayin yapmaz; ses dosyalarini Releases sayfasina koyar.
+on:
+  workflow_dispatch:
+    inputs:
+      madde:
+        required: true
+      sesler:
+        description: "Virgullu liste, ornek: Puck,Fenrir"
+        required: true
+permissions:
+  contents: write
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MADDE: ${{ inputs.madde }}
+      SESLER: ${{ inputs.sesler }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: pip install -q requests numpy
+      - run: python gemini_ses.py "$MADDE" "$SESLER"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: gh release create "gemini-$GITHUB_RUN_ID" cikti/*.wav --prerelease --title "Gemini ses denemesi" --notes "$SESLER"
+        env:
+          GH_TOKEN: ${{ github.token }}
