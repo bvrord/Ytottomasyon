@@ -1,0 +1,24 @@
+name: Usta deneme gorselleri
+# Yalnizca bu dalda calisir; ses ve gorsel uretir, hicbir sey yayinlamaz.
+on:
+  push:
+    branches: [usta-deneme]
+    paths: [gorsel.sh]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gorsel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        ad: [usta1, usta2, usta3, catlak, hortum, buzulme, corba, ortu, derz, kesim, cizgi, simsek]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with: {name: arac, path: arac, run-id: 52969539968, github-token: "${{ github.token }}"}
+      - run: bash gorsel.sh "${{ matrix.ad }}"
+      - uses: actions/upload-artifact@v4
+        with: {name: "g-${{ matrix.ad }}", path: cikti}
