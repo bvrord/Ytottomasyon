@@ -9,7 +9,9 @@ s = next(h for h in json.load(open("hazir.json")) if h["madde"] == madde)
 ok = {shorts.sade(k): v for k, v in (s.get("okunuslar") or {}).items()}
 YIL = {"1a": "bin dokuz yüz seksen dört.", "1b": "bindokuzyüz seksendört.", "1c": "bin dokuzyüz, seksendört."}
 ONEK = {'4b': 'Adam yüz on bin dolar kazandı!'}  # cumle basi bozulmasin diye one eklenir, sonra kesilir
-isler = [('4b', 4, None), ('4c', 4, None)] + [(k, 1, v) for k, v in YIL.items()] + [(str(i), i, None) for i in (4, 5, 6, 7)]
+GENEL = not madde.startswith('Press Your')
+if s.get('duygu'): DUYGU = s['duygu']
+isler = [(str(i), i, None) for i in range(len(s['sahneler']))] if GENEL else [('4b', 4, None), ('4c', 4, None)] + [(k, 1, v) for k, v in YIL.items()] + [(str(i), i, None) for i in (4, 5, 6, 7)]
 if len(sys.argv) > 4: isler = [x for x in isler if x[0] == sys.argv[4].split('@')[0]]
 os.makedirs("parca", exist_ok=True); zaman = {}
 for isim, i, yil in isler:

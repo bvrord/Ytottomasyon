@@ -3289,5 +3289,108 @@
   "tur": "tarih",
   "kanca": "ONU KİMSE İTMEDİ",
   "gun": "2099-01-01"
+ },
+ {
+  "madde": "Dan Saunders ATM glitch",
+  "konu": "ATM açığını bulup kendini ihbar eden barmen",
+  "baslik": "Yakalanmak İçin Yalvardı, Kimse Gelmedi! 😳",
+  "aciklama": "2011'de Avustralyalı bir barmen, ATM'deki bir hata sayesinde aylarca kendisine ait olmayan parayı harcadı. Sonra kendini ihbar etti ama kimse gelmedi! Sen olsan parayı geri verir miydin? #gerçekhikaye #atm #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Dan_Saunders_ATM_glitch",
+  "etiketler": [
+   "atm",
+   "dan saunders",
+   "banka",
+   "para",
+   "avustralya",
+   "ilginç bilgiler",
+   "gerçek hikaye",
+   "shorts"
+  ],
+  "sabit_yorum": "Sen olsan parayı geri verir miydin?",
+  "ana_gorsel": "atm",
+  "okunuslar": {
+   "Dan": "den",
+   "ATM": "ateme"
+  },
+  "neden_bu_konu": "Kullanıcı seçti",
+  "kontrol_edilecek_iddialar": [],
+  "sahneler": [
+   {
+    "metin": "Bu adam yakalanmak istiyor. Ama polis gelmiyor!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Avustralya, 2011. Barmen Dan'in hesabında üç dolar var.",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Gece ATM'den para aktarıyor. Ekran “başarısız” diyor. Ama para hesabında!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Ertesi gece yine deniyor. Yine oluyor!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Dört buçuk ayda bir milyon altı yüz bin dolar harcıyor. Özel jet bile kiralıyor!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Ama her gece aynı korku: Ya kapı çalarsa?",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Dayanamıyor, bankayı kendisi arıyor. Bekliyor. Kapı çalmıyor!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   },
+   {
+    "metin": "Sonunda televizyona çıkıp her şeyi anlatıyor. Ve o kapı çalıyor. Bir yıl hapis!",
+    "gorsel": [
+     "atm",
+     "money",
+     "police"
+    ]
+   }
+  ],
+  "tur": "itiraf",
+  "kanca": "NEDEN İSTİYOR?",
+  "gun": "2099-01-01",
+  "duygu": [
+   "amazed, playful, can't believe it, fast",
+   "casual, friendly, smiling, setting up a story",
+   "curious, then excited, surprised at the end",
+   "playful, amazed, laughing",
+   "very excited, impressed, fast",
+   "lowering the voice, a bit nervous, playful",
+   "nervous, then puzzled and amused",
+   "surprised, building up, then a strong final line"
+  ]
  }
 ]
