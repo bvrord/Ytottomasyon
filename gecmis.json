@@ -395,5 +395,17 @@
   "madde": "Year 2000 problem",
   "tur": "teknoloji",
   "havuz": null
+ },
+ {
+  "tarih": "2026-12-31",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [],
+  "konu": "Geceyi Bekledi ve Gemiden Okyanusa Atladı! 😱",
+  "baslik": "Geceyi Bekledi ve Gemiden Okyanusa Atladı! 😱",
+  "madde": null,
+  "tur": null,
+  "havuz": null,
+  "ozel": "slava"
  }
 ]
