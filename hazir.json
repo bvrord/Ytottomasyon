@@ -3092,9 +3092,9 @@
  },
  {
   "madde": "Press Your Luck scandal",
-  "konu": "Dondurmacı Yarışmada Kaybetmeyi Bıraktı",
-  "baslik": "Dondurmacı Yarışmada Kaybetmeyi Bıraktı",
-  "aciklama": "Yapımcılar ne olduğunu anlayamadı. #yarışma #gerçekhikaye #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Press_Your_Luck_scandal",
+  "konu": "Yarışmanın sırrını çözen dondurmacı",
+  "baslik": "Yarışmanın Sırrını Çözdü, Kanal Parayı Vermek İstemedi! 💰",
+  "aciklama": "1984'te işsiz bir dondurmacı, televizyondaki yarışmanın sırrını evde çözdü ve 110 bin dolar kazandı. Sence bu hile mi, zekâ mı? #gerçekhikaye #yarışma #shorts\n\nKaynak: https://en.wikipedia.org/wiki/Michael_Larson",
   "etiketler": [
    "yarışma",
    "michael larson",
@@ -3105,81 +3105,83 @@
    "gerçek hikaye",
    "shorts"
   ],
-  "sabit_yorum": "Sence bu hile mi, zeka mı?",
+  "sabit_yorum": "Sence bu hile mi, zekâ mı?",
   "ana_gorsel": "television",
   "okunuslar": {
-   "Larson": "larsın"
+   "Larson": "larsın",
+   "Michael": "maykıl"
   },
   "neden_bu_konu": "Türkçede az işlenmiş, ilgi yüksek",
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu adam bir türlü kaybetmiyor. Yapımcılar panikte!",
+    "metin": "Bu adam televizyonda durmadan kazanıyor. Yapımcılar panikte!",
     "gorsel": [
      "tv studio",
-     "game show",
-     "studio lights"
-    ]
-   },
-   {
-    "metin": "Düğmeye bas. Ya para çıkar ya her şeyin gider.",
-    "gorsel": [
-     "red button",
-     "flashing lights",
-     "slot machine"
-    ]
-   },
-   {
-    "metin": "Bastı, kazandı. Bir daha. Yine kazandı.",
-    "gorsel": [
-     "money falling",
-     "red button",
-     "audience clapping"
-    ]
-   },
-   {
-    "metin": "On bin. Elli bin. Yüz bin dolar!",
-    "gorsel": [
      "money",
-     "dollars",
-     "surprised man"
+     "television"
     ]
    },
    {
-    "metin": "Kim bu adam? İşsiz bir dondurmacı.",
+    "metin": "Amerika, 1984. Michael işsiz bir dondurmacıydı. Son parasıyla bu yarışmaya geldi.",
     "gorsel": [
-     "ice cream truck",
-     "ice cream",
-     "empty wallet"
+     "tv studio",
+     "money",
+     "television"
     ]
    },
    {
-    "metin": "Hile mi yapıyor? Her saniyeyi incelediler.",
+    "metin": "Kural basitti. Düğmeye bas. Ya para çıkar ya da her şeyini kaybedersin.",
     "gorsel": [
-     "old television",
-     "detective",
-     "watching tv"
+     "tv studio",
+     "money",
+     "television"
     ]
    },
    {
-    "metin": "Hile yoktu. Evde haftalarca bölümleri izlemişti.",
+    "metin": "Herkes birkaç kez basıp duruyordu. O durmadı. Tam yüz on bin dolar!",
     "gorsel": [
-     "vhs tape",
-     "watching tv",
-     "old television"
+     "tv studio",
+     "money",
+     "television"
     ]
    },
    {
-    "metin": "Işıklar rastgele değildi. Beş düzen vardı. Hepsini ezberlemişti.",
+    "metin": "Kanal, hile yaptı dedi. Kaydı tekrar tekrar izlediler.",
     "gorsel": [
-     "colorful lights",
-     "flashing lights",
-     "brain"
+     "tv studio",
+     "money",
+     "television"
+    ]
+   },
+   {
+    "metin": "Hile yoktu. Işıklar rastgele değildi. Hep aynı beş düzende yanıyordu. O da evde hepsini ezberlemişti.",
+    "gorsel": [
+     "tv studio",
+     "money",
+     "television"
+    ]
+   },
+   {
+    "metin": "Parayı vermek zorunda kaldılar. Ama hikâye burada bitmedi.",
+    "gorsel": [
+     "tv studio",
+     "money",
+     "television"
+    ]
+   },
+   {
+    "metin": "Michael paranın bir kısmını evinde nakit saklıyordu. Bir gece eve döndü. Hırsızlar hepsini almıştı.",
+    "gorsel": [
+     "tv studio",
+     "money",
+     "television"
     ]
    }
   ],
   "tur": "hile",
-  "kanca": "YARIŞMAYI EZBERLEDİ"
+  "kanca": "HİLE Mİ YAPTI?",
+  "gun": "2099-01-01"
  },
  {
   "madde": "Stanislav Kurilov",
