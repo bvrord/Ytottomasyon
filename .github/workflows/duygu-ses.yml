@@ -1,0 +1,40 @@
+name: Duygulu okuma denemesi
+# Senaryoyu aday seslerle, sahneye gore duyguyla okur; Releases sayfasina koyar. Yayin yapmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      madde:
+        required: true
+      sesler:
+        description: 'JSON liste, ornek: ["A","B","C"]'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        ad: ${{ fromJSON(inputs.sesler) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AD: ${{ matrix.ad }}
+      MADDE: ${{ inputs.madde }}
+      ETIKET: duygu-${{ github.run_id }}-${{ matrix.ad }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "torch==2.11.*" "torchaudio==2.11.*" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 stable-ts librosa soundfile requests
+      - run: python duygu_ses.py "$MADDE" "$AD"
+      - run: gh release create "$ETIKET" ses.wav ornek.wav zaman.json --prerelease --title "Duygu $AD" --notes "$MADDE"
