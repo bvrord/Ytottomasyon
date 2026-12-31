@@ -3315,7 +3315,7 @@
   "kontrol_edilecek_iddialar": [],
   "sahneler": [
    {
-    "metin": "Bu adam yakalanmak istiyor. Ama polis gelmiyor!",
+    "metin": "Bu adam kendini polise ihbar etti. Ama kimse onu tutuklamadı!",
     "gorsel": [
      "atm",
      "money",
@@ -3380,7 +3380,7 @@
    }
   ],
   "tur": "itiraf",
-  "kanca": "NEDEN İSTİYOR?",
+  "kanca": "NEDEN YAPTI?",
   "gun": "2099-01-01",
   "duygu": [
    "amazed, playful, can't believe it, fast",
