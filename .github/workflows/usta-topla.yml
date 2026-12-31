@@ -1,0 +1,24 @@
+name: Usta parcalarini dala koy
+# Deneme parcalarini usta-parca dalina kaydeder. Yayin yapmaz.
+on:
+  push:
+    branches: [usta-deneme]
+    paths: [topla.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          for r in $(cat topla.txt); do gh run download "$r" -D p || true; done
+          rm -rf p/arac; mkdir o; find p -type f -exec mv {} o/ \;
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+          mogrify -format jpg -quality 95 o/*.png && rm o/*.png
+          git config user.name otomasyon; git config user.email otomasyon@users.noreply.github.com
+          git checkout -q --orphan usta-parca; git rm -rfq --cached .; git add o; git commit -qm "Parcalar"; git push -f origin HEAD:usta-parca
