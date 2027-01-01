@@ -50,6 +50,24 @@ def siradaki(sira, gecmis, simdi):
     return next((k for k in sira if k not in cikan), None)
 
 
+def kapak_koy(kimlik, v, etiket):
+    """Kapak varsa yayindan sonra eklenir; olmazsa video yine yayinda kalir."""
+    if not (KOK / f"videolar/{v}/kapak.jpg").exists():
+        return "yok"
+    for d in range(4):
+        try:
+            r = requests.post(API.replace("/v2/", "/v1/") + f"posts/{kimlik}/update-metadata", timeout=90,
+                              headers={"Authorization": "Bearer " + os.environ["ZERNIO_API_KEY"]},
+                              json={"platform": "youtube", "thumbnailUrl": f"https://github.com/{DEPO}/releases/download/{etiket}/kapak.jpg"})
+            if r.ok:
+                return "eklendi"
+            print("::warning::Kapak eklenemedi:", r.status_code, r.text[:300])
+        except requests.RequestException as e:
+            print("::warning::Kapak eklenemedi:", type(e).__name__)
+        time.sleep(30 * (d + 1))
+    return "eklenemedi"
+
+
 def git(*a):
     return subprocess.run(["git", *a], cwd=KOK, check=True)
 
@@ -71,7 +89,7 @@ def main():
         return
     y, etiket = oku(f"videolar/{v}/yayin.json"), f"kilic-{v}"
     if subprocess.run(["gh", "release", "view", etiket], cwd=KOK, capture_output=True).returncode:
-        subprocess.run(["gh", "release", "create", etiket, f"videolar/{v}/short.mp4", "--target", "kilic-payi", "--latest=false",
+        subprocess.run(["gh", "release", "create", etiket, *(f"videolar/{v}/{x}" for x in ("short.mp4", "kapak.jpg") if (KOK / f"videolar/{v}/{x}").exists()), "--target", "kilic-payi", "--latest=false",
                         "--title", f"Kilic Payi: {v}", "--notes", "Kilic Payi videosu"], cwd=KOK, check=True)
     kalan = (simdi.replace(hour=SAAT, minute=0, second=0, microsecond=0) - dt.datetime.now(TR)).total_seconds()
     if kalan > 0:
@@ -93,8 +111,9 @@ def main():
         p = p.get("post") or p
     o = (p.get("platforms") or [{}])[0]
     durum = p.get("status")
+    kapak = kapak_koy(kimlik, v, etiket) if durum == "published" else "yok"
     # sonuc ne olursa olsun yazilir: ayni video ikinci kez gonderilmez
-    gecmis.append({"tarih": dt.datetime.now(TR).date().isoformat(), "video": v, "durum": durum, "link": o.get("platformPostUrl")})
+    gecmis.append({"tarih": dt.datetime.now(TR).date().isoformat(), "video": v, "durum": durum, "kapak": kapak, "link": o.get("platformPostUrl")})
     (KOK / "gecmis.json").write_text(json.dumps(gecmis, ensure_ascii=False, indent=1), encoding="utf-8")
     git("config", "user.name", "shorts-bot"); git("config", "user.email", "shorts-bot@users.noreply.github.com")
     git("add", "gecmis.json"); git("commit", "-qm", f"Yayin: {v} ({durum})")
