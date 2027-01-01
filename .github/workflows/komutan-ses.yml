@@ -13,8 +13,8 @@ jobs:
     timeout-minutes: 25
     strategy:
       fail-fast: false
-      max-parallel: 17
-      matrix: {ad: ["0-21","0-22","0-23","0-24","1-21","1-22","1-23"]}
+      max-parallel: 14
+      matrix: {ad: ["0-21", "0-22", "1-21", "1-22", "2-21", "2-22", "3-21", "3-22", "4-21", "4-22", "5-21", "5-22", "6-21", "6-22"]}
     steps:
       - uses: actions/checkout@v5
         with: {ref: komutan-ses, persist-credentials: false}

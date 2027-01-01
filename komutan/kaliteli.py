@@ -5,7 +5,7 @@ from faster_whisper import WhisperModel
 from voxcpm import VoxCPM
 KOK = pathlib.Path(__file__).parent
 CIK = KOK / "cikti"
-BOLUM = "malazgirt2"
+BOLUM = "istanbul"
 G, TOHUM = map(int, sys.argv[1].split("-"))  # cumle sirasi - tohum
 ORNEK_METIN = "Hazır mısın komutan? Şimdi karar sırası sende, ordun senin emrini bekliyor!"
 m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=False)
