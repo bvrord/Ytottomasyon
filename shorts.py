@@ -831,16 +831,16 @@ def yukle_asamasi():
 def kapak_koy(hesap, video):
     """Kapak konamazsa yayin bozulmaz, yalnizca uyari yazar."""
     for i in range(4):
-        r = requests.post(ZERNIO + "posts/_/update-metadata", timeout=120,
+        r = requests.post(("https://zernio.com/api/v1/", "https://api.zernio.com/v1/")[i % 2] + "posts/_/update-metadata", timeout=120,
                           headers={"Authorization": f"Bearer {os.environ['ZERNIO_API_KEY']}"},
                           json={"platform": "youtube", "videoId": video, "accountId": hesap, "thumbnailUrl": os.environ["KAPAK_URL"]})
         if r.ok:
             log("::notice::Kapak kondu:", video)
             return True
         log(f"::warning::Kapak konamadi ({r.status_code}): {r.text[:300]}")
-        if r.status_code in (401, 402, 403):
+        if r.status_code in (402, 403):
             break
-        time.sleep(180)
+        time.sleep(5 if r.status_code == 404 and i == 0 else 180)
     return False
 
 
