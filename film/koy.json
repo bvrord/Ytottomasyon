@@ -1,0 +1,263 @@
+{
+ "karakter": {
+  "N": {
+   "kaynak": "duygu-52956621445-D"
+  },
+  "DENIZ": {
+   "tarif": "A 30-year-old Turkish man, natural warm tenor voice, tired and worried, realistic film acting",
+   "ornek": "Bakın, yolumu kaybettim. Arabam ilerde kaldı. Ben buralı değilim, sizi de tanımıyorum.",
+   "hz": [
+    95,
+    165
+   ]
+  },
+  "DEDE": {
+   "tarif": "An 80-year-old Turkish village grandfather, shaky raspy weak old voice, emotional, slow, realistic film acting",
+   "ornek": "Ah evladım, ah. Kaç kış geçti, biz hep yolunu bekledik. Gel otur şöyle sobanın başına.",
+   "hz": [
+    85,
+    190
+   ]
+  },
+  "MUHTAR": {
+   "tarif": "A 58-year-old Turkish village headman, very deep gravelly serious voice, slow, quiet authority, realistic film acting",
+   "ornek": "Bu köyde herkes birbirini tanır oğlum. Gece bu yoldan kimse çıkmaz. Dinle beni, sonra karar ver.",
+   "hz": [
+    65,
+    125
+   ]
+  },
+  "ANNE": {
+   "tarif": "A 75-year-old dying Turkish mother, frail breathy gentle whispering old woman's voice, loving, very slow, realistic film acting",
+   "ornek": "Yavrum, üşüdün mü? Gel yanıma. Ben seni hep bekledim, hiç vazgeçmedim.",
+   "hz": [
+    140,
+    290
+   ]
+  }
+ },
+ "satir": [
+  {
+   "no": 0,
+   "kim": "N",
+   "metin": "Bu köye hayatında ilk kez geliyordu. Ama herkes onu tanıyordu!",
+   "duygu": "mysterious, intriguing, slow"
+  },
+  {
+   "no": 1,
+   "kim": "N",
+   "metin": "Deniz, otuz yaşında. Gece yarısı, kar fırtınasında yolunu kaybetti.",
+   "duygu": "warm intimate storyteller, calm, slow, emotional, soft voice, like telling a true memory by the fire"
+  },
+  {
+   "no": 2,
+   "kim": "N",
+   "metin": "Telefon çekmiyor, benzin bitti.",
+   "duygu": "quiet, worried"
+  },
+  {
+   "no": 3,
+   "kim": "N",
+   "metin": "Uzakta tek bir ışık gördü. Bir köy!",
+   "duygu": "hopeful, relieved"
+  },
+  {
+   "no": 4,
+   "kim": "N",
+   "metin": "Kapıyı yaşlı bir adam açtı. Elindeki bardak yere düştü.",
+   "duygu": "slow, mysterious"
+  },
+  {
+   "no": 5,
+   "kim": "DEDE",
+   "metin": "Yusuf... Sen yaşıyor musun?",
+   "duygu": "shocked, trembling, about to cry"
+  },
+  {
+   "no": 6,
+   "kim": "DENIZ",
+   "metin": "Ben Yusuf değilim!",
+   "duygu": "confused, nervous"
+  },
+  {
+   "no": 7,
+   "kim": "N",
+   "metin": "Kimse dinlemedi. Bütün köy kahveye koştu. Kimi ağlıyor, kimi dua ediyordu.",
+   "duygu": "warm intimate storyteller, calm, slow, emotional, soft voice, like telling a true memory by the fire"
+  },
+  {
+   "no": 8,
+   "kim": "N",
+   "metin": "Sonra duvardaki fotoğrafı gördü. Kendi yüzüydü!",
+   "duygu": "tense, whispering, then shocked"
+  },
+  {
+   "no": 9,
+   "kim": "N",
+   "metin": "Altında şöyle yazıyordu: Yusuf. Sekiz yıldır kayıp.",
+   "duygu": "slow, serious, quiet"
+  },
+  {
+   "no": 10,
+   "kim": "N",
+   "metin": "Deniz korktu, dışarı fırladı. Ama yol kardan kapanmıştı.",
+   "duygu": "tense, urgent"
+  },
+  {
+   "no": 11,
+   "kim": "N",
+   "metin": "Arkasından ayak sesleri geldi. Muhtar fenerle önünü kesti.",
+   "duygu": "tense, whispering"
+  },
+  {
+   "no": 12,
+   "kim": "MUHTAR",
+   "metin": "Gitme. Önce birini görmen lazım.",
+   "duygu": "low, calm, serious"
+  },
+  {
+   "no": 13,
+   "kim": "N",
+   "metin": "Onu köyün en sonundaki eve götürdüler.",
+   "duygu": "warm intimate storyteller, calm, slow, emotional, soft voice, like telling a true memory by the fire"
+  },
+  {
+   "no": 14,
+   "kim": "N",
+   "metin": "Bir oda, hiç dokunulmamış. Yatak yapılmış, masada bir tabak yemek. Hâlâ sıcak!",
+   "duygu": "soft, slow, then surprised"
+  },
+  {
+   "no": 15,
+   "kim": "MUHTAR",
+   "metin": "Annesi her akşam ona tabak koyar. Sekiz yıldır.",
+   "duygu": "sad, quiet, heavy"
+  },
+  {
+   "no": 16,
+   "kim": "N",
+   "metin": "Yan odada yaşlı bir kadın yatıyordu. Nefesi zor çıkıyordu.",
+   "duygu": "soft, sad, very slow"
+  },
+  {
+   "no": 17,
+   "kim": "MUHTAR",
+   "metin": "Sabaha çıkmaz. Bir gece, sadece bir gece oğlu ol.",
+   "duygu": "whispering, pleading, sad"
+  },
+  {
+   "no": 18,
+   "kim": "N",
+   "metin": "Yalan mı söyleyecekti? Yoksa gerçeği söyleyip kalbini mi kıracaktı?",
+   "duygu": "torn, emotional, slow"
+  },
+  {
+   "no": 19,
+   "kim": "N",
+   "metin": "Kadın gözlerini açtı.",
+   "duygu": "soft whisper"
+  },
+  {
+   "no": 20,
+   "kim": "ANNE",
+   "metin": "Yusuf'um, geldin mi?",
+   "duygu": "weak, hopeful, full of love"
+  },
+  {
+   "no": 21,
+   "kim": "DENIZ",
+   "metin": "Geldim anne.",
+   "duygu": "choked with tears, whispering"
+  },
+  {
+   "no": 22,
+   "kim": "N",
+   "metin": "Hayatında ilk kez birine anne diyordu. Çünkü o, yetimhanede büyümüştü.",
+   "duygu": "very emotional, soft, sad"
+  },
+  {
+   "no": 23,
+   "kim": "N",
+   "metin": "Kadın sabaha kadar elini bırakmadı. Saçını okşadı.",
+   "duygu": "tender, soft, slow"
+  },
+  {
+   "no": 24,
+   "kim": "N",
+   "metin": "Yalnız bir kere durdu, bileğindeki ize uzun uzun baktı. Ve gülümsedi.",
+   "duygu": "tender, mysterious"
+  },
+  {
+   "no": 25,
+   "kim": "N",
+   "metin": "Sabah kar durmuştu. Kadının eli soğuktu.",
+   "duygu": "very sad, slow, quiet"
+  },
+  {
+   "no": 26,
+   "kim": "N",
+   "metin": "Yastığın altında bir zarf vardı. Üstünde tek kelime: Deniz'e.",
+   "duygu": "quiet, curious"
+  },
+  {
+   "no": 27,
+   "kim": "N",
+   "metin": "Ama Deniz ona adını hiç söylememişti!",
+   "duygu": "shocked, whispering"
+  },
+  {
+   "no": 28,
+   "kim": "ANNE",
+   "metin": "Yusuf olmadığını ilk bakışta anladım. Bir anne oğlunu tanır. Ama öbür oğlunu da tanır.",
+   "duygu": "gentle, loving, slow"
+  },
+  {
+   "no": 29,
+   "kim": "N",
+   "metin": "Zarftan bir fotoğraf düştü. Genç bir kadın, kucağında iki bebek. Birinin bileğinde aynı iz!",
+   "duygu": "amazed, emotional, slow"
+  },
+  {
+   "no": 30,
+   "kim": "ANNE",
+   "metin": "İkinize birden bakamadım. Seni bıraktığım gün, adını da ben koydum.",
+   "duygu": "crying softly, ashamed, loving"
+  },
+  {
+   "no": 31,
+   "kim": "ANNE",
+   "metin": "Otuz yıl o tabağı Yusuf için değil, ikiniz için koydum.",
+   "duygu": "loving, tearful, slow"
+  },
+  {
+   "no": 32,
+   "kim": "N",
+   "metin": "Deniz ağlayarak masaya baktı. İlk kez fark etti. Masada bir değil, iki tabak vardı.",
+   "duygu": "deeply emotional, slow"
+  },
+  {
+   "no": 33,
+   "kim": "N",
+   "metin": "Tam o sırada kapı çaldı. Deniz açtı.",
+   "duygu": "quiet, tense"
+  },
+  {
+   "no": 34,
+   "kim": "N",
+   "metin": "Karşısında, karlar içinde, kendisi duruyordu.",
+   "duygu": "whispering, stunned, very slow"
+  },
+  {
+   "no": 35,
+   "kim": "DENIZ",
+   "metin": "Ben Yusuf. Annem evde mi?",
+   "duygu": "exhausted, hopeful, quiet"
+  },
+  {
+   "no": 36,
+   "kim": "N",
+   "metin": "Deniz ona ne söylemeli? Yoruma yaz.",
+   "duygu": "warm intimate storyteller, calm, slow, emotional, soft voice, like telling a true memory by the fire"
+  }
+ ]
+}
