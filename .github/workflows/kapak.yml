@@ -1,0 +1,28 @@
+name: Yayindaki videoya kapak koy
+on:
+  workflow_dispatch:
+    inputs:
+      klasor:
+        description: "ozel/ altindaki klasor (kapak.jpg orada olmali)"
+        required: true
+      video:
+        description: "YouTube video kimligi"
+        required: true
+permissions:
+  contents: read
+jobs:
+  kapak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: pip install -q requests --break-system-packages
+      - env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          KLASOR: ${{ inputs.klasor }}
+          VIDEO_ID: ${{ inputs.video }}
+        run: |
+          export KAPAK_URL="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/ozel/$KLASOR/kapak.jpg"
+          python3 shorts.py kapak

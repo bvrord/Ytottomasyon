@@ -54,6 +54,9 @@ jobs:
       - if: ${{ steps.sec.outputs.klasor }}
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          KLASOR: ${{ steps.sec.outputs.klasor }}
           YAYIN_ANAHTARI: ozel-${{ steps.sec.outputs.klasor }}
           VIDEO_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/ozel-${{ steps.sec.outputs.klasor }}/short.mp4
-        run: python3 shorts.py yukle
+        run: |
+          if [ -f "ozel/$KLASOR/kapak.jpg" ]; then export KAPAK_URL="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/ozel/$KLASOR/kapak.jpg"; fi
+          python3 shorts.py yukle

@@ -823,6 +823,34 @@ def yukle_asamasi():
     if p.get("status") != "published":
         sys.exit(f"YouTube yayini tamamlanmadi: {p.get('status')} {json.dumps(y.get('error'), ensure_ascii=False)}")
     log("::notice::YouTube'da yayinda:", y.get("platformPostUrl"))
+    if os.environ.get("KAPAK_URL"):
+        time.sleep(240)  # Shorts kapagi ancak video islendikten sonra tutuyor
+        kapak_koy(hesaplar[0].get("id") or hesaplar[0]["_id"], (y.get("platformPostUrl") or "").split("v=")[-1].split("/")[-1][:11])
+
+
+def kapak_koy(hesap, video):
+    """Kapak konamazsa yayin bozulmaz, yalnizca uyari yazar."""
+    for i in range(4):
+        r = requests.post(ZERNIO + "posts/_/update-metadata", timeout=120,
+                          headers={"Authorization": f"Bearer {os.environ['ZERNIO_API_KEY']}"},
+                          json={"platform": "youtube", "videoId": video, "accountId": hesap, "thumbnailUrl": os.environ["KAPAK_URL"]})
+        if r.ok:
+            log("::notice::Kapak kondu:", video)
+            return True
+        log(f"::warning::Kapak konamadi ({r.status_code}): {r.text[:300]}")
+        if r.status_code in (401, 402, 403):
+            break
+        time.sleep(180)
+    return False
+
+
+def kapak_asamasi():
+    h = zernio("GET", "accounts")
+    hs = perde60_hesabi([x for x in (h.get("accounts") or h.get("data") or h.get("items") or []) if x.get("platform") == "youtube"])
+    if len(hs) != 1:
+        sys.exit(f"Tam bir YouTube kanali bagli olmali, bulunan: {len(hs)}")
+    if not kapak_koy(hs[0].get("id") or hs[0]["_id"], os.environ["VIDEO_ID"]):
+        sys.exit(1)
 
 
 # --------------------------------------------------------------- RAPOR
@@ -941,4 +969,4 @@ def video_asamasi():
 
 
 if __name__ == "__main__":
-    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi, "kontrol": kontrol_asamasi, "ozel": ozel_asamasi}[sys.argv[1]]()
+    {"senaryo": senaryo_asamasi, "video": video_asamasi, "yukle": yukle_asamasi, "kontrol": kontrol_asamasi, "kapak": kapak_asamasi, "ozel": ozel_asamasi}[sys.argv[1]]()
