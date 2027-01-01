@@ -8,7 +8,7 @@ class S(http.server.SimpleHTTPRequestHandler):
 def ac(w=1280,h=720,port=0):
     srv=http.server.ThreadingHTTPServer(('127.0.0.1',port),S);port=srv.server_address[1];threading.Thread(target=srv.serve_forever,daemon=True).start()
     pw=sync_playwright().start();yol=os.environ.get('CHROME') or pw.chromium.executable_path;b=pw.chromium.launch(executable_path=yol if os.path.exists(yol) else '/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--disable-background-networking'])
-    g=b.new_page();g.on('pageerror',lambda e:print('HATA',str(e)[:900],flush=True));g.on('console',lambda m:print('JS',m.text[:300],flush=True) if m.type=='error' else None);g.goto(f'http://127.0.0.1:{port}/film.html?w={w}&h={h}');g.wait_for_function('window.HAZIR===1',timeout=60000);return g,port
+    g=b.new_page();g.on('pageerror',lambda e:print('HATA',str(e)[:900],flush=True));g.on('console',lambda m:print('JS',m.text[:300],flush=True) if m.type=='error' else None);g.goto(f'http://127.0.0.1:{port}/film.html?w={w}&h={h}',timeout=400000);g.wait_for_function('window.HAZIR===1',timeout=400000);return g,port
 def resim(g,port,t,n,w=1280,h=720):
     e=g.evaluate('([t,n,u])=>cek(t,n,u)',[t,n,f'http://127.0.0.1:{port}/k']);assert e==0,e
     return np.frombuffer(SON[0],np.uint8).reshape(h,w,3)
