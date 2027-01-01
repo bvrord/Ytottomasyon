@@ -431,5 +431,17 @@
   "tur": null,
   "havuz": null,
   "ozel": "atm"
+ },
+ {
+  "tarih": "2027-01-01",
+  "otomatik": true,
+  "engel": "",
+  "klipler": [],
+  "konu": "Bu Salıncak Uzaya Kadar Çıkıyor! Sen Kaçıncı Metrede İnerdin? 😱",
+  "baslik": "Bu Salıncak Uzaya Kadar Çıkıyor! Sen Kaçıncı Metrede İnerdin? 😱",
+  "madde": null,
+  "tur": null,
+  "havuz": null,
+  "ozel": "salincak"
  }
 ]
