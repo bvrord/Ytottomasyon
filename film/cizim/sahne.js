@@ -7,7 +7,7 @@ const git=(a,b,u)=>mx(a,b,u*u*(3-2*u));const el1=(t,k=1)=>[.006*k*Math.sin(t*.9)
 const GECE={z:[.010,.018,.055],u:[.055,.085,.17],y:1,ay:[-.5,.45,-.8]},SABAH={z:[.20,.34,.62],u:[.95,.66,.50],y:0,ay:null};
 const AY={yon:[-.45,.75,.35],c:[.50,.66,1.15],s:13};
 // --- esyalar
-function kar(c,n,t,r=5,hiz=1,ruz=.5,b=1){for(let i=0;i<n;i++){const h=hs(i,3),f=(x,s)=>((x%s)+s)%s;const x=f(hs(i,1)*2*r+t*ruz*(.7+.6*h)+.25*Math.sin(t*1.3+i),2*r)-r,y=f(hs(i,2)*2*r-t*hiz*(.6+.7*h),2*r)-r,z=f(hs(i,5)*2*r+t*ruz*.4,2*r)-r;const s=.014+.020*h;ko('kure',[c[0]+x,c[1]+y,c[2]+z],[s,s*1.2,s],[.55*b,.62*b,.78*b],5)}}
+function kar(c,n,t,r=5,hiz=1,ruz=.5,b=1){for(let i=0;i<n;i++){const h=hs(i,3),f=(x,s)=>((x%s)+s)%s;const x=f(hs(i,1)*2*r+t*ruz*(.7+.6*h)+.25*Math.sin(t*1.3+i),2*r)-r,y=f(hs(i,2)*2*r-t*hiz*(.6+.7*h),2*r)-r,z=f(hs(i,5)*2*r+t*ruz*.4,2*r)-r;const s=.014+.020*h;ko('zerre',[c[0]+x,c[1]+y,c[2]+z],[s,s*1.2,s],[.55*b,.62*b,.78*b],5)}}
 function cam_(x,z,h=5,k=0){const y=-.1;ko('sil',[x,y+.5,z],[.28,1.3,.28],[.16,.10,.06],3);for(let i=0;i<4;i++){const u=i/4,s=(1-u*.72)*h*.46;ko('koni',[x,y+.9+h*.20*(i+.9),z],[s,h*.36,s],[.05,.11,.085],2,Qy(k+i));ko('koni',[x,y+.98+h*.20*(i+.95),z],[s*.86,h*.31,s*.86],[.74,.80,.92],4,Qy(k+i))}}
 function pencere(p,q,w,h,c,g=1){gir(p,q);ko('duz',[0,0,.0],[w,h,.04],c,5);for(const x of[-.5,0,.5])ko('duz',[x*w,0,.03],[.07,h+.07,.07],[.30,.19,.11],3);for(const y of[-.5,0,.5])ko('duz',[0,y*h,.03],[w+.07,.07,.07],[.30,.19,.11],3);ko('kutu',[0,-h*.5-.03,.07],[w+.16,.09,.16],[.85,.9,1],4);cik()}
 function ev(x,z,yon,o={}){const y=(o.y??yerY(x,z))-.15;gir([x,y,z],Qy(yon));const w=o.w||5,d=o.d||4.2,h=o.h||2.5,r=o.renk||[.40,.25,.15];ko('duz',[0,h/2,0],[w,h,d],r,16);ko('cati',[0,h,0],[w,1.6,d*.98],r,3);

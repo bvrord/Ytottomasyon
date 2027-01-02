@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-dejavu-core fonts-dejavu-extra >/dev/null; pip install -q playwright numpy opencv-python-headless
       - env: {SAHNE: "${{ inputs.sahne }}", ORNEK: "${{ inputs.ornek }}", CHROME: /usr/bin/google-chrome, K: "${{ inputs.klasor }}", P: "${{ matrix.p }}", N: "${{ inputs.toplam }}"}
-        run: cd "$K" && python3 kare.py "$P" "$N"
+        run: cd "$K"; for i in 0 1 2 3; do python3 kare.py $((P*4+i)) $((N*4)) > /tmp/$i.log 2>&1 & done; wait; tail -n 3 /tmp/*.log; test $(ls cikti/*.mp4 | wc -l) = 4
       - env: {GH_TOKEN: "${{ github.token }}", K: "${{ inputs.klasor }}", P: "${{ matrix.p }}"}
         run: |
           for i in 1 2 3 4; do gh release create "kare-${{ github.run_id }}-$P" "$K"/cikti/*.mp4 -t "kare $P" -n "" --prerelease -R ${{ github.repository }} && break; sleep 8; done

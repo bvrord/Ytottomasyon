@@ -9,7 +9,7 @@ else: K=list(range(T))
 K=K[len(K)*P//N:len(K)*(P+1)//N];print('kare',len(K),'/',T,flush=True)
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32);r=np.hypot((xx/W-.5)*1.05,(yy/H-.5)*.95);V=(1-.55*np.clip((r-.34)/.42,0,1)**1.6)[...,None]
 SOLMA={0:('b',.8),22:('w',.35),23:('w',.35),25:('b',.9),30:('w',.35),31:('w',.35),32:('w',.35),34:('w',.5)}
-os.makedirs('cikti',exist_ok=True);o=f'cikti/p{P:02d}.mp4'
+os.makedirs('cikti',exist_ok=True);o=f'cikti/p{P:03d}.mp4'
 ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-crf','13','-preset','fast','-pix_fmt','yuv420p','-g','48',o],stdin=subprocess.PIPE)
 a=time.time()
 for n,f in enumerate(K):
