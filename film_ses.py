@@ -5,15 +5,15 @@ ust = kod[kod.index("import difflib"):kod.index("ADAY = {")]; alt = kod[kod.inde
 exec(ust); exec(alt)
 F = json.load(open("film/koy.json")); os.makedirs("parca", exist_ok=True)
 if sys.argv[1] == "ornek":
-    ad = sys.argv[2]; k = F["karakter"][ad]; en = None
-    for t in range(41, 51):
+    ad, _, ar = sys.argv[2].partition(":"); ar = [int(x) for x in ar.split("-")] if ar else [41, 50]; k = F["karakter"][ad]; en = None
+    for t in range(ar[0], ar[1] + 1):
         w = uret(t, text=f"({k['tarif']}){k['ornek']}"); (p, c), q = perde(w), puan(k["ornek"], w)
         print(f"ORNEK {ad} {t}: {p:.0f} Hz canlilik {c:.1f} puan {q:.2f} {len(w)/hz:.1f} sn", flush=True)
         soundfile.write(f"parca/{ad}-{t}.wav", w, hz); a = (k["hz"][0] < p < k["hz"][1] and q > .88, round(q, 1), min(c, 5))
         if en is None or a > en[0]: en = (a, w, p)
     soundfile.write(f"parca/ornek-{ad}.wav", en[1], hz); json.dump(en[2], open(f"parca/ornek-{ad}.json", "w")); sys.exit()
 ok = {"deniz'e": "denize"}
-for s in F["satir"][int(sys.argv[2]):int(sys.argv[2]) + int(sys.argv[3])]:
+for s in [F["satir"][int(x)] for x in sys.argv[2].split(",")]:
     kim = s["kim"]; ref = f"ornekler/ornek-{kim}.wav"; hedef = json.load(open(f"ornekler/ornek-{kim}.json")) if kim != "N" else 215.0
     soy = [ses.soylenis(x, {}) for x in s["metin"].split()]; metin = " ".join(soy); iyi = None
     for t in range(7, 12):
