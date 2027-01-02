@@ -142,7 +142,7 @@
   {
    "no": 17,
    "kim": "MUHTAR",
-   "metin": "Sabaha çıkmaz. Bir gece, sadece bir gece oğlu ol.",
+   "metin": "Sabaha çıkmaz. Bir gece... Sadece bir gece, oğlu ol.",
    "duygu": "whispering, pleading, sad"
   },
   {
@@ -166,8 +166,8 @@
   {
    "no": 21,
    "kim": "DENIZ",
-   "metin": "Geldim anne.",
-   "duygu": "choked with tears, whispering"
+   "metin": "Geldim... anne.",
+   "duygu": "choked with tears, slow, trembling whisper, long pause"
   },
   {
    "no": 22,
