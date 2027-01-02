@@ -74,7 +74,9 @@ jobs:
           merge-multiple: true
       - run: |
           mkdir -p ornekler
-          if [ -n "$ORNEK" ]; then for a in DENIZ DEDE MUHTAR ANNE; do gh release download "$ORNEK-$a" -p 'ornek-*' -D ornekler --clobber || true; done; fi
-          gh release download duygu-52956621445-D -p ornek.wav -O ornekler/ornek-N.wav --clobber
+          python3 -c "
+          import json
+          for a,v in json.load(open('film/koy.json'))['ses'].items(): print(a,v[0],v[1],v[2] if len(v)>2 else '')" > liste.txt
+          while read -r a s d h; do gh release download "$s" -p "$d" -O "ornekler/ornek-$a.wav" --clobber; if [ -n "$h" ]; then echo "$h" > "ornekler/ornek-$a.json"; elif [ "$a" != N ]; then gh release download "$s" -p "ornek-$a.json" -O "ornekler/ornek-$a.json" --clobber; fi; done < liste.txt
       - run: python film_ses.py oku "${{ matrix.ilk }}"
       - run: gh release create "film-$GITHUB_RUN_ID-${{ strategy.job-index }}" parca/* --prerelease --title "Film satirlari" --notes "koy"

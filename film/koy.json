@@ -259,5 +259,24 @@
    "metin": "Deniz ona ne söylemeli? Yoruma yaz.",
    "duygu": "warm intimate storyteller, calm, slow, emotional, soft voice, like telling a true memory by the fire"
   }
- ]
+ ],
+ "ses": {
+  "DENIZ": [
+   "film-ornek-53214424271-DENIZ",
+   "ornek-DENIZ.wav"
+  ],
+  "MUHTAR": [
+   "film-ornek-53214424271-MUHTAR",
+   "ornek-MUHTAR.wav"
+  ],
+  "ANNE": [
+   "film-ornek-53214424271-ANNE",
+   "ANNE-49.wav",
+   206.0
+  ],
+  "N": [
+   "duygu-52956621445-D",
+   "ornek.wav"
+  ]
+ }
 }
